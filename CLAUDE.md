@@ -15,7 +15,7 @@ Site institucional: https://aceft.com.br (hospedado na Locaweb, fora deste repos
 - `CNAME`: domínio do GitHub Pages (blog.aceft.com.br).
 - `.github/workflows/deploy.yml`: publica no GitHub Pages a cada push na `main` e todo dia às 06:00.
 - `.github/workflows/validar-posts.yml`: confere o build em todo Pull Request.
-- `.github/workflows/auto-publicar.yml`: publica sozinho os PRs `posts/...` às 11:47 (segunda tentativa às 12:53).
+- `.github/workflows/auto-publicar.yml`: publica sozinho os PRs `posts/...` às 11:47 (novas tentativas às 12:53, 13:47, 14:47 e 16:17, porque o agendamento do GitHub atrasa ou falha).
 
 Comandos: `python build.py` (gera), `python build.py --serve` (gera e serve em localhost:8000), `python build.py --rascunhos` (inclui rascunhos e datas futuras).
 O build **falha** se um post tiver campo obrigatório faltando, categoria inválida, slug repetido ou travessão. Rode-o sempre antes de abrir o PR.
@@ -99,4 +99,4 @@ Título: `Posts de DD/MM/AAAA`. No corpo, para cada post: título, linha editori
 
 ### Publicação automática
 
-`.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` às 11:47 de Brasília (segunda tentativa às 12:53), exceto os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação.
+`.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` às 11:47 de Brasília (novas tentativas às 12:53, 13:47, 14:47 e 16:17, porque o agendamento do GitHub atrasa ou falha), exceto os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação.
