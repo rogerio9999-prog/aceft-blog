@@ -418,7 +418,7 @@ def pagination(base: str, atual: int, total: int) -> str:
 
 def listing_pages(posts: list[Post], base: str, titulo: str, subtitulo: str,
                   ativa: str | None, contagem: dict[str, int], titulo_pagina: str,
-                  extra_head: str = "") -> dict[str, str]:
+                  extra_head: str = "", noindex: bool = False) -> dict[str, str]:
     pages = {}
     total = max(1, -(-len(posts) // POSTS_PER_PAGE))
     for n in range(1, total + 1):
@@ -456,7 +456,7 @@ def listing_pages(posts: list[Post], base: str, titulo: str, subtitulo: str,
   </div>
 </section>"""
         pages[path] = page(title=f"{titulo_pagina}{sufixo}", description=re.sub(r"<[^>]+>", "", subtitulo),
-                           path=path, body=body, extra_head=extra_head if n == 1 else "")
+                           path=path, body=body, extra_head=extra_head if n == 1 else "", noindex=noindex)
     return pages
 
 
@@ -837,18 +837,20 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
         outras = [r for r in posts if r is not p and r.categoria != p.categoria]
         write(p.url, post_page(p, (mesma + outras)[:3]))
 
-    # Páginas de tag (cauda longa), ordenadas pelo slug
+    # Páginas de tag, ordenadas pelo slug. Servem à navegação do visitante, mas ficam fora do
+    # Google (noindex e fora do sitemap): são listagens curtas e repetidas que o Google trata
+    # como conteúdo fraco e que diluíam a avaliação dos artigos.
     for s in sorted(tag_posts):
         lst = tag_posts[s]
         if len(lst) < TAG_MIN_POSTS:
             continue
         nome = tag_nome[s]
         base = f"/tag/{s}/"
-        listados.append(base)
         bc = ('<script type="application/ld+json">'
               + json.dumps(breadcrumb_ld([("Blog", "/"), (nome, base)]), ensure_ascii=False) + "</script>")
         for path, content in listing_pages(lst, base, e(nome), f"Artigos com a tag {e(nome)}.",
-                                           None, contagem, f"{nome} | {BLOG_NAME}", extra_head=bc).items():
+                                           None, contagem, f"{nome} | {BLOG_NAME}", extra_head=bc,
+                                           noindex=True).items():
             write(path, content)
 
     write("/sobre/", sobre_page())
