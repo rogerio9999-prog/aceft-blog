@@ -1,5 +1,6 @@
 ---
 titulo: "Imobilizado em andamento: como controlar obras e montagens, capitalizar juros e começar a depreciar na hora certa"
+titulo_seo: "Imobilizado em andamento: controle de obras"
 resumo: Uma ampliação de fábrica passa meses na conta de imobilizado em andamento. Veja o que capitalizar, quando transferir para o bem definitivo, como tratar os juros do financiamento e o crédito de PIS e COFINS sobre edificações em 24 meses.
 data: 2026-11-20
 categoria: Ativo Imobilizado

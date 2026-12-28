@@ -1,5 +1,6 @@
 ---
 titulo: "Intimação da Receita sobre créditos de PIS e COFINS: como organizar a resposta e o que não fazer no prazo"
+titulo_seo: "Intimação da Receita sobre PIS e COFINS: responda"
 resumo: Quando a Receita pede comprovação dos créditos de PIS e COFINS, a qualidade da resposta pesa mais que a velocidade. Veja como ler a intimação, montar o dossiê e evitar erros que viram glosa.
 data: 2026-12-09
 categoria: PIS e COFINS

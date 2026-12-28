@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de perda e estorno de crédito de ICMS: como provar que a perda no processo é normal"
+titulo_seo: "Laudo de perda e estorno de ICMS: como provar"
 resumo: Perdas na desossa, na evaporação e em outros processos podem levar o fisco a exigir estorno de crédito de ICMS. Veja o raciocínio, o papel do laudo técnico e um exemplo numérico ilustrativo.
 data: 2026-11-21
 categoria: Laudos Técnicos

@@ -1,5 +1,6 @@
 ---
 titulo: "Bem não localizado no inventário do imobilizado: baixa, perda e o que acontece com o crédito de ICMS"
+titulo_seo: "Bem não localizado no inventário: o que fazer"
 resumo: O inventário físico acha equipamentos que sumiram, foram vendidos sem nota ou sucateados sem baixa. Veja como tratar o bem não localizado na contabilidade, no CIAP e na documentação, antes que a fiscalização trate por você.
 data: 2026-11-28
 categoria: Ativo Imobilizado

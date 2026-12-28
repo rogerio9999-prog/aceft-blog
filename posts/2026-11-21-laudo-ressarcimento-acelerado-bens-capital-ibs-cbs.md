@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico para o ressarcimento acelerado de créditos de bens do ativo no IBS e na CBS"
+titulo_seo: "Laudo para ressarcimento acelerado de IBS e CBS"
 resumo: A LC 214/2025 prevê ressarcimento de crédito em até 30 ou 60 dias para bens do ativo imobilizado. Veja como a documentação técnica sustenta o pedido e transforma crédito em caixa mais rápido.
 data: 2026-11-21
 categoria: CBS / IBS

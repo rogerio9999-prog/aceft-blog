@@ -1,5 +1,6 @@
 ---
 titulo: "Visita técnica do laudo de energia: o que a empresa deve preparar antes do engenheiro chegar"
+titulo_seo: "Visita técnica do laudo de energia: como preparar"
 resumo: A visita técnica define a qualidade do laudo que sustenta o crédito de ICMS da energia. Veja os documentos, as plantas e o acompanhamento que evitam retrabalho e furos na prova.
 data: 2026-12-17
 categoria: Laudos Técnicos

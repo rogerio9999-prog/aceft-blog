@@ -1,5 +1,6 @@
 ---
 titulo: "Inventário do ativo imobilizado: por que o controle patrimonial afeta o ICMS, a depreciação e o balanço"
+titulo_seo: "Inventário do ativo imobilizado: por que fazer"
 resumo: Máquina que não existe mais continua no balanço, máquina nova não entra no CIAP. Veja por que o inventário físico do imobilizado importa para o fiscal e o contábil, com exemplo do crédito de ICMS em 48 meses.
 data: 2026-11-20
 categoria: Ativo Imobilizado

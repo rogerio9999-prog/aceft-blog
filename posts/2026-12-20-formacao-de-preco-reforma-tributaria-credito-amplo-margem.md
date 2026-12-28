@@ -1,5 +1,6 @@
 ---
 titulo: "Formação de preço na Reforma Tributária: como recalcular a margem com crédito amplo de IBS e CBS"
+titulo_seo: "Formação de preço com IBS e CBS: refaça a margem"
 resumo: Com o IBS e a CBS, o custo de compra e a margem mudam porque o crédito tende a ser mais amplo. Veja como refazer a tabela de preços sem depender de alíquota ainda não aplicável ao seu caso.
 data: 2026-12-20
 categoria: CBS / IBS

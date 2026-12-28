@@ -1,5 +1,6 @@
 ---
 titulo: "Máquina comprada usada: como definir a vida útil e a depreciação fiscal no Lucro Real"
+titulo_seo: "Máquina usada: vida útil e depreciação fiscal"
 resumo: Bem adquirido usado não segue a mesma taxa do bem novo para fins fiscais. Veja a regra do RIR, a diferença para a vida útil contábil do CPC 27 e como documentar a primeira instalação.
 data: 2026-12-05
 categoria: Ativo Imobilizado

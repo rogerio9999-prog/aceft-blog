@@ -1,5 +1,6 @@
 ---
 titulo: "Dossiê e laudo técnico para homologar o saldo credor de ICMS na transição para o IBS"
+titulo_seo: "Homologar saldo credor de ICMS: dossiê e laudo"
 resumo: O saldo credor de ICMS só será aproveitado depois de homologado pelo estado, e homologação exige prova. Veja como o dossiê técnico sustenta cada parcela do saldo antes de 2033.
 data: 2026-11-21
 categoria: CBS / IBS

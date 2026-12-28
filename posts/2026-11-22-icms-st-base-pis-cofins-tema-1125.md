@@ -1,5 +1,6 @@
 ---
 titulo: "ICMS-ST fora da base do PIS e da COFINS: o que o STJ decidiu no Tema 1.125 e quem pode recuperar"
+titulo_seo: "Tema 1.125: ICMS-ST fora da base de PIS e COFINS"
 resumo: O STJ fixou que o ICMS-ST não compõe a base do PIS e da COFINS do contribuinte substituído. Veja a tese, a modulação dos efeitos e como organizar a recuperação sem errar no prazo.
 data: 2026-11-22
 categoria: PIS e COFINS

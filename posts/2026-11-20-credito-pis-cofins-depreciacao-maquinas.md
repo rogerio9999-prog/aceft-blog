@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre máquinas: depreciação, 48 meses ou crédito imediato"
+titulo_seo: "Crédito de PIS e COFINS sobre máquinas: 3 formas"
 resumo: Máquinas e equipamentos usados na produção geram crédito de PIS e COFINS no Lucro Real. A lei admite três ritmos: pela depreciação, em 48 meses ou de uma vez, para bens novos. Veja as regras e a diferença no caixa.
 data: 2026-11-20
 categoria: PIS e COFINS

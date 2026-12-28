@@ -1,5 +1,6 @@
 ---
 titulo: "Despacho decisório negou parte do ressarcimento de PIS e COFINS: como ler e o que provar na manifestação de inconformidade"
+titulo_seo: "Ressarcimento de PIS e COFINS negado: o que fazer"
 resumo: Quando a Receita reconhece só parte do crédito pedido, as compensações já feitas ficam em risco. Veja como ler o despacho decisório, o prazo de defesa e quais provas costumam decidir o resultado.
 data: 2026-12-01
 categoria: PIS e COFINS

@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre energia elétrica e térmica: o que entra, o que sai e como separar do ICMS"
+titulo_seo: "Energia elétrica e térmica: crédito de PIS/COFINS"
 resumo: A energia consumida nos estabelecimentos gera crédito de PIS e COFINS no Lucro Real, com regras diferentes das do ICMS. Veja a base, os cuidados com rateio e o que conferir no SPED.
 data: 2026-12-19
 categoria: PIS e COFINS

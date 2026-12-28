@@ -1,5 +1,6 @@
 ---
 titulo: "Mercadoria que perece, deteriora ou se extravia: quando o ICMS da compra precisa ser estornado"
+titulo_seo: "Mercadoria perdida: quando estornar o ICMS"
 resumo: Perda de estoque por vencimento, avaria, furto ou extravio costuma exigir estorno do crédito de ICMS. Veja a regra geral, a conta do estorno e a documentação que reduz o risco na fiscalização.
 data: 2026-12-02
 categoria: Créditos de ICMS

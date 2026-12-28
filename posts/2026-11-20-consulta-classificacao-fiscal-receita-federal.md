@@ -1,5 +1,6 @@
 ---
 titulo: "Consulta de classificação fiscal à Receita Federal: quando vale a pena e como fazer"
+titulo_seo: "Consulta de classificação fiscal na Receita"
 resumo: A consulta formal de classificação fiscal dá segurança sobre a NCM de um produto e protege a empresa de multa e juros no período previsto. Veja requisitos, efeitos, causas de ineficácia e como montar o pedido.
 data: 2026-11-20
 categoria: Classificação Fiscal

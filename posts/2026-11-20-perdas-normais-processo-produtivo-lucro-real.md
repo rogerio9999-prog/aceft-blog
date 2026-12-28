@@ -1,5 +1,6 @@
 ---
 titulo: "Perdas normais do processo produtivo no Lucro Real: o que entra no custo e como o laudo comprova"
+titulo_seo: "Perdas normais da produção no Lucro Real"
 resumo: Quebras e perdas razoáveis da fabricação integram o custo para o IRPJ e a CSLL. Perdas anormais seguem outra regra, com exigência de comprovação. Veja a diferença, o reflexo no ICMS e um exemplo.
 data: 2026-11-20
 categoria: Laudos Técnicos

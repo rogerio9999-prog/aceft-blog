@@ -1,5 +1,6 @@
 ---
 titulo: "Embalagens e PIS/COFINS: quando o material de acondicionamento gera crédito e quando fica de fora"
+titulo_seo: "Embalagens geram crédito de PIS e COFINS?"
 resumo: A indústria compra caixas, filmes e etiquetas todo mês e não sabe quais entram como insumo no PIS e na COFINS. Veja como separar a embalagem do produto da embalagem de transporte e documentar o crédito.
 data: 2026-12-14
 categoria: PIS e COFINS

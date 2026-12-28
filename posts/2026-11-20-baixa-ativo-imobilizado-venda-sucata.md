@@ -1,5 +1,6 @@
 ---
 titulo: "Baixa do ativo imobilizado por venda, sucata ou perda: os reflexos no IRPJ, no PIS e na COFINS e no CIAP"
+titulo_seo: "Baixa do ativo imobilizado: venda, sucata ou perda"
 resumo: Vender, sucatear ou perder um bem do imobilizado gera ganho ou perda de capital, interrompe o crédito de ICMS no CIAP e pode ter ICMS na saída. Veja o que muda em cada caso, com exemplo de uma máquina vendida no mês 30.
 data: 2026-11-20
 categoria: Ativo Imobilizado

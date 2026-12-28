@@ -1,5 +1,6 @@
 ---
 titulo: "Ex-tarifário na importação de máquinas: por que a classificação fiscal decide o custo do imobilizado"
+titulo_seo: "Ex-tarifário na importação de máquinas"
 resumo: Quando a máquina importada tem benefício de ex-tarifário, a redução do imposto de importação entra no custo do bem e na depreciação. Veja por que a NCM e a descrição do equipamento precisam estar certas.
 data: 2026-12-07
 categoria: Classificação Fiscal

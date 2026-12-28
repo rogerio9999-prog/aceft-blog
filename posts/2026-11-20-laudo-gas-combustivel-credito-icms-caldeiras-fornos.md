@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS sobre gás combustível em caldeiras, fornos e geradores: como provar o consumo produtivo"
+titulo_seo: "Crédito de ICMS do gás em caldeiras e fornos"
 resumo: Gás natural e GLP usados em caldeiras, fornos e secadores costumam ter forte ligação com a produção. Veja como separar o consumo produtivo, o que muda entre gás canalizado e GLP e um exemplo de rateio.
 data: 2026-11-20
 categoria: Laudos Técnicos

@@ -1,5 +1,6 @@
 ---
 titulo: "Vida útil contábil x taxa de depreciação fiscal: por que os dois números são diferentes e como controlar no e-Lalur"
+titulo_seo: "Vida útil contábil x taxa fiscal de depreciação"
 resumo: A contabilidade deprecia pela vida útil real do bem; o IRPJ aceita as taxas da Receita. Veja por que os dois convivem, como a diferença é excluída e depois adicionada no e-Lalur, com exemplo de uma máquina ao longo de 15 anos.
 data: 2026-11-20
 categoria: Ativo Imobilizado

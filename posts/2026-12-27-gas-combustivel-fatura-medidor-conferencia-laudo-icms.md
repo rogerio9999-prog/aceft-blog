@@ -1,5 +1,6 @@
 ---
 titulo: "Fatura de gás x medidor da caldeira: como conferir o consumo antes de tomar crédito de ICMS"
+titulo_seo: "Fatura de gás x medidor: confira antes do crédito"
 resumo: A fatura do gás traz o consumo total, mas o crédito de ICMS depende do que foi usado no processo produtivo. Veja como cruzar fatura, medidores internos e laudo para sustentar o índice.
 data: 2026-12-27
 categoria: Laudos Técnicos

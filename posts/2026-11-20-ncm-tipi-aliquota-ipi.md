@@ -1,5 +1,6 @@
 ---
 titulo: "NCM, TIPI e alíquota do IPI: como ler a tabela e o que muda a partir de 2027"
+titulo_seo: "TIPI: como achar a alíquota do IPI pela NCM"
 resumo: A alíquota do IPI sai da TIPI, que é a NCM acrescida de alíquotas, Ex tarifários e notas. Veja a diferença entre NT e alíquota zero, como funciona o crédito e o que a Reforma prevê para o IPI.
 data: 2026-11-20
 categoria: Classificação Fiscal

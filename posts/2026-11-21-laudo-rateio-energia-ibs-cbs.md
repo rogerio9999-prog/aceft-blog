@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de rateio de energia elétrica no IBS e na CBS: quando o crédito amplo ainda exige medição"
+titulo_seo: "Laudo de rateio de energia no IBS e na CBS"
 resumo: No novo sistema a energia gera crédito, mas operações isentas, imunes ou com alíquota zero anulam o crédito na proporção. Veja como o laudo de rateio sustenta o percentual creditável de IBS e CBS.
 data: 2026-11-21
 categoria: CBS / IBS

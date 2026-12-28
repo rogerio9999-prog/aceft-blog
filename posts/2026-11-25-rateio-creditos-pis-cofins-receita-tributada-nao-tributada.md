@@ -1,5 +1,6 @@
 ---
 titulo: "Rateio de créditos de PIS e COFINS: apropriação direta ou proporcional quando a empresa tem receita tributada e não tributada"
+titulo_seo: "Rateio de créditos de PIS e COFINS: qual método"
 resumo: Quem vende parte tributada e parte não tributada não pode tomar o crédito cheio de PIS e COFINS. A lei dá dois métodos de rateio. Escolher o certo muda o valor do crédito e prende a empresa por todo o ano.
 data: 2026-11-25
 categoria: PIS e COFINS

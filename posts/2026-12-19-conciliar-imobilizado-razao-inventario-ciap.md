@@ -1,5 +1,6 @@
 ---
 titulo: "Conciliação do imobilizado: como fechar razão contábil, inventário físico e CIAP na mesma conta"
+titulo_seo: "Conciliação do imobilizado: razão, físico e CIAP"
 resumo: Quando o saldo contábil do imobilizado, o inventário físico e o CIAP contam histórias diferentes, a empresa perde crédito e aceita risco. Veja como montar a conciliação e tratar cada diferença.
 data: 2026-12-19
 categoria: Ativo Imobilizado

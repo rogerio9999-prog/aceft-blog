@@ -1,5 +1,6 @@
 ---
 titulo: "Refugo e retrabalho na indústria: o que o laudo precisa mostrar para manter o crédito de ICMS e evitar estorno"
+titulo_seo: "Refugo e retrabalho: como manter o crédito de ICMS"
 resumo: Parte da matéria-prima vira refugo no processo normal da fábrica. Veja como separar a perda inerente à produção da perda que exige estorno de ICMS e que provas o laudo deve reunir.
 data: 2026-12-12
 categoria: Laudos Técnicos

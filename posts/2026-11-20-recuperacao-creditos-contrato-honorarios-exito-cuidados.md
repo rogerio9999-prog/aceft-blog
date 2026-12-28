@@ -1,5 +1,6 @@
 ---
 titulo: "Contratar recuperação de créditos: cuidados com honorários de êxito, responsabilidade e promessas"
+titulo_seo: "Recuperação de créditos: cuidados no contrato"
 resumo: Honorário de êxito parece sem risco, mas quem responde pela compensação é a empresa. Veja as cláusulas que importam, os sinais de alerta e um exemplo do que acontece quando um crédito compensado cai.
 data: 2026-11-20
 categoria: Recuperação de Créditos

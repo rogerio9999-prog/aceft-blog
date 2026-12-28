@@ -1,5 +1,6 @@
 ---
 titulo: "Fábrica nova ou expansão: como o laudo de energia trata o período de ramp-up e de comissionamento"
+titulo_seo: "Laudo de energia em fábrica nova ou em expansão"
 resumo: Na partida de uma linha nova, a energia é consumida antes de a produção atingir o ritmo normal. Veja por que o índice do laudo não pode ser copiado do regime estável e como documentar cada fase.
 data: 2026-12-21
 categoria: Laudos Técnicos

@@ -1,5 +1,6 @@
 ---
 titulo: "Ativo imobilizado na due diligence: o que o comprador confere e como a mais-valia dos bens afeta o imposto depois da compra"
+titulo_seo: "Ativo imobilizado na due diligence: o que conferir"
 resumo: Na compra ou venda de uma empresa, o imobilizado é conferido bem a bem: existência, propriedade, valor e créditos fiscais. Veja o que costuma aparecer na due diligence e como o laudo de mais-valia, protocolado no prazo, gera dedução futura.
 data: 2026-11-20
 categoria: Ativo Imobilizado

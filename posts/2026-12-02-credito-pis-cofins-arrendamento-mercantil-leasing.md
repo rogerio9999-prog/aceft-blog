@@ -1,5 +1,6 @@
 ---
 titulo: "Leasing e crédito de PIS e COFINS: o que a empresa do Lucro Real pode descontar nas contraprestações"
+titulo_seo: "Leasing gera crédito de PIS e COFINS?"
 resumo: As contraprestações de arrendamento mercantil pago a pessoa jurídica geram crédito de PIS e COFINS no regime não cumulativo, com limites. Veja requisitos, exemplo de cálculo e os pontos que ainda geram discussão.
 data: 2026-12-02
 categoria: PIS e COFINS

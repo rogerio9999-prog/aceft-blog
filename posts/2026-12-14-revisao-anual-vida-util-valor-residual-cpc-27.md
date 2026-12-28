@@ -1,5 +1,6 @@
 ---
 titulo: "Revisão anual da vida útil e do valor residual: o que o CPC 27 exige e como fica a depreciação fiscal"
+titulo_seo: "Revisão anual da vida útil dos bens (CPC 27)"
 resumo: A empresa usa a mesma vida útil desde a compra da máquina, mas o uso mudou. Veja quando o CPC 27 pede revisão de vida útil e valor residual, como aplicar a mudança e o que muda na parte fiscal.
 data: 2026-12-14
 categoria: Ativo Imobilizado

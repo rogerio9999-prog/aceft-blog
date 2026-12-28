@@ -1,5 +1,6 @@
 ---
 titulo: "PER/DCOMP passo a passo: como compensar crédito de tributo federal sem cair em glosa"
+titulo_seo: "PER/DCOMP passo a passo: como compensar crédito"
 resumo: A compensação de tributos federais é feita pelo PER/DCOMP e extingue o débito sob condição de homologação em até 5 anos. Veja a sequência correta, os débitos que não podem ser compensados e um exemplo com Selic.
 data: 2026-11-20
 categoria: Recuperação de Créditos

@@ -1,5 +1,6 @@
 ---
 titulo: "NF-e cancelada ou denegada: conferir o status antes de tomar crédito de PIS e COFINS"
+titulo_seo: "NF-e cancelada ou denegada: confira o crédito"
 resumo: Nota cancelada depois da escrituração ou denegada pela Sefaz não sustenta crédito. Veja como cruzar o status das NF-e com a EFD-Contribuições e evitar glosa e estorno tardio.
 data: 2026-12-25
 categoria: PIS e COFINS

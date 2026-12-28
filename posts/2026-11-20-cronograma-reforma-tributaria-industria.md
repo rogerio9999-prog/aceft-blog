@@ -1,5 +1,6 @@
 ---
 titulo: "Cronograma da Reforma Tributária de 2026 a 2033: o que muda a cada ano para a indústria"
+titulo_seo: "Cronograma da Reforma Tributária: 2026 a 2033"
 resumo: A Reforma não acontece num dia só. De 2026 a 2033, PIS, COFINS, IPI, ICMS e ISS dão lugar a CBS, IBS e Imposto Seletivo em etapas. Veja o calendário ano a ano e o que a indústria precisa preparar em cada fase.
 data: 2026-11-20
 categoria: CBS / IBS

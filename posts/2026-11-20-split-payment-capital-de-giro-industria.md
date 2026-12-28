@@ -1,5 +1,6 @@
 ---
 titulo: "Split payment e capital de giro: como o recolhimento na liquidação pode afetar o caixa da indústria"
+titulo_seo: "Split payment e capital de giro na indústria"
 resumo: No split payment, o IBS e a CBS são separados no momento em que o cliente paga, antes de o dinheiro chegar ao fornecedor. Veja como a LC 214/2025 desenhou o mecanismo, o cronograma gradual e um exemplo ilustrativo de efeito no caixa.
 data: 2026-11-20
 categoria: CBS / IBS

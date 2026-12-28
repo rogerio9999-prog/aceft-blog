@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico de classificação para a cClassTrib: sustentar alíquota e regime no IBS e na CBS"
+titulo_seo: "Laudo técnico para a cClassTrib do IBS e da CBS"
 resumo: No novo sistema, a alíquota depende da classificação do produto ou serviço. Um enquadramento errado gera débito a mais ou risco de autuação. Veja como o laudo técnico sustenta a classificação para IBS e CBS.
 data: 2026-11-21
 categoria: CBS / IBS

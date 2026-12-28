@@ -1,5 +1,6 @@
 ---
 titulo: "Habilitação de crédito judicial na Receita Federal: o passo que vem depois de ganhar a ação"
+titulo_seo: "Habilitação de crédito judicial na Receita"
 resumo: A decisão transitou em julgado, mas o crédito só pode ser compensado depois de habilitado na Receita. Veja documentos, prazos, o efeito da LC 236/2026, o limite mensal para créditos grandes e um exemplo.
 data: 2026-11-20
 categoria: Recuperação de Créditos

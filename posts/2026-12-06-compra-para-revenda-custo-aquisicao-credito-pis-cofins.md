@@ -1,5 +1,6 @@
 ---
 titulo: "Compra para revenda: o que entra no custo de aquisição e na base do crédito de PIS e COFINS"
+titulo_seo: "Compra para revenda: base do crédito de PIS/COFINS"
 resumo: No Lucro Real, o crédito sobre mercadoria para revenda depende do custo de aquisição. Veja o que costuma compor esse custo, onde há discussão e como conferir a base na EFD-Contribuições.
 data: 2026-12-06
 categoria: PIS e COFINS

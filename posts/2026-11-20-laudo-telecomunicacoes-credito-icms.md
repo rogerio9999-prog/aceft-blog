@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS sobre serviços de comunicação: quem pode creditar e como calcular a parcela das exportações"
+titulo_seo: "Crédito de ICMS sobre telecomunicações: quem tem"
 resumo: Telefonia, links de dados e internet aparecem em toda empresa, mas o crédito de ICMS sobre comunicação é restrito. Veja as três hipóteses da Lei Kandir, a conta da proporção exportada e o que um levantamento técnico separa.
 data: 2026-11-20
 categoria: Laudos Técnicos

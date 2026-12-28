@@ -1,5 +1,6 @@
 ---
 titulo: "Plano de trabalho para a Reforma Tributária: quem faz o quê em fiscal, TI, contabilidade e comercial"
+titulo_seo: "Plano de trabalho para a Reforma Tributária"
 resumo: A Reforma não é só tarefa do fiscal. Veja como dividir as frentes entre fiscal, TI, contabilidade, compras e comercial, com entregas e perguntas que cada área precisa responder.
 data: 2026-12-16
 categoria: CBS / IBS

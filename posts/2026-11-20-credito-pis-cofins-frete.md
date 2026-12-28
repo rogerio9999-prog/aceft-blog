@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre frete: compra, venda e transferência entre filiais"
+titulo_seo: "Crédito de PIS e COFINS sobre frete: quando há"
 resumo: O frete na compra de insumos e o frete na venda geram crédito de PIS e COFINS por caminhos diferentes. Já o frete de produto acabado entre filiais não gera, segundo súmula do CARF. Veja cada caso, com exemplo.
 data: 2026-11-20
 categoria: PIS e COFINS

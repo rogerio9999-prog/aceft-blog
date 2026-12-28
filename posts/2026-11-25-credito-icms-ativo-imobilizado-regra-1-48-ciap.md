@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS do ativo imobilizado: a regra do 1/48 e por que o CIAP controla cada parcela"
+titulo_seo: "Crédito de ICMS do imobilizado: a regra do 1/48"
 resumo: Comprou máquina com ICMS na nota? O crédito não entra de uma vez. A Lei Kandir manda apropriar em 48 parcelas mensais, ainda por cima proporcional às saídas tributadas. Veja como a conta funciona.
 data: 2026-11-25
 categoria: Créditos de ICMS

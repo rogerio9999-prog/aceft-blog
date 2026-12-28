@@ -1,5 +1,6 @@
 ---
 titulo: "CIAP na Reforma Tributária: o que acontece com o crédito de ICMS dos ativos comprados antes de 2033"
+titulo_seo: "CIAP na Reforma Tributária: ativos antes de 2033"
 resumo: Bens do ativo comprados até 2032 continuam gerando crédito de ICMS em 48 parcelas. As parcelas que sobrarem em 2033 viram compensação com o IBS, desde que homologadas. Veja as regras da LC 227/2026 e um exemplo.
 data: 2026-11-20
 categoria: CBS / IBS

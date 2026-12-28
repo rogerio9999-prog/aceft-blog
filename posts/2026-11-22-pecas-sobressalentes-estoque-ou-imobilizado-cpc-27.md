@@ -1,5 +1,6 @@
 ---
 titulo: "Peça sobressalente de grande valor: estoque ou ativo imobilizado? O que diz o CPC 27"
+titulo_seo: "Peça sobressalente: estoque ou imobilizado?"
 resumo: Um motor reserva de R$ 180 mil parado no almoxarifado é estoque ou imobilizado? A classificação muda a depreciação, o resultado e o controle patrimonial. Veja o critério do CPC 27.
 data: 2026-11-22
 categoria: Ativo Imobilizado

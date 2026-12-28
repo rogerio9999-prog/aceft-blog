@@ -1,5 +1,6 @@
 ---
 titulo: "Devolução de vendas e PIS e COFINS: quando o cliente devolve a mercadoria e a empresa pode ter direito a crédito"
+titulo_seo: "Devolução de venda dá crédito de PIS e COFINS?"
 resumo: Mercadoria devolvida pelo cliente costuma ser tratada só como estorno de venda. No regime não cumulativo, a lei prevê um crédito próprio sobre bens recebidos em devolução. Veja os requisitos e os erros de escrituração.
 data: 2026-11-29
 categoria: PIS e COFINS

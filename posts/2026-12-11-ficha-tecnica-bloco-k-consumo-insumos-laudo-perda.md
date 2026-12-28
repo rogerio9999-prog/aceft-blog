@@ -1,5 +1,6 @@
 ---
 titulo: "Ficha técnica e Bloco K da EFD ICMS/IPI: como o fisco confronta consumo, produção e perda"
+titulo_seo: "Bloco K e ficha técnica: como o fisco vê a perda"
 resumo: O fisco cruza o que a fábrica diz que consumiu com o que diz que produziu. Se a ficha técnica não fecha com o Bloco K, a perda vira questionamento sobre o crédito de ICMS. Veja como alinhar os dois.
 data: 2026-12-11
 categoria: Laudos Técnicos

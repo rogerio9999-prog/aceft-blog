@@ -1,5 +1,6 @@
 ---
 titulo: "Inventário do imobilizado na mineração: como contar equipamentos móveis, frota de mina e bens em frente de lavra"
+titulo_seo: "Inventário do imobilizado em mineradoras"
 resumo: Caminhões, escavadeiras e britadores mudam de lugar e acumulam horas de uso. Veja como adaptar o inventário do imobilizado a esse cenário para evitar depreciação indevida e crédito de CIAP errado.
 data: 2026-12-27
 categoria: Ativo Imobilizado

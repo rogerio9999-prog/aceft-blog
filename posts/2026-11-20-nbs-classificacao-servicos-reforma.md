@@ -1,5 +1,6 @@
 ---
 titulo: "NBS: a classificação dos serviços que ganha peso com o IBS e a CBS"
+titulo_seo: "NBS: a classificação de serviços no IBS e na CBS"
 resumo: A Nomenclatura Brasileira de Serviços existe desde 2012, mas pouca empresa usava. Com a Reforma, a NBS passa a definir reduções de alíquota de IBS e CBS. Veja como ela funciona e o que muda para quem presta e contrata serviços.
 data: 2026-11-20
 categoria: Classificação Fiscal

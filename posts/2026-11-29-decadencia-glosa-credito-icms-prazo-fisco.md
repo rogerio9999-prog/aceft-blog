@@ -1,5 +1,6 @@
 ---
 titulo: "Quanto tempo o fisco tem para glosar um crédito de ICMS: decadência, prazo de cinco anos e o que a empresa deve guardar"
+titulo_seo: "Prazo do fisco para glosar crédito de ICMS"
 resumo: O crédito de ICMS aproveitado há anos pode ser questionado em fiscalização? Entenda a lógica da decadência no CTN, por que o prazo muda conforme houve ou não pagamento e como a empresa organiza a prova.
 data: 2026-11-29
 categoria: Créditos de ICMS

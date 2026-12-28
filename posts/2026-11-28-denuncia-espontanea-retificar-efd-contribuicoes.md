@@ -1,5 +1,6 @@
 ---
 titulo: "Retificou a EFD-Contribuições e deu imposto a pagar? Denúncia espontânea, multa e juros"
+titulo_seo: "Denúncia espontânea ao retificar a EFD"
 resumo: Na revisão de PIS e COFINS, a empresa às vezes encontra crédito usado a maior. Pagar antes de qualquer procedimento fiscal pode afastar a multa de ofício. Veja o que a denúncia espontânea cobre e o que ela não cobre.
 data: 2026-11-28
 categoria: PIS e COFINS

@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de inventário do ativo imobilizado para o crédito de IBS e CBS sobre bens de capital"
+titulo_seo: "Laudo do imobilizado para crédito de IBS e CBS"
 resumo: O crédito integral e imediato na compra de bens de capital e o CIAP residual até 2032 dependem de saber o que a empresa tem. Veja como o inventário físico sustenta crédito e ressarcimento no novo sistema.
 data: 2026-11-21
 categoria: CBS / IBS

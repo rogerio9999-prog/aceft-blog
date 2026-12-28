@@ -1,5 +1,6 @@
 ---
 titulo: "Inventário do ativo e seguro patrimonial: por que o valor segurado errado reduz a indenização no sinistro"
+titulo_seo: "Seguro patrimonial: por que ter inventário em dia"
 resumo: Seguro contratado pelo valor contábil, sem inventário atualizado, costuma deixar a fábrica subsegurada. Veja a diferença entre valor contábil, de mercado e de reposição, como funciona o rateio do Código Civil e um exemplo.
 data: 2026-11-20
 categoria: Ativo Imobilizado

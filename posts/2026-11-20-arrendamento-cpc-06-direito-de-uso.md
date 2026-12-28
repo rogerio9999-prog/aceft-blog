@@ -1,5 +1,6 @@
 ---
 titulo: "Arrendamentos pelo CPC 06: o aluguel que vira ativo de direito de uso e o que acontece no IRPJ e no PIS e na COFINS"
+titulo_seo: "CPC 06: o aluguel que vira ativo no balanço"
 resumo: Pelo CPC 06 (R2), o galpão alugado entra no balanço como direito de uso e passivo de arrendamento. Para o fisco, quase nada muda. Veja como funciona, as isenções, um exemplo de cálculo e os ajustes no e-Lalur.
 data: 2026-11-20
 categoria: Ativo Imobilizado

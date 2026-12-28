@@ -1,5 +1,6 @@
 ---
 titulo: "Saldo credor de PIS e COFINS do exportador: como transformar crédito acumulado em dinheiro"
+titulo_seo: "Exportador: ressarcimento de PIS e COFINS"
 resumo: Quem exporta acumula crédito de PIS e COFINS que não tem débito para absorver. A lei permite compensar com outros tributos federais ou pedir ressarcimento em dinheiro. Veja como e com quais cuidados.
 data: 2026-11-24
 categoria: PIS e COFINS

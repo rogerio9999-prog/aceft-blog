@@ -1,5 +1,6 @@
 ---
 titulo: "Perdas elétricas internas no laudo de energia: como tratar transformador e cabeamento no crédito de ICMS"
+titulo_seo: "Perdas elétricas internas no laudo de energia"
 resumo: A fatura mostra um consumo e os medidores internos mostram outro. A diferença (perdas na rede da fábrica) precisa de critério no laudo, ou o rateio do crédito de ICMS fica frágil na fiscalização.
 data: 2026-12-07
 categoria: Laudos Técnicos

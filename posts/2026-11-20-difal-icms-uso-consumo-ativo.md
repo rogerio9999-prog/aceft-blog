@@ -1,5 +1,6 @@
 ---
 titulo: "DIFAL de ICMS na compra de uso e consumo e de ativo: quando pagar e quando vira crédito"
+titulo_seo: "DIFAL de uso e consumo e ativo: quando pagar"
 resumo: Comprou máquina ou material de consumo de outro estado? Há diferencial de alíquotas a pagar ao estado de destino. Veja a base legal, o cálculo com base única e base dupla e o que pode voltar como crédito pelo CIAP.
 data: 2026-11-20
 categoria: Créditos de ICMS

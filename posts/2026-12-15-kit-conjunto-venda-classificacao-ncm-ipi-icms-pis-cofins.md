@@ -1,5 +1,6 @@
 ---
 titulo: "Venda de kit ou conjunto: como classificar na NCM e o que muda no IPI, no ICMS e no PIS/COFINS"
+titulo_seo: "Venda de kit: como classificar na NCM"
 resumo: Quando a empresa vende vários produtos juntos, a NCM do conjunto pode ser diferente da de cada item. Veja a lógica das regras gerais de interpretação e os reflexos na tributação e no cadastro.
 data: 2026-12-15
 categoria: Classificação Fiscal

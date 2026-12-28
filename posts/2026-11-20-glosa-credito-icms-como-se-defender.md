@@ -1,5 +1,6 @@
 ---
 titulo: "Glosa de crédito de ICMS: o que fazer quando o fiscal não aceita o crédito"
+titulo_seo: "Glosa de crédito de ICMS: como se defender"
 resumo: A glosa de crédito de ICMS costuma vir com multa e juros. Veja por que o fisco glosa, como ler o auto de infração, os prazos de defesa (com o exemplo de Minas Gerais) e o que separa uma defesa forte de uma fraca.
 data: 2026-11-20
 categoria: Créditos de ICMS

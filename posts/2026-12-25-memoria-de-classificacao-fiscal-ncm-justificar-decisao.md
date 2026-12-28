@@ -1,5 +1,6 @@
 ---
 titulo: "Memória de classificação fiscal: como documentar a decisão de NCM de cada produto"
+titulo_seo: "Memória de classificação fiscal: como documentar"
 resumo: Uma NCM sem justificativa registrada vira palpite na fiscalização. Veja o que registrar na memória de classificação para defender a escolha e facilitar a revisão do cadastro.
 data: 2026-12-25
 categoria: Classificação Fiscal

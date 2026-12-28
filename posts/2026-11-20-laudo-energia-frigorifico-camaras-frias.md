@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS da energia em frigoríficos: câmaras frias, túneis de congelamento e o que entra no laudo"
+titulo_seo: "Laudo de energia em frigorífico: crédito de ICMS"
 resumo: No frigorífico, a refrigeração consome boa parte da energia. Veja quais câmaras costumam ser tratadas como processo industrial, onde está a discussão, o efeito das exportações e um exemplo com dois cenários.
 data: 2026-11-20
 categoria: Laudos Técnicos

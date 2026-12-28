@@ -1,5 +1,6 @@
 ---
 titulo: "NCM errada no cadastro de produtos: o efeito em IPI, ICMS e PIS/COFINS e como revisar"
+titulo_seo: "NCM errada no cadastro: como revisar os produtos"
 resumo: Um código NCM incorreto muda a alíquota de IPI, o regime de ICMS e o tratamento de PIS e COFINS. Veja como revisar o cadastro de produtos e por que isso importa para a Reforma Tributária.
 data: 2026-11-21
 categoria: Classificação Fiscal

@@ -1,5 +1,6 @@
 ---
 titulo: "O que acontece com os créditos de PIS e COFINS quando a CBS entrar em 2027"
+titulo_seo: "Créditos de PIS e COFINS com a CBS em 2027"
 resumo: PIS e COFINS deixam de existir em 2027, mas os créditos não usados continuam valendo. Veja como a LC 214/2025 trata o saldo credor, os créditos sobre depreciação, as devoluções e o estoque, com exemplo ilustrativo.
 data: 2026-11-20
 categoria: CBS / IBS

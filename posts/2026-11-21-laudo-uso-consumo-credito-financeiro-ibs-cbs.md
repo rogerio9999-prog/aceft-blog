@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico de uso e consumo: mapear o que gera crédito financeiro de IBS e CBS"
+titulo_seo: "Laudo de uso e consumo para crédito de IBS e CBS"
 resumo: O crédito amplo abrange uso e consumo, mas exclui o uso pessoal e tem ressalvas. Veja como um laudo de uso e destino separa o que gera crédito do que fica de fora no IBS e na CBS.
 data: 2026-11-21
 categoria: CBS / IBS

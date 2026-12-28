@@ -1,5 +1,6 @@
 ---
 titulo: "O crédito tributário recuperado paga IRPJ e CSLL? Quando o valor vira receita tributável e o que fica de fora"
+titulo_seo: "Crédito recuperado paga IRPJ e CSLL?"
 resumo: O tributo recuperado que antes foi deduzido volta a ser tributado pelo IRPJ e pela CSLL, mas o momento depende da origem do crédito. Veja a regra do ADI SRF 25/2003, a exceção da Selic e um exemplo.
 data: 2026-11-20
 categoria: Recuperação de Créditos

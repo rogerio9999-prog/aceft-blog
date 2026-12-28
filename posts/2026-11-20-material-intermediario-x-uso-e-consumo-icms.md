@@ -1,5 +1,6 @@
 ---
 titulo: "Material intermediário ou uso e consumo? O que o STJ decidiu sobre o crédito de ICMS e o que falta o STF decidir"
+titulo_seo: "Material intermediário ou uso e consumo no ICMS?"
 resumo: Facas, telas, eletrodos e outros itens que se desgastam no processo geram crédito de ICMS? Veja a posição do STJ desde 2023, o Tema 1.465 no STF, a regra restritiva de Minas Gerais e como documentar a classificação.
 data: 2026-11-20
 categoria: Créditos de ICMS

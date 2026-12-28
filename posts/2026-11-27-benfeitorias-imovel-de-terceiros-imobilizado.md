@@ -1,5 +1,6 @@
 ---
 titulo: "Obra em imóvel alugado: como registrar e depreciar benfeitorias no ativo imobilizado"
+titulo_seo: "Obra em imóvel alugado: como depreciar benfeitoria"
 resumo: A empresa reformou o galpão alugado e lançou tudo como despesa, ou como imobilizado com vida útil de prédio. As duas escolhas podem estar erradas. Veja como tratar benfeitorias em imóvel de terceiros.
 data: 2026-11-27
 categoria: Ativo Imobilizado

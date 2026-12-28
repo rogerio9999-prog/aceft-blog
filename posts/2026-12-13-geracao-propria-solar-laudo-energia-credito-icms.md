@@ -1,5 +1,6 @@
 ---
 titulo: "Geração própria de energia solar: como o laudo separa o consumo do processo e preserva o crédito de ICMS"
+titulo_seo: "Energia solar própria e o laudo de crédito de ICMS"
 resumo: A fábrica instalou painéis solares e a fatura da distribuidora encolheu. Veja por que o laudo de energia precisa olhar o consumo total, e não só a fatura, para sustentar o crédito de ICMS.
 data: 2026-12-13
 categoria: Laudos Técnicos

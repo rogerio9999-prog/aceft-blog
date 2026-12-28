@@ -1,5 +1,6 @@
 ---
 titulo: "Peças, graxas e lubrificantes de manutenção: quando dão crédito de ICMS e quando são uso e consumo"
+titulo_seo: "Peças e lubrificantes: quando há crédito de ICMS"
 resumo: Material de manutenção costuma ser tratado como uso e consumo por padrão. Veja o critério para separar o que se consome no processo do que não gera crédito e como documentar a classificação.
 data: 2026-12-26
 categoria: Créditos de ICMS
