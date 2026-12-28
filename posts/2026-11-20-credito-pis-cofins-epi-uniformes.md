@@ -1,5 +1,6 @@
 ---
 titulo: "EPI e uniforme geram crédito de PIS e COFINS? Onde a Receita traça a linha"
+titulo_seo: "EPI e uniforme geram crédito de PIS e COFINS?"
 resumo: O EPI dos trabalhadores da produção é insumo para fins de PIS e COFINS, pelo critério da relevância por imposição legal. O uniforme comum, segundo a Receita, não é. Veja a regra, as exceções e como documentar.
 data: 2026-11-20
 categoria: PIS e COFINS

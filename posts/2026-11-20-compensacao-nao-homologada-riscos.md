@@ -1,5 +1,6 @@
 ---
 titulo: "Compensação não homologada: o que acontece, quanto custa e como se defender"
+titulo_seo: "Compensação não homologada: riscos e defesa"
 resumo: Quando a Receita não homologa uma compensação, o débito volta com multa de mora e juros e a empresa tem 30 dias para pagar ou contestar. Veja o rito, as multas que ainda se aplicam após o STF e um exemplo de cálculo.
 data: 2026-11-20
 categoria: Recuperação de Créditos

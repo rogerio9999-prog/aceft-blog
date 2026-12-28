@@ -1,5 +1,6 @@
 ---
 titulo: "Transferência de bens do imobilizado entre filiais: controle patrimonial, ICMS depois da LC 204/2023 e o CIAP"
+titulo_seo: "Transferência de imobilizado entre filiais e CIAP"
 resumo: Mover uma máquina de uma filial para outra não gera receita, mas mexe no ICMS, no CIAP, na depreciação por centro de custo e no controle patrimonial. Veja o que conferir antes de emitir a nota de transferência.
 data: 2026-11-20
 categoria: Ativo Imobilizado

@@ -1,5 +1,6 @@
 ---
 titulo: "Revisão de PIS e COFINS dos últimos 5 anos: por quais contas do razão começar"
+titulo_seo: "Revisão de PIS e COFINS: por quais contas começar"
 resumo: Revisar cinco anos de PIS e COFINS sem critério consome meses. Veja como priorizar as contas do razão por volume, dúvida jurídica e qualidade de prova, antes de abrir o primeiro SPED.
 data: 2026-12-21
 categoria: Recuperação de Créditos

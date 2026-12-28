@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre armazenagem na venda: o que o contrato com o operador logístico precisa mostrar"
+titulo_seo: "Crédito de PIS e COFINS sobre armazenagem na venda"
 resumo: A armazenagem de mercadoria na operação de venda pode gerar crédito de PIS e COFINS, mas o pacote do operador logístico mistura serviços diferentes. Veja como separar e documentar.
 data: 2026-12-03
 categoria: PIS e COFINS

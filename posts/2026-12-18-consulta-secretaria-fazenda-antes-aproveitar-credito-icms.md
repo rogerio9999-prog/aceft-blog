@@ -1,5 +1,6 @@
 ---
 titulo: "Consulta à Secretaria de Fazenda antes de aproveitar crédito de ICMS: quando vale a pena"
+titulo_seo: "Consulta à SEFAZ antes do crédito: vale a pena?"
 resumo: Quando a lei não deixa claro se o crédito de ICMS existe, a consulta ao fisco estadual traz segurança, mas tem custo e riscos. Veja quando fazer, como formular e o que guardar.
 data: 2026-12-18
 categoria: Créditos de ICMS

@@ -1,5 +1,6 @@
 ---
 titulo: "Guarda de documentos e crédito de PIS e COFINS: o que manter para provar cada gasto nos últimos 5 anos"
+titulo_seo: "Crédito de PIS e COFINS: que documentos guardar"
 resumo: O crédito de PIS e COFINS dos últimos cinco anos só se recupera se a empresa consegue provar cada gasto. Veja quais documentos guardar, por quanto tempo e como organizá-los antes da revisão fiscal.
 data: 2026-12-15
 categoria: PIS e COFINS

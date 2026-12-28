@@ -1,5 +1,6 @@
 ---
 titulo: "As Regras Gerais de Interpretação do Sistema Harmonizado: como usar as RGI para classificar na NCM"
+titulo_seo: "Regras Gerais de Interpretação (RGI) da NCM"
 resumo: As seis Regras Gerais de Interpretação decidem a NCM de produtos incompletos, misturas, kits e embalagens. Entenda a ordem de aplicação de cada uma, com exemplos da indústria.
 data: 2026-11-20
 categoria: Classificação Fiscal

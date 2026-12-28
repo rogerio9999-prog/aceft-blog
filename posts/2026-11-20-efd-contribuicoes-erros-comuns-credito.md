@@ -1,5 +1,6 @@
 ---
 titulo: "EFD-Contribuições: os erros de escrituração que fazem a empresa perder crédito de PIS e COFINS"
+titulo_seo: "EFD-Contribuições: erros que fazem perder crédito"
 resumo: Muito crédito de PIS e COFINS se perde na escrituração, e não na interpretação da lei. Veja os erros mais comuns na EFD-Contribuições, em quais registros eles aparecem e como conferir.
 data: 2026-11-20
 categoria: PIS e COFINS

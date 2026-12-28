@@ -1,5 +1,6 @@
 ---
 titulo: "Teste de recuperabilidade do imobilizado (impairment, CPC 01): quando fazer, como calcular e o efeito no IRPJ"
+titulo_seo: "Impairment do imobilizado (CPC 01): como calcular"
 resumo: Quando uma linha de produção vale menos do que mostra o balanço, o CPC 01 exige reconhecer a perda. Veja os indícios que obrigam o teste, o cálculo do valor recuperável com exemplo e por que a perda não é dedutível de imediato.
 data: 2026-11-20
 categoria: Ativo Imobilizado

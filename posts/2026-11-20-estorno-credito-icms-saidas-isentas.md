@@ -1,5 +1,6 @@
 ---
 titulo: "Estorno de crédito de ICMS: quando o crédito tomado na entrada precisa ser devolvido"
+titulo_seo: "Estorno de crédito de ICMS: quando é obrigatório"
 resumo: Saída isenta, redução de base, perda, furto ou uso fora da atividade podem obrigar o estorno do crédito de ICMS. Veja as hipóteses da Lei Kandir, o que o STF decidiu sobre redução de base e como calcular.
 data: 2026-11-20
 categoria: Créditos de ICMS

@@ -1,5 +1,6 @@
 ---
 titulo: "Parada de manutenção programada e o índice do laudo de energia: como evitar crédito de ICMS a maior"
+titulo_seo: "Parada de manutenção e o índice do laudo de energia"
 resumo: Meses de parada de fábrica têm consumo de energia diferente do mês normal. Veja como tratar a parada no laudo para não aplicar um índice de aproveitamento que não representa o período.
 data: 2026-12-24
 categoria: Laudos Técnicos

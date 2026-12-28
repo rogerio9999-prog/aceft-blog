@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS em Minas Gerais: um mapa das regras do RICMS/MG 2023"
+titulo_seo: "Crédito de ICMS em Minas Gerais: regras do RICMS"
 resumo: Para indústrias e comércios mineiros, um guia de onde estão as regras de crédito de ICMS no RICMS/MG 2023, o que gera crédito, o que é vedado, quando estornar e como corrigir créditos não aproveitados.
 data: 2026-11-20
 categoria: Créditos de ICMS

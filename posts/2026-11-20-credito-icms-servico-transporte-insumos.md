@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS no transporte de insumos: requisitos do CT-e, autônomos, redespacho e armadilhas"
+titulo_seo: "Crédito de ICMS no transporte de insumos"
 resumo: O frete que traz matéria-prima para a fábrica gera crédito de ICMS, mas só se o documento estiver certo e a empresa for a tomadora. Veja os requisitos, os casos de autônomo, redespacho e transportadora do Simples.
 data: 2026-11-20
 categoria: Créditos de ICMS

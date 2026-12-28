@@ -1,5 +1,6 @@
 ---
 titulo: "Quando refazer o laudo de energia: nova linha, equipamento trocado e o índice de crédito de ICMS que ficou velho"
+titulo_seo: "Quando refazer o laudo de energia da fábrica"
 resumo: O laudo de energia retrata a fábrica no dia da medição. Se o processo mudou, o índice de crédito de ICMS pode estar errado, para cima ou para baixo. Veja quais mudanças exigem revisão e como documentá-las.
 data: 2026-12-10
 categoria: Laudos Técnicos

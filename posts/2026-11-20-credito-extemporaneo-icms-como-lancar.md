@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito extemporâneo de ICMS: como lançar crédito esquecido de períodos anteriores e os cuidados por estado"
+titulo_seo: "Crédito extemporâneo de ICMS: como lançar"
 resumo: Crédito de ICMS não aproveitado na época pode ser lançado depois, dentro de cinco anos da emissão do documento. Veja como a EFD ICMS/IPI trata documentos extemporâneos, a regra de Minas Gerais, a questão da correção e um exemplo de prazo.
 data: 2026-11-20
 categoria: Créditos de ICMS

@@ -1,5 +1,6 @@
 ---
 titulo: "Custos de desmontagem e recuperação de área no custo do imobilizado: o que diz o CPC 27"
+titulo_seo: "Custos de desmontagem no valor do imobilizado"
 resumo: A estimativa de custos para desmontar um bem e restaurar o local pode compor o custo do imobilizado. Veja como o CPC 27 trata o tema, o efeito na depreciação e os cuidados fiscais.
 data: 2026-12-24
 categoria: Ativo Imobilizado

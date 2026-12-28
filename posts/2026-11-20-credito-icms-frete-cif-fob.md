@@ -1,5 +1,6 @@
 ---
 titulo: "Frete CIF e FOB no ICMS: quem tem direito ao crédito na compra e na venda"
+titulo_seo: "Frete CIF e FOB: quem tem o crédito de ICMS"
 resumo: Na venda CIF o frete entra na base do ICMS da nota; na FOB, quem contrata o transporte é o comprador. Veja quem se credita de quê em cada modalidade, com exemplo e os erros mais comuns.
 data: 2026-11-20
 categoria: Créditos de ICMS

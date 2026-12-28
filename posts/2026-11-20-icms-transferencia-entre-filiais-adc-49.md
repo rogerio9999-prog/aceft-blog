@@ -1,5 +1,6 @@
 ---
 titulo: "Transferência entre filiais depois da ADC 49: o que mudou no ICMS e como fica o crédito"
+titulo_seo: "ICMS na transferência entre filiais após a ADC 49"
 resumo: O STF afastou o ICMS na transferência entre estabelecimentos do mesmo titular, e a LC 204/2023 e o Convênio ICMS 109/2024 regularam a transferência do crédito. Veja as regras, a opção de tributar e um exemplo.
 data: 2026-11-20
 categoria: Créditos de ICMS

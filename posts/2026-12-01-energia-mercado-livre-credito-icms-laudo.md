@@ -1,5 +1,6 @@
 ---
 titulo: "Energia no mercado livre: onde está o ICMS e o que o laudo precisa mostrar para sustentar o crédito"
+titulo_seo: "Energia no mercado livre: laudo e crédito de ICMS"
 resumo: Quem migrou para o mercado livre de energia recebe mais de um documento e o ICMS pode estar em cada um deles. Veja como separar as cobranças, ratear o consumo e montar a prova do crédito.
 data: 2026-12-01
 categoria: Créditos de ICMS

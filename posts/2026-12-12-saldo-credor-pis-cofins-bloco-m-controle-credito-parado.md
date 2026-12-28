@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS que sobra no mês: como acompanhar o saldo no Bloco M e não deixar o crédito parado"
+titulo_seo: "Saldo de PIS e COFINS no Bloco M: como controlar"
 resumo: Quando os créditos superam os débitos de PIS e COFINS, o saldo é transportado para o mês seguinte. Veja como acompanhar esse saldo na EFD-Contribuições, conferir a conta e decidir entre manter, compensar ou pedir ressarcimento.
 data: 2026-12-12
 categoria: PIS e COFINS

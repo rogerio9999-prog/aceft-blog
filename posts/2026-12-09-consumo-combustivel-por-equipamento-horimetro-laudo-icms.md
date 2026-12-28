@@ -1,5 +1,6 @@
 ---
 titulo: "Consumo de combustível por equipamento: horímetro, abastecimento e a prova do uso na produção para o crédito de ICMS"
+titulo_seo: "Laudo de combustível: como usar o horímetro no ICMS"
 resumo: Sem controle por equipamento, o diesel da empresa vira uma conta única que o fiscal questiona. Veja como horímetro, ordem de abastecimento e laudo separam o consumo produtivo do administrativo.
 data: 2026-12-09
 categoria: Laudos Técnicos

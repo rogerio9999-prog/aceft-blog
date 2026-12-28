@@ -1,5 +1,6 @@
 ---
 titulo: "Saneamento do cadastro de produtos no ERP: como revisar NCM e dados fiscais sem parar a empresa"
+titulo_seo: "Saneamento do cadastro de produtos no ERP"
 resumo: O cadastro de produtos alimenta todas as notas fiscais. Veja um método em etapas para revisar NCM, CEST, origem e campos de IBS e CBS no ERP, com amostragem, priorização e controle de mudanças.
 data: 2026-11-20
 categoria: Classificação Fiscal

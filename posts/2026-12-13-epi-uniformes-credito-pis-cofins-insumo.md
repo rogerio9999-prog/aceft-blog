@@ -1,5 +1,6 @@
 ---
 titulo: "EPI e uniformes geram crédito de PIS e COFINS? Como separar o gasto da produção do gasto administrativo"
+titulo_seo: "EPI e uniformes: separe produção e administrativo"
 resumo: A empresa compra luvas, botas e uniformes todo mês e não sabe se pode tomar crédito de PIS e COFINS. Veja o raciocínio do conceito de insumo e como documentar o gasto por setor.
 data: 2026-12-13
 categoria: PIS e COFINS

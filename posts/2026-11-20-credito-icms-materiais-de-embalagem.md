@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS sobre embalagens: o que vai com o produto gera crédito, o que volta para a fábrica não"
+titulo_seo: "Crédito de ICMS sobre embalagens: o que gera"
 resumo: Embalagem que sai junto com o produto tributado costuma gerar crédito de ICMS como insumo. Pallets retornáveis, materiais do almoxarifado e embalagens de escritório seguem outras regras. Veja como separar, com exemplo.
 data: 2026-11-20
 categoria: Créditos de ICMS

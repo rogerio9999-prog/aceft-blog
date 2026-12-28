@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico como prova na fiscalização do IBS e da CBS: registro, medição e metodologia"
+titulo_seo: "Laudo técnico como prova no IBS e na CBS"
 resumo: Crédito amplo não dispensa prova. Na fiscalização do IBS e da CBS, rateio, perda e classificação continuam sendo sustentados por laudo. Veja o que faz um laudo resistir ao questionamento do fisco.
 data: 2026-11-21
 categoria: CBS / IBS

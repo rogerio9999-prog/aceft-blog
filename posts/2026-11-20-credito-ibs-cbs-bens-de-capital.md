@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de IBS e CBS na compra de máquinas e equipamentos: o que muda em relação ao CIAP"
+titulo_seo: "Crédito de IBS e CBS na compra de máquinas"
 resumo: A LC 214/2025 assegura crédito integral e imediato de IBS e CBS na aquisição de bens de capital, com prazo menor de ressarcimento. Compare com o CIAP de 1/48 do ICMS e veja um exemplo ilustrativo.
 data: 2026-11-20
 categoria: CBS / IBS

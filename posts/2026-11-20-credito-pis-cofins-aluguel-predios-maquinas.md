@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre aluguel de prédios, máquinas e equipamentos"
+titulo_seo: "Aluguel de prédios e máquinas: crédito PIS/COFINS"
 resumo: O aluguel pago a pessoa jurídica de prédios, máquinas e equipamentos usados na atividade gera crédito de PIS e COFINS no Lucro Real, inclusive o do escritório. Veja os limites: locador pessoa física, veículos e bens que já foram da empresa.
 data: 2026-11-20
 categoria: PIS e COFINS

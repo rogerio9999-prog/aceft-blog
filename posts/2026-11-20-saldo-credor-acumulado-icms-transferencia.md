@@ -1,5 +1,6 @@
 ---
 titulo: "Saldo credor acumulado de ICMS: como usar, transferir e não deixar o crédito parado"
+titulo_seo: "Saldo credor de ICMS: como usar ou transferir"
 resumo: Exportadoras e empresas com saídas sem débito acumulam saldo credor de ICMS. A Lei Kandir permite imputar e transferir esse saldo, mas o caminho depende do estado. Veja as regras e um exemplo do custo de esperar.
 data: 2026-11-20
 categoria: Créditos de ICMS

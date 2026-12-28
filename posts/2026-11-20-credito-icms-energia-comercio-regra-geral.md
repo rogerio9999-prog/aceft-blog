@@ -1,5 +1,6 @@
 ---
 titulo: "Comércio pode se creditar do ICMS da energia elétrica? A regra geral e as exceções"
+titulo_seo: "Comércio tem crédito de ICMS sobre energia?"
 resumo: Pela Lei Kandir, o comércio comum não credita o ICMS da energia até 2033. Veja por que, quais são as exceções previstas em lei, o que o STJ decidiu sobre supermercados e quanto custa errar.
 data: 2026-11-20
 categoria: Créditos de ICMS

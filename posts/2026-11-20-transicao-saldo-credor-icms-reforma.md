@@ -1,5 +1,6 @@
 ---
 titulo: "Saldo credor de ICMS na Reforma Tributária: o que acontece com ele depois de 2032"
+titulo_seo: "Saldo credor de ICMS na Reforma: depois de 2032"
 resumo: O ICMS acaba em 2033, mas o saldo credor acumulado não se perde. A LC 227/2026 detalhou homologação, prazos, compensação com IBS em 240 parcelas, transferência e ressarcimento. Veja as regras e um exemplo.
 data: 2026-11-20
 categoria: CBS / IBS

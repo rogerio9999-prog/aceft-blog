@@ -1,5 +1,6 @@
 ---
 titulo: "Máquina à venda ainda é imobilizado? O que muda com o CPC 31 na depreciação, no balanço e no CIAP"
+titulo_seo: "Máquina à venda ainda é imobilizado? Veja o CPC 31"
 resumo: Quando a empresa decide vender uma máquina, ela pode deixar de ser imobilizado no balanço e parar de depreciar. Veja os critérios do CPC 31, a conta da perda e o cuidado com o controle fiscal.
 data: 2026-12-11
 categoria: Ativo Imobilizado

@@ -1,5 +1,6 @@
 ---
 titulo: "Nota fiscal declarada inidônea do fornecedor: a empresa perde o crédito de ICMS?"
+titulo_seo: "Nota inidônea do fornecedor e o crédito de ICMS"
 resumo: O fornecedor teve a inscrição cancelada e o fisco quer glosar o crédito de ICMS de notas antigas. A Súmula 509 do STJ protege o adquirente de boa-fé, mas exige prova. Veja o que juntar.
 data: 2026-11-27
 categoria: Créditos de ICMS

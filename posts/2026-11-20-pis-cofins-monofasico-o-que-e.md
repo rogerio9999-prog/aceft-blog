@@ -1,5 +1,6 @@
 ---
 titulo: "O que é a tributação monofásica do PIS e da COFINS e por que ela muda a conta de quem revende"
+titulo_seo: "PIS e COFINS monofásico: o que é e quem paga"
 resumo: No monofásico, o fabricante ou importador recolhe PIS e COFINS por toda a cadeia e a revenda sai com alíquota zero. Entenda a lógica, os setores alcançados e os erros que fazem a empresa pagar duas vezes.
 data: 2026-11-20
 categoria: PIS e COFINS

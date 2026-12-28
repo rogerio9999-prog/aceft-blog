@@ -1,5 +1,6 @@
 ---
 titulo: "Depreciação acelerada por turnos e depreciação incentivada: como antecipar a dedução do imobilizado no Lucro Real"
+titulo_seo: "Depreciação acelerada e incentivada no Lucro Real"
 resumo: A indústria que opera em dois ou três turnos pode depreciar suas máquinas mais rápido para o IRPJ. Há ainda regimes incentivados, como o da Lei nº 14.871/2024 e o da Lei do Bem. Veja as regras, os limites e um exemplo.
 data: 2026-11-20
 categoria: Ativo Imobilizado

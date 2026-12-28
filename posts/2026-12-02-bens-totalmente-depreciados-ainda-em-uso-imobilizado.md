@@ -1,5 +1,6 @@
 ---
 titulo: "Bem totalmente depreciado e ainda em uso: o que fazer com ele no inventário, no CIAP e na vida útil"
+titulo_seo: "Bem totalmente depreciado e em uso: o que fazer"
 resumo: Máquinas com custo totalmente depreciado continuam produzindo. Veja como tratar o bem no controle patrimonial, quando revisar a vida útil pelo CPC 27 e por que não dá para depreciar além do custo.
 data: 2026-12-02
 categoria: Ativo Imobilizado

@@ -1,5 +1,6 @@
 ---
 titulo: "PIS e COFINS sobre receitas financeiras no Lucro Real: alíquotas, exceções e o que conferir"
+titulo_seo: "PIS e COFINS sobre receitas financeiras"
 resumo: No Lucro Real, rendimentos de aplicações, juros e descontos obtidos pagam 4,65% de PIS e COFINS, com exceções como variação cambial de exportação. Veja as regras do Decreto 8.426/2015, a posição do STF e um exemplo.
 data: 2026-11-20
 categoria: PIS e COFINS

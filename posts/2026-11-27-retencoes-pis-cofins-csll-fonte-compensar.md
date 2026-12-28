@@ -1,5 +1,6 @@
 ---
 titulo: "Retenções de PIS, COFINS e CSLL na fonte: como não deixar esse crédito parado na empresa"
+titulo_seo: "Retenções de PIS, COFINS e CSLL: como compensar"
 resumo: Clientes retêm PIS, COFINS e CSLL sobre os serviços que sua empresa presta, e o valor retido vira crédito. Veja como conferir, compensar e o que fazer com o saldo que sobra.
 data: 2026-11-27
 categoria: PIS e COFINS

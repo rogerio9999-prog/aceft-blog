@@ -1,5 +1,6 @@
 ---
 titulo: "Produção sazonal e crédito de ICMS da energia: índice único do ano ou índice por mês no laudo?"
+titulo_seo: "Laudo de energia sazonal: índice anual ou mensal?"
 resumo: A fábrica muda de ritmo ao longo do ano e o consumo de energia fora do processo não muda junto. Veja como pensar o índice do laudo quando a sazonalidade distorce a média e o que documentar para defendê-lo.
 data: 2026-12-15
 categoria: Laudos Técnicos

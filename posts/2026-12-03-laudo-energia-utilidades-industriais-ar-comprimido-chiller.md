@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de energia e utilidades industriais: ar comprimido, chiller e bombas entram no crédito de ICMS?"
+titulo_seo: "Ar comprimido e chiller no laudo de energia"
 resumo: Compressores, chillers e bombas atendem a produção, mas também a oficina e o prédio administrativo. Veja como separar o consumo no laudo para sustentar o crédito de ICMS da energia elétrica.
 data: 2026-12-03
 categoria: Laudos Técnicos

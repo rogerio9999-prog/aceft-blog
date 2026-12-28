@@ -1,5 +1,6 @@
 ---
 titulo: "Plaquetas e TAGs de identificação patrimonial: como escolher, onde fixar e como ligar o bem físico ao registro contábil"
+titulo_seo: "Plaquetas e TAGs de patrimônio: como escolher"
 resumo: Sem identificação física, ninguém consegue provar que a máquina do CIAP é a mesma que está na fábrica. Veja os tipos de plaqueta e TAG, onde cada um funciona, como numerar e como usar a identificação nos inventários seguintes.
 data: 2026-11-20
 categoria: Ativo Imobilizado

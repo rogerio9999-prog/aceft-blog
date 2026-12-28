@@ -1,5 +1,6 @@
 ---
 titulo: "CIAP no Bloco G da EFD ICMS/IPI: como os registros funcionam e os erros que fazem perder crédito"
+titulo_seo: "CIAP no Bloco G da EFD: registros e erros comuns"
 resumo: O crédito de ICMS do ativo imobilizado é demonstrado no Bloco G da EFD ICMS/IPI. Veja o papel dos registros 0300, 0305, G110, G125, G126, G130 e G140, um cálculo completo do G110 e os erros mais comuns.
 data: 2026-11-20
 categoria: Créditos de ICMS

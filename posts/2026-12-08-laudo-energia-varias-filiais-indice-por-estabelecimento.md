@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de energia em empresa com várias filiais: por que cada estabelecimento precisa do seu próprio índice"
+titulo_seo: "Laudo de energia: um índice para cada filial"
 resumo: Usar o índice de crédito de ICMS da fábrica principal em todas as unidades é um erro comum. Veja por que o crédito da energia é apurado por estabelecimento e como organizar o laudo de cada filial.
 data: 2026-12-08
 categoria: Laudos Técnicos

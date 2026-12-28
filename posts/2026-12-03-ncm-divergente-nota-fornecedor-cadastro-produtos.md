@@ -1,5 +1,6 @@
 ---
 titulo: "NCM da nota do fornecedor diferente do seu cadastro: quem está certo e o que fazer"
+titulo_seo: "NCM do fornecedor diferente da sua: o que fazer"
 resumo: Quando o NCM do XML de entrada não bate com o cadastro do produto, a dúvida vira risco de IPI, ICMS-ST e crédito de PIS e COFINS. Veja como investigar, decidir e documentar.
 data: 2026-12-03
 categoria: Classificação Fiscal

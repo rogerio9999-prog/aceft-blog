@@ -1,5 +1,6 @@
 ---
 titulo: "Diagrama unifilar no laudo de energia: o que ele prova e por que o fiscal pede"
+titulo_seo: "Diagrama unifilar no laudo de energia: o que prova"
 resumo: O diagrama unifilar mostra por onde a energia passa até cada setor. Veja como ele sustenta o rateio do crédito de ICMS e o que conferir antes de anexá-lo ao laudo.
 data: 2026-12-22
 categoria: Laudos Técnicos

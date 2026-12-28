@@ -1,5 +1,6 @@
 ---
 titulo: "Prazo de 5 anos para aproveitar o crédito de ICMS: como contar e o que se perde a cada mês"
+titulo_seo: "Prazo de 5 anos do crédito de ICMS: como contar"
 resumo: O direito de usar o crédito de ICMS se extingue cinco anos depois da emissão do documento fiscal. Veja como contar o prazo, o que acontece com o saldo já escriturado e por que esperar custa caro.
 data: 2026-11-20
 categoria: Créditos de ICMS

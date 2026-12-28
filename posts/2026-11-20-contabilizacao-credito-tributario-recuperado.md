@@ -1,5 +1,6 @@
 ---
 titulo: "Como contabilizar o crédito tributário recuperado: quando reconhecer, em que conta e como separar principal e Selic"
+titulo_seo: "Como contabilizar crédito tributário recuperado"
 resumo: O crédito recuperado só entra no balanço quando a entrada do recurso é praticamente certa. Veja o momento do reconhecimento, a separação entre principal e juros, os lançamentos e o controle das compensações.
 data: 2026-11-20
 categoria: Recuperação de Créditos

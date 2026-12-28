@@ -1,5 +1,6 @@
 ---
 titulo: "Compra de fornecedor do Simples Nacional: quanto crédito de ICMS a empresa pode tomar"
+titulo_seo: "Crédito de ICMS na compra de empresa do Simples"
 resumo: A empresa compra insumos de um fornecedor optante pelo Simples e toma o crédito pela alíquota cheia. Veja por que, em regra, o crédito se limita ao valor informado na nota e como conferir.
 data: 2026-12-14
 categoria: Créditos de ICMS

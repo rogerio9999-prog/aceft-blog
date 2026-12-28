@@ -1,5 +1,6 @@
 ---
 titulo: "Selic na repetição de indébito: o que o STF decidiu no Tema 962 e como aplicar na compensação"
+titulo_seo: "Tema 962: Selic do indébito sem IRPJ e CSLL"
 resumo: O STF afastou o IRPJ e a CSLL sobre a Selic recebida na restituição e na compensação de tributos. Veja o alcance da decisão, a modulação, o que fica de fora e como separar a Selic em cada PER/DCOMP.
 data: 2026-11-20
 categoria: Recuperação de Créditos

@@ -1,5 +1,6 @@
 ---
 titulo: "Como funciona o crédito de PIS e COFINS no regime não cumulativo"
+titulo_seo: "PIS e COFINS não cumulativo: como é o crédito"
 resumo: No Lucro Real, PIS e COFINS somam 9,25% sobre a receita, mas a empresa desconta créditos sobre uma lista de custos e despesas. Veja o que a lei permite, o que veda, como apurar e um exemplo mensal.
 data: 2026-11-20
 categoria: PIS e COFINS

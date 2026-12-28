@@ -1,5 +1,6 @@
 ---
 titulo: "CST de PIS e COFINS na entrada: por que o código da nota do fornecedor não define o seu crédito"
+titulo_seo: "CST de PIS e COFINS na entrada: qual código usar"
 resumo: Muitas empresas copiam para a escrituração o CST de PIS e COFINS que veio na nota do fornecedor e perdem crédito. Entenda quem define o CST da entrada e como revisar o cadastro.
 data: 2026-12-08
 categoria: PIS e COFINS

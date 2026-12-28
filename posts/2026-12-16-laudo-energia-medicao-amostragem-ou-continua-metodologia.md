@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de energia: medição por amostragem ou medição contínua, qual metodologia sustenta o crédito de ICMS"
+titulo_seo: "Laudo de energia: medir por amostra ou contínuo?"
 resumo: O índice do laudo depende de como a energia foi medida. Veja quando uma amostra bem desenhada basta, quando a medição contínua é mais segura e o que o fiscal questiona em cada caso.
 data: 2026-12-16
 categoria: Laudos Técnicos

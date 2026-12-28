@@ -1,5 +1,6 @@
 ---
 titulo: "Classificação fiscal de peças de reposição e materiais industriais: as regras que mais confundem"
+titulo_seo: "Classificação fiscal de peças e materiais"
 resumo: Peça de máquina nem sempre vai para a posição da máquina. Rolamentos, parafusos, correias e ferramentas têm regras próprias nas Notas da Seção XVI. Veja como classificar o almoxarifado industrial.
 data: 2026-11-20
 categoria: Classificação Fiscal

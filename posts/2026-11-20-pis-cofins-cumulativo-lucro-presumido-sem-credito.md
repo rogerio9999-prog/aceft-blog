@@ -1,5 +1,6 @@
 ---
 titulo: "Lucro Presumido e PIS/COFINS cumulativo: por que não há crédito e quando isso pesa na escolha do regime"
+titulo_seo: "Lucro Presumido não tem crédito de PIS e COFINS"
 resumo: No Lucro Presumido, PIS e COFINS somam 3,65% sobre a receita, sem nenhum crédito sobre compras. Entenda a regra, as exclusões que ainda reduzem a base e um exemplo comparando com o regime não cumulativo.
 data: 2026-11-20
 categoria: PIS e COFINS

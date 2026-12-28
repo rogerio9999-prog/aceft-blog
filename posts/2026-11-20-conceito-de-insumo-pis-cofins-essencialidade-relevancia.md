@@ -1,5 +1,6 @@
 ---
 titulo: "Conceito de insumo no PIS e na COFINS: o que gera crédito pelo critério da essencialidade e relevância"
+titulo_seo: "Conceito de insumo no PIS e na COFINS"
 resumo: Desde a decisão do STJ no REsp 1.221.170, insumo não é só matéria-prima. Entenda o critério da essencialidade e relevância, veja exemplos de gastos que costumam gerar crédito e como revisar os últimos cinco anos.
 data: 2026-11-20
 categoria: PIS e COFINS

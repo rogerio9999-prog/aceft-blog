@@ -1,5 +1,6 @@
 ---
 titulo: "Como simular o IBS e a CBS na sua operação: a conta de débitos e créditos com alíquota hipotética"
+titulo_seo: "Como simular o IBS e a CBS na sua empresa"
 resumo: Antes de a Reforma Tributária pesar no caixa, a empresa pode montar uma simulação simples de débitos e créditos. Veja a estrutura da conta, um exemplo com alíquota inventada e os dados que mais mudam o resultado.
 data: 2026-12-09
 categoria: CBS / IBS

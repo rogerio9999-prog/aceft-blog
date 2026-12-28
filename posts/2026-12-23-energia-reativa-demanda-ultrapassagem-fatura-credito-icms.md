@@ -1,5 +1,6 @@
 ---
 titulo: "Demanda contratada e energia reativa na fatura: o que entra no crédito de ICMS e o que precisa de análise"
+titulo_seo: "Energia reativa e demanda no crédito de ICMS"
 resumo: A fatura de energia da indústria traz consumo, demanda e cobranças de energia reativa. Veja como separar cada linha antes de apropriar o crédito de ICMS e o que o laudo precisa documentar.
 data: 2026-12-23
 categoria: Créditos de ICMS

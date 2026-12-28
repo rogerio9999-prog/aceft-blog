@@ -1,5 +1,6 @@
 ---
 titulo: "Software e ERP: o gasto vai para o intangível, para o imobilizado ou para a despesa?"
+titulo_seo: "Software e ERP: intangível, imobilizado ou despesa?"
 resumo: Licença, implantação, customização, treinamento e assinatura em nuvem têm tratamentos contábeis diferentes. Veja como separar cada parte do projeto de ERP e o que registrar no controle patrimonial.
 data: 2026-12-10
 categoria: Ativo Imobilizado

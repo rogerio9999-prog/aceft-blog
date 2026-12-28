@@ -1,5 +1,6 @@
 ---
 titulo: "NESH: as Notas Explicativas do Sistema Harmonizado que decidem a classificação fiscal e a empresa ignora"
+titulo_seo: "NESH: as notas que decidem a classificação fiscal"
 resumo: Quando duas NCM parecem servir ao mesmo produto, não é o palpite que decide. As Notas Explicativas do Sistema Harmonizado são a interpretação oficial que o fiscal usa. Veja o que são e como consultá-las.
 data: 2026-11-25
 categoria: Classificação Fiscal

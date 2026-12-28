@@ -1,5 +1,6 @@
 ---
 titulo: "Bens de pequeno valor: quando a compra pode ir direto para despesa e o que é valor unitário para a Receita"
+titulo_seo: "Bens de pequeno valor: limite para ir à despesa"
 resumo: O IRPJ permite deduzir como despesa bens de até R$ 1.200 por unidade ou com vida útil de até um ano. A dúvida está no conceito de unidade. Veja a regra, os casos de conjunto, a diferença para a política contábil e um exemplo.
 data: 2026-11-20
 categoria: Ativo Imobilizado

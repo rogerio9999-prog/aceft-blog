@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo pronto, e agora? Como levar o crédito de ICMS para a apuração e a EFD sem virar glosa"
+titulo_seo: "Laudo pronto: como lançar o crédito de ICMS na EFD"
 resumo: O laudo técnico define quanto da energia ou do combustível gera crédito de ICMS, mas é o lançamento na apuração e na EFD ICMS/IPI que o fiscal confere. Veja o caminho do percentual até o crédito escriturado.
 data: 2026-11-28
 categoria: Laudos Técnicos

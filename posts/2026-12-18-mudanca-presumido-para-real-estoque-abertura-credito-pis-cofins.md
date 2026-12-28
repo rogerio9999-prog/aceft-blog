@@ -1,5 +1,6 @@
 ---
 titulo: "Mudança do Lucro Presumido para o Lucro Real: o crédito de PIS e COFINS sobre o estoque de abertura"
+titulo_seo: "Do Presumido ao Real: crédito sobre o estoque"
 resumo: Empresa que migra do Presumido para o Real entra no regime não cumulativo com estoque e bens já adquiridos. Veja como a lei trata esse saldo, o que precisa estar documentado e os cuidados na EFD-Contribuições.
 data: 2026-12-18
 categoria: PIS e COFINS

@@ -1,5 +1,6 @@
 ---
 titulo: "Submedição de energia: quando medidores por setor substituem a estimativa de carga no laudo de crédito de ICMS"
+titulo_seo: "Submedição de energia por setor no laudo de ICMS"
 resumo: A estimativa de carga instalada funciona, mas o medidor por setor mostra o consumo real e dá mais firmeza ao índice do laudo. Veja quando vale instalar e o que registrar.
 data: 2026-12-04
 categoria: Laudos Técnicos

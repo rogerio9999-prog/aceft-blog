@@ -1,5 +1,6 @@
 ---
 titulo: "Nota de serviço com descrição genérica: como sustentar o crédito de PIS e COFINS"
+titulo_seo: "Nota de serviço genérica: como provar o crédito"
 resumo: Notas que dizem só "serviços prestados" ou "manutenção geral" fragilizam o crédito de PIS e COFINS. Veja como complementar a prova com contrato, ordem de serviço e relatório, e o que fazer com o passado.
 data: 2026-12-17
 categoria: PIS e COFINS

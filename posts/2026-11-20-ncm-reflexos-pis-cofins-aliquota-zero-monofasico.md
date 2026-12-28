@@ -1,5 +1,6 @@
 ---
 titulo: "NCM e PIS/COFINS: como o código do produto define monofásico, alíquota zero e direito a crédito"
+titulo_seo: "NCM no PIS e na COFINS: alíquota zero e monofásico"
 resumo: Monofásico, alíquota zero e vedação de crédito no PIS e na COFINS são definidos, em muitos casos, pelo código NCM. Veja as leis que usam a NCM, os erros mais comuns e um exemplo ilustrativo de receita tributada sem necessidade.
 data: 2026-11-20
 categoria: Classificação Fiscal

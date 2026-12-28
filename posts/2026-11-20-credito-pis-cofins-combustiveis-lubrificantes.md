@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre combustíveis e lubrificantes: onde a lei é expressa e onde começa a discussão"
+titulo_seo: "Crédito de PIS e COFINS sobre combustíveis"
 resumo: A lei cita combustíveis e lubrificantes como insumo. Mesmo assim, o crédito depende de onde o combustível é consumido. Veja o que a Receita aceita, o que ela recusa e um exemplo na mineração.
 data: 2026-11-20
 categoria: PIS e COFINS

@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS sobre material de uso e consumo: a história do adiamento e o que vale até 2033"
+titulo_seo: "Crédito de ICMS de uso e consumo: só em 2033?"
 resumo: O crédito de ICMS sobre material de uso e consumo foi adiado seis vezes desde 1996 e hoje está marcado para 2033, quando o ICMS acaba. Veja o que isso significa na prática, como classificar as compras e um exemplo.
 data: 2026-11-20
 categoria: Créditos de ICMS

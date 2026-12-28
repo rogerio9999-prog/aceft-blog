@@ -1,5 +1,6 @@
 ---
 titulo: "Créditos de PIS e COFINS vedados: mão de obra de pessoa física, bens sem incidência e outros limites da lei"
+titulo_seo: "O que não gera crédito de PIS e COFINS na lei"
 resumo: Nem todo gasto ligado à produção gera crédito de PIS e COFINS. Veja as vedações expressas da lei, os casos de estorno e por que uma revisão que ignora esses limites cria passivo em vez de crédito.
 data: 2026-11-20
 categoria: PIS e COFINS

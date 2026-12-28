@@ -1,5 +1,6 @@
 ---
 titulo: "ICMS sobre demanda contratada de energia: a Súmula 391 do STJ e o que a indústria paga a mais"
+titulo_seo: "ICMS na demanda contratada: Súmula 391 do STJ"
 resumo: A conta de luz da indústria cobra ICMS sobre a demanda de potência. Veja por que o imposto só pode incidir sobre a demanda efetivamente utilizada, não sobre a contratada, e como medir a diferença.
 data: 2026-11-22
 categoria: Créditos de ICMS

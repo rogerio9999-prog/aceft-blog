@@ -1,5 +1,6 @@
 ---
 titulo: "Levantamento quantitativo de estoque: como o fisco aponta diferença e como a empresa se defende"
+titulo_seo: "Levantamento de estoque pelo fisco: como defender"
 resumo: O fisco cruza estoque inicial, entradas, saídas e inventário para presumir saídas sem nota. Veja como funciona a conta, onde a diferença costuma ter explicação legítima e o que o laudo de perda pode provar.
 data: 2026-11-30
 categoria: Créditos de ICMS

@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de perdas de processo no IBS e na CBS: crédito, estorno e a prova da quebra normal"
+titulo_seo: "Laudo de perdas de processo no IBS e na CBS"
 resumo: No novo sistema, o crédito é estornado quando o bem perece, se deteriora ou é furtado. Perda normal de processo e perda anormal têm tratamento diferente, e a diferença se prova com laudo técnico.
 data: 2026-11-21
 categoria: CBS / IBS

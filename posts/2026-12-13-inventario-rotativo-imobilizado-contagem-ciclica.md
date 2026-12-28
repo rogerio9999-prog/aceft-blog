@@ -1,5 +1,6 @@
 ---
 titulo: "Inventário rotativo do imobilizado: como contar os bens durante o ano sem parar a fábrica"
+titulo_seo: "Inventário rotativo: conte sem parar a fábrica"
 resumo: Contar todos os bens de uma vez exige parar áreas inteiras. Veja como organizar um inventário rotativo por classe e por local, mantendo a conciliação com o razão e com o CIAP.
 data: 2026-12-13
 categoria: Ativo Imobilizado

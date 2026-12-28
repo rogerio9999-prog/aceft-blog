@@ -1,5 +1,6 @@
 ---
 titulo: "NCM errada: quais são os riscos no IPI, no ICMS, no PIS/COFINS e nas multas"
+titulo_seo: "NCM errada: riscos, impostos e multas"
 resumo: Um código NCM errado contamina vários tributos ao mesmo tempo e o erro se repete em cada nota emitida. Veja onde aparecem os riscos, como a multa é calculada e um exemplo ilustrativo de 5 anos.
 data: 2026-11-20
 categoria: Classificação Fiscal

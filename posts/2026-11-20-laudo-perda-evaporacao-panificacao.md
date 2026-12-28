@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de perda por evaporação na panificação: como fechar a conta entre farinha comprada e pão vendido"
+titulo_seo: "Laudo de perda por evaporação na panificação"
 resumo: A massa perde água no forno e o pão sai mais leve do que entrou. Veja como o laudo de rendimento da panificação documenta essa quebra, protege o controle de estoque e sustenta o custo, com exemplo.
 data: 2026-11-20
 categoria: Laudos Técnicos

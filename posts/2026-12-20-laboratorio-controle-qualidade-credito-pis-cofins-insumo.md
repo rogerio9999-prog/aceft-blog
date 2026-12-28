@@ -1,5 +1,6 @@
 ---
 titulo: "Laboratório e controle de qualidade: quando análises e ensaios geram crédito de PIS e COFINS"
+titulo_seo: "Análise de qualidade gera crédito de PIS e COFINS?"
 resumo: Ensaios de matéria-prima, análises de lote e calibração aparecem em contas de despesa e ficam fora do crédito. Veja como enquadrar esses gastos no conceito de insumo e montar a prova.
 data: 2026-12-20
 categoria: PIS e COFINS

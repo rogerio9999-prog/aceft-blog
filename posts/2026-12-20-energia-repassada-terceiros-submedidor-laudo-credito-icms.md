@@ -1,5 +1,6 @@
 ---
 titulo: "Energia repassada a terceiros: como separar o consumo de locatários e prestadores no laudo de crédito de ICMS"
+titulo_seo: "Energia repassada a terceiros no laudo de ICMS"
 resumo: Quando parte da energia da fatura é consumida por locatário, restaurante ou prestador instalado na planta, esse consumo não pertence ao processo da empresa. Veja como separar no laudo e evitar glosa.
 data: 2026-12-20
 categoria: Laudos Técnicos

@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico na Reforma Tributária: do crédito que era negado ao crédito que precisa ser provado"
+titulo_seo: "Laudo técnico na Reforma Tributária: o que muda"
 resumo: No IBS e na CBS o crédito passa a ser amplo, mas segue condicionado a prova, rateio e documentação. Veja onde o laudo técnico continua sustentando o direito ao crédito no novo sistema.
 data: 2026-11-21
 categoria: CBS / IBS

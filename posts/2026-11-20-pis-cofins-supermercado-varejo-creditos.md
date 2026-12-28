@@ -1,5 +1,6 @@
 ---
 titulo: "Créditos de PIS e COFINS no varejo e em supermercados: o que gera crédito em quem compra para revender"
+titulo_seo: "Crédito de PIS e COFINS no varejo e supermercado"
 resumo: O supermercado do Lucro Real tem crédito sobre mercadorias, energia, aluguel e frete de venda, mas convive com monofásicos e itens de alíquota zero. Veja o mapa dos créditos, o caso da padaria e um exemplo.
 data: 2026-11-20
 categoria: PIS e COFINS

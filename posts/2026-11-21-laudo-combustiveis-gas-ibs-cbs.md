@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico de combustíveis e gás no IBS e na CBS: consumo, rateio e regime específico"
+titulo_seo: "Laudo de combustíveis e gás no IBS e na CBS"
 resumo: Combustíveis têm regime próprio no novo sistema, e o crédito de quem os usa como insumo depende de medir o consumo por destino. Veja o papel do laudo técnico de combustíveis e gás no IBS e na CBS.
 data: 2026-11-21
 categoria: CBS / IBS

@@ -1,5 +1,6 @@
 ---
 titulo: "Tratamento de efluentes e resíduos industriais: quando gera crédito de PIS e COFINS"
+titulo_seo: "Efluentes e resíduos dão crédito de PIS e COFINS?"
 resumo: Gastos com estação de tratamento, coleta e destinação de resíduos podem entrar no conceito de insumo quando ligados ao processo e à exigência legal. Veja o raciocínio e a prova necessária.
 data: 2026-12-24
 categoria: PIS e COFINS

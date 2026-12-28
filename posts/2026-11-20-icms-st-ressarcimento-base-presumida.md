@@ -1,5 +1,6 @@
 ---
 titulo: "ICMS-ST pago a mais: restituição quando o preço de venda fica abaixo da base presumida"
+titulo_seo: "ICMS-ST pago a mais: como pedir a restituição"
 resumo: Desde o Tema 201 do STF, o contribuinte substituído tem direito à diferença do ICMS-ST quando vende abaixo da base presumida. Veja como funciona, o que Minas Gerais exige e a contrapartida da complementação.
 data: 2026-11-20
 categoria: Créditos de ICMS

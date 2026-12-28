@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS sobre energia elétrica na indústria: quanto da conta de luz pode virar crédito"
+titulo_seo: "Crédito de ICMS da energia elétrica na indústria"
 resumo: A indústria pode se creditar do ICMS da energia consumida no processo produtivo. O desafio é provar quanto dela vai para a produção. Veja como o laudo técnico faz essa medição, com exemplo.
 data: 2026-11-20
 categoria: Créditos de ICMS

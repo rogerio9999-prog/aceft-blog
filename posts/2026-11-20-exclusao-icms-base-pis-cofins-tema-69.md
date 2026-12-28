@@ -1,5 +1,6 @@
 ---
 titulo: "Exclusão do ICMS da base do PIS e da COFINS (Tema 69): o que ficou valendo na prática"
+titulo_seo: "Tema 69: ICMS fora da base do PIS e da COFINS"
 resumo: O STF decidiu que o ICMS destacado não compõe a base do PIS e da COFINS e modulou os efeitos a partir de 15/03/2017. Veja o que mudou na lei em 2023, o efeito nos créditos de entrada e o que ainda pode ser revisado.
 data: 2026-11-20
 categoria: PIS e COFINS

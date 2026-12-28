@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS da energia na mineração: lavra, britagem e beneficiamento no laudo técnico"
+titulo_seo: "Laudo de energia na mineração: crédito de ICMS"
 resumo: Mineração consome muita energia e nem sempre é tratada como industrialização. Veja a regra expressa de Minas Gerais, o papel das exportações e como o laudo separa extração, britagem, beneficiamento e apoio.
 data: 2026-11-20
 categoria: Laudos Técnicos

@@ -27,6 +27,7 @@ Nome do arquivo: `posts/AAAA-MM-DD-slug-curto.md` (o slug vira a URL `https://bl
 ```markdown
 ---
 titulo: "Título claro, com o benefício ou a dúvida do leitor"
+titulo_seo: "Frase curta e completa, até 52 caracteres"
 resumo: Uma ou duas frases (até ~200 caracteres). Vira a meta description e o texto do card.
 data: 2026-11-21
 categoria: Créditos de ICMS
@@ -40,6 +41,8 @@ checagem:
 Texto em Markdown, começando direto pelo problema do leitor (sem repetir o título).
 ```
 
+- `titulo_seo` é **obrigatório em todo post novo**: vira a tag title que aparece no Google, com " | AC&FT" acrescentado pelo build. No máximo 52 caracteres (60 com o final), frase completa, com o termo que o cliente busca e sem repetir o de outro post. O build falha se passar de 60 ou se repetir. O `titulo` continua sendo o H1 da página.
+- Campo opcional `servico`: endereço da página de serviço ligada ao artigo (ex.: `energia-eletrica`). Sem ele, o build escolhe pela categoria e pelo assunto. O link na primeira metade do texto e o botão "Conhecer o serviço" entram sozinhos: não escreva esses links no texto.
 - Use aspas no título quando ele tiver dois-pontos ou caracteres especiais.
 - Categorias válidas (exatamente assim): `Laudos Técnicos`, `Créditos de ICMS`, `PIS e COFINS`, `Recuperação de Créditos`, `Ativo Imobilizado`, `Classificação Fiscal`, `CBS / IBS`.
 - Campos opcionais: `atualizado: AAAA-MM-DD`, `autor`, `slug`, `faq`.
