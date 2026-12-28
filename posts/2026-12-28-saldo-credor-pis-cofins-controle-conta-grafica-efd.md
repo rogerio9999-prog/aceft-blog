@@ -1,5 +1,6 @@
 ---
 titulo: "Saldo de créditos de PIS e COFINS: como controlar o que sobra e conciliar com a EFD-Contribuições"
+titulo_seo: "Saldo de PIS e COFINS: concilie com a EFD"
 resumo: Quando o crédito de PIS e COFINS supera o débito, o saldo passa para o mês seguinte. Veja como montar um controle próprio do saldo, conciliar com a EFD-Contribuições e evitar surpresas na compensação.
 data: 2026-12-28
 categoria: PIS e COFINS

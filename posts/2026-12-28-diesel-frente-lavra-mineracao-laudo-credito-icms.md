@@ -1,5 +1,7 @@
 ---
 titulo: "Diesel na mineração: como o laudo separa o consumo da frente de lavra do consumo de apoio"
+titulo_seo: "Diesel na mineração: laudo e crédito de ICMS"
+servico: combustiveis
 resumo: O diesel é um dos maiores custos de uma mineradora, mas o crédito de ICMS depende de onde ele foi consumido. Veja como o laudo separa lavra, transporte interno e apoio, e quais provas sustentam o índice.
 data: 2026-12-28
 categoria: Laudos Técnicos

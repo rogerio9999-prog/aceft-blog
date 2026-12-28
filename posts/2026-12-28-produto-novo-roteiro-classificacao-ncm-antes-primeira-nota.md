@@ -1,5 +1,6 @@
 ---
 titulo: "Produto novo no catálogo: o roteiro de NCM que evita erro antes da primeira nota fiscal"
+titulo_seo: "Produto novo: como definir a NCM antes da nota"
 resumo: Um cadastro feito às pressas leva a NCM errada para a nota, o SPED e o crédito. Veja um roteiro simples para classificar produto novo antes da primeira venda, com os responsáveis e as evidências.
 data: 2026-12-28
 categoria: Classificação Fiscal
