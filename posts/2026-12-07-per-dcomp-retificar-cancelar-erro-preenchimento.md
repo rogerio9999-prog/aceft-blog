@@ -1,5 +1,6 @@
 ---
 titulo: "Errou o PER/DCOMP? Como retificar ou cancelar antes que a compensação vire cobrança"
+titulo_seo: "Errou o PER/DCOMP? Como retificar ou cancelar"
 resumo: Crédito de PIS e COFINS informado errado, débito trocado ou SPED retificado depois do envio. Veja os erros mais comuns no PER/DCOMP, quando retificar ou cancelar e o que conferir antes de transmitir.
 data: 2026-12-07
 categoria: PIS e COFINS

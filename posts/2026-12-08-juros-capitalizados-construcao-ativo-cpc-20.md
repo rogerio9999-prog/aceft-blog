@@ -1,5 +1,6 @@
 ---
 titulo: "Juros do financiamento de uma obra ou máquina: quando entram no custo do ativo pelo CPC 20"
+titulo_seo: "Juros da obra no custo do ativo: o CPC 20"
 resumo: Os juros pagos durante a construção de um galpão ou a montagem de uma linha nem sempre são despesa do mês. Entenda o que é ativo qualificável, quando capitalizar e por que isso afeta o balanço e a depreciação.
 data: 2026-12-08
 categoria: Ativo Imobilizado

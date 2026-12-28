@@ -1,5 +1,6 @@
 ---
 titulo: "Memória de cálculo do crédito de PIS e COFINS: como montar uma que resista ao SPED e à DCOMP"
+titulo_seo: "Memória de cálculo do crédito de PIS e COFINS"
 resumo: Crédito sem memória de cálculo vira discussão na análise do PER/DCOMP. Veja a estrutura de uma planilha que liga razão, nota fiscal, EFD-Contribuições e o valor compensado.
 data: 2026-12-22
 categoria: PIS e COFINS

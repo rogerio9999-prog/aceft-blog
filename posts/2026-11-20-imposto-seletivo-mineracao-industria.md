@@ -1,5 +1,6 @@
 ---
 titulo: "Imposto Seletivo na mineração: quais minerais entram, alíquota máxima e o que muda na exportação"
+titulo_seo: "Imposto Seletivo na mineração: o que muda"
 resumo: A partir de 2027, o Imposto Seletivo incide sobre a extração de alguns bens minerais, mesmo quando exportados, com alíquota máxima de 0,25%. Veja quais códigos da NCM estão na lista, a base de cálculo e um exemplo ilustrativo.
 data: 2026-11-20
 categoria: CBS / IBS

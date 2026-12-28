@@ -1,5 +1,6 @@
 ---
 titulo: "Energia da área administrativa da indústria: como separar o consumo que dá crédito de ICMS"
+titulo_seo: "Energia do escritório da fábrica e crédito de ICMS"
 resumo: A conta de energia da fábrica inclui escritório, refeitório e iluminação externa. Veja por que só o consumo no processo produtivo sustenta o crédito de ICMS e como o rateio deve ser documentado.
 data: 2026-12-06
 categoria: Créditos de ICMS

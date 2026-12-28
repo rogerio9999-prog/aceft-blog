@@ -1,5 +1,6 @@
 ---
 titulo: "Peça avulsa ou parte de máquina: como classificar a NCM de partes e acessórios"
+titulo_seo: "Peça ou parte de máquina: como achar a NCM"
 resumo: A NCM de uma peça de reposição nem sempre é a da máquina. Veja o raciocínio de classificação para partes e acessórios, os erros mais comuns e o reflexo em IPI, ICMS e PIS/COFINS.
 data: 2026-12-18
 categoria: Classificação Fiscal

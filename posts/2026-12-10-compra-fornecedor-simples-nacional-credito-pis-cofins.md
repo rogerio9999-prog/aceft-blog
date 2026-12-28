@@ -1,5 +1,6 @@
 ---
 titulo: "Compra de fornecedor do Simples Nacional: a empresa do Lucro Real perde o crédito de PIS e COFINS?"
+titulo_seo: "Compra do Simples dá crédito de PIS e COFINS?"
 resumo: A nota do fornecedor do Simples não destaca PIS e COFINS, e muita empresa conclui que não há crédito. Veja como o crédito funciona nessas compras, o que muda no ICMS e o que conferir no cadastro e no SPED.
 data: 2026-12-10
 categoria: PIS e COFINS

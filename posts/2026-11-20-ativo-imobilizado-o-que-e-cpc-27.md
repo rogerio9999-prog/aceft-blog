@@ -1,5 +1,6 @@
 ---
 titulo: "O que é ativo imobilizado pelo CPC 27: o que entra, o que fica de fora e como formar o custo do bem"
+titulo_seo: "O que é ativo imobilizado pelo CPC 27"
 resumo: Nem toda compra de valor alto é imobilizado, e nem todo gasto com a máquina entra no custo dela. Veja os critérios do CPC 27, o que compõe o custo de aquisição e um exemplo com frete, instalação e ICMS recuperável.
 data: 2026-11-20
 categoria: Ativo Imobilizado

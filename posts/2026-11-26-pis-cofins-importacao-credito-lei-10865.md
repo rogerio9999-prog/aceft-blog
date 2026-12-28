@@ -1,5 +1,6 @@
 ---
 titulo: "PIS e COFINS na importação: como funciona a cobrança na entrada e quando a empresa recupera em crédito"
+titulo_seo: "PIS e COFINS na importação: quando há crédito"
 resumo: Importou insumo, máquina ou serviço? Além dos tributos aduaneiros, incidem PIS e COFINS-Importação. No regime não cumulativo, boa parte vira crédito. Veja o que entra na conta e o que a empresa deixa passar.
 data: 2026-11-26
 categoria: PIS e COFINS

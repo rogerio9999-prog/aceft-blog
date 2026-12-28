@@ -1,5 +1,6 @@
 ---
 titulo: "Tanque de combustível próprio: como controlar o abastecimento para sustentar o crédito de ICMS"
+titulo_seo: "Tanque próprio de combustível: controle para o ICMS"
 resumo: Quem abastece máquinas e veículos em tanque próprio precisa provar entrada, estoque e consumo. Veja os controles que dão base ao laudo e reduzem o risco de glosa do crédito de ICMS.
 data: 2026-12-25
 categoria: Laudos Técnicos

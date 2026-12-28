@@ -1,5 +1,6 @@
 ---
 titulo: "Como identificar produtos monofásicos de PIS e COFINS pela NCM, sem depender de listas prontas"
+titulo_seo: "Como identificar produtos monofásicos pela NCM"
 resumo: Listas de produtos monofásicos circulam pela internet, mas envelhecem e erram exceções. Veja o método para conferir cada NCM direto na lei, com exemplos de posições e das exceções que mais confundem.
 data: 2026-11-20
 categoria: PIS e COFINS

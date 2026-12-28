@@ -1,5 +1,6 @@
 ---
 titulo: "Ficha técnica, catálogo e laudo do fabricante: como montar o dossiê que sustenta a NCM de cada produto"
+titulo_seo: "Dossiê de NCM: ficha técnica e laudo do produto"
 resumo: A NCM de um produto não se defende com o nome comercial. Veja que documentos reunir (composição, função, processo, fotos, catálogo) para sustentar a classificação fiscal diante de uma fiscalização ou consulta.
 data: 2026-12-12
 categoria: Classificação Fiscal

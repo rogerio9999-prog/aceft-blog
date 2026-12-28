@@ -1,5 +1,6 @@
 ---
 titulo: "Desconto na nota de compra e crédito de PIS e COFINS: qual valor entra na base do crédito"
+titulo_seo: "Desconto na nota e a base do crédito de PIS/COFINS"
 resumo: O crédito de PIS e COFINS no Lucro Real parte do custo de aquisição. Veja como descontos, abatimentos e devoluções mudam a base e como evitar crédito a maior na EFD-Contribuições.
 data: 2026-12-23
 categoria: PIS e COFINS

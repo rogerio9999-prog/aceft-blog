@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico na fiscalização: o que o fiscal confere e como o laudo se defende"
+titulo_seo: "O que o fiscal confere no laudo técnico de ICMS"
 resumo: Na fiscalização do crédito de ICMS, o laudo é lido como prova e testado contra a conta de energia, o SPED e a visita à fábrica. Veja os pontos que costumam ser conferidos e como preparar o laudo para resistir.
 data: 2026-11-20
 categoria: Laudos Técnicos

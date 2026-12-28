@@ -1,5 +1,6 @@
 ---
 titulo: "Custo atribuído (deemed cost) e a ICPC 10: o que foi feito na adoção das normas internacionais e o que ainda pesa no fiscal"
+titulo_seo: "Custo atribuído (deemed cost) e a ICPC 10"
 resumo: Muitas empresas reavaliaram máquinas e prédios pelo custo atribuído entre 2009 e 2010. Mais de 15 anos depois, essa diferença ainda afeta a depreciação dedutível e o ganho na venda. Veja como funciona e como conferir o controle.
 data: 2026-11-20
 categoria: Ativo Imobilizado

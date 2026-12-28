@@ -1,5 +1,6 @@
 ---
 titulo: "TUST e TUSD na base do ICMS da energia: o que o STJ decidiu no Tema 986 e o que mudou com a LC 194/2022"
+titulo_seo: "TUST e TUSD na base do ICMS: o Tema 986 do STJ"
 resumo: Por anos muitas empresas discutiram o ICMS sobre as tarifas de transmissão e distribuição de energia. O STJ decidiu no Tema 986 que elas entram na base, mas a LC 194/2022 mudou o cenário. Entenda sem criar falsa expectativa.
 data: 2026-11-24
 categoria: Créditos de ICMS

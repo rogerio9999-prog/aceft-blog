@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre energia elétrica: o que entra, o que sai e a diferença para o ICMS"
+titulo_seo: "Crédito de PIS e COFINS sobre energia elétrica"
 resumo: No Lucro Real, a energia consumida nos estabelecimentos gera crédito de PIS e COFINS, inclusive na área administrativa. Mas demanda contratada, iluminação pública e o ICMS da conta ficam de fora. Veja a regra e um exemplo.
 data: 2026-11-20
 categoria: PIS e COFINS

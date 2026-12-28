@@ -1,5 +1,6 @@
 ---
 titulo: "Revisão de PIS e COFINS dos últimos 5 anos: do SPED retificado à PER/DCOMP sem tropeçar no prazo"
+titulo_seo: "Revisão de PIS e COFINS: do SPED ao PER/DCOMP"
 resumo: Encontrar crédito de PIS e COFINS na revisão fiscal é só metade do trabalho. Veja a sequência correta de retificação do SPED, pedido de compensação e os cuidados com o prazo de cinco anos.
 data: 2026-11-21
 categoria: Recuperação de Créditos

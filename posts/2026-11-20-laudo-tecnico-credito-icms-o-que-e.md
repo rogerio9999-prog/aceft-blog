@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico de crédito de ICMS: o que é, para que serve e quando a empresa precisa de um"
+titulo_seo: "Laudo técnico de crédito de ICMS: o que é"
 resumo: O laudo técnico transforma um percentual de crédito de ICMS em prova. Entenda o que ele contém, em quais créditos ele faz diferença e quais sinais mostram que a empresa precisa de um.
 data: 2026-11-20
 categoria: Laudos Técnicos

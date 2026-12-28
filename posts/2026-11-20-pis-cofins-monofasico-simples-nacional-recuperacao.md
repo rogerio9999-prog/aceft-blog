@@ -1,5 +1,6 @@
 ---
 titulo: "Monofásico no Simples Nacional: como segregar no PGDAS-D e recuperar o PIS e a COFINS pagos a mais"
+titulo_seo: "Monofásico no Simples: como recuperar PIS e COFINS"
 resumo: Empresa do Simples que revende produto monofásico não deve pagar PIS e COFINS sobre essa receita no DAS. Veja como funciona a segregação no PGDAS-D, um exemplo de cálculo e o caminho para recuperar o passado.
 data: 2026-11-20
 categoria: PIS e COFINS

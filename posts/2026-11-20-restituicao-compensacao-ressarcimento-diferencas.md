@@ -1,5 +1,6 @@
 ---
 titulo: "Restituição, compensação e ressarcimento: qual a diferença e quando a empresa usa cada um"
+titulo_seo: "Restituição, compensação ou ressarcimento?"
 resumo: Restituição devolve tributo pago a mais, ressarcimento devolve crédito escritural que a empresa não consegue usar e compensação quita débitos com créditos. Veja quando cabe cada um, como é a correção e um quadro comparativo.
 data: 2026-11-20
 categoria: Recuperação de Créditos

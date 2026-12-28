@@ -1,5 +1,6 @@
 ---
 titulo: "Recuperação de tributos no Simples Nacional: como a retificação do PGDAS-D destrava o valor pago a maior"
+titulo_seo: "Simples Nacional: recupere com o PGDAS-D retificado"
 resumo: No Simples, quase todo valor pago a maior nasce de uma receita segregada de forma errada no PGDAS-D. Veja o caminho certo: retificar, separar o que é federal do que é ICMS e ISS, e pedir restituição ou compensação.
 data: 2026-11-20
 categoria: Recuperação de Créditos

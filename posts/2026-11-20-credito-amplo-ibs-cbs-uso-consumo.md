@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito amplo de IBS e CBS: o fim da briga sobre uso e consumo e as exceções da LC 214/2025"
+titulo_seo: "Crédito amplo de IBS e CBS: regra e exceções"
 resumo: No IBS e na CBS, a regra passa a ser o crédito sobre todas as aquisições, exceto as de uso ou consumo pessoal e outras hipóteses da lei. Veja o que entra, o que fica de fora e por que a discussão de material intermediário perde força.
 data: 2026-11-20
 categoria: CBS / IBS

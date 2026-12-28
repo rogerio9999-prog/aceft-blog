@@ -1,5 +1,6 @@
 ---
 titulo: "Prazo para recuperar tributo pago a maior: como contar os 5 anos do CTN e o que interrompe a perda"
+titulo_seo: "Prazo para recuperar imposto pago a mais"
 resumo: O direito de pedir de volta tributo pago a maior se extingue em 5 anos, contados em regra do pagamento. Veja como contar o prazo em cada situação, o caso do crédito judicial e por que cada mês de atraso reduz o valor.
 data: 2026-11-20
 categoria: Recuperação de Créditos

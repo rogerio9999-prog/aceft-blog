@@ -1,5 +1,6 @@
 ---
 titulo: "Retificação do SPED na recuperação de créditos: a ordem certa entre EFD, DCTFWeb, ECF e PER/DCOMP"
+titulo_seo: "Retificação do SPED: a ordem certa das obrigações"
 resumo: Recuperar crédito exige retificar várias obrigações, e a ordem importa. Veja a sequência que mantém os arquivos coerentes entre si, os limites para retificar e os erros que derrubam a compensação.
 data: 2026-11-20
 categoria: Recuperação de Créditos

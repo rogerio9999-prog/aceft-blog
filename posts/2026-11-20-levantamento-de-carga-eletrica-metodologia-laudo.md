@@ -1,5 +1,6 @@
 ---
 titulo: "Levantamento de carga elétrica: como o laudo calcula o índice de aproveitamento do crédito de ICMS"
+titulo_seo: "Levantamento de carga elétrica no laudo de ICMS"
 resumo: Potência, horas de uso e fator de utilização. Veja passo a passo como um levantamento de carga chega ao percentual de energia consumida na produção, com tabela de cálculo e conferência contra a conta.
 data: 2026-11-20
 categoria: Laudos Técnicos

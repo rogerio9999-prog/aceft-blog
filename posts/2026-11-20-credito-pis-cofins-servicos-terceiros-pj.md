@@ -1,5 +1,6 @@
 ---
 titulo: "Serviços contratados de pessoa jurídica geram crédito de PIS e COFINS? Quando o serviço é insumo"
+titulo_seo: "Serviço de terceiros gera crédito de PIS e COFINS?"
 resumo: Serviço tomado de pessoa jurídica pode gerar crédito de PIS e COFINS quando é aplicado na produção ou na prestação do serviço. Veja os critérios, os casos de terceirização e um exemplo de cálculo.
 data: 2026-11-20
 categoria: PIS e COFINS

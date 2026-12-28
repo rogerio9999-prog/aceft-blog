@@ -1,5 +1,6 @@
 ---
 titulo: "Recuperação de créditos tributários: o que é, de onde vem o crédito e como ele volta para o caixa"
+titulo_seo: "Recuperação de créditos tributários: o que é"
 resumo: Recuperar crédito tributário é identificar imposto pago a mais ou crédito não aproveitado e transformá-lo em compensação ou devolução. Entenda os tipos de crédito, as vias administrativa e judicial e os riscos.
 data: 2026-11-20
 categoria: Recuperação de Créditos

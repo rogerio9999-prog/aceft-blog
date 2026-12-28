@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo de perda na desossa: como explicar ao fisco os quilos que entram como carcaça e não saem como carne"
+titulo_seo: "Laudo de perda na desossa: como explicar ao fisco"
 resumo: Na desossa, parte do peso vira osso, sebo, aparas e quebra. Sem laudo de rendimento, essa diferença pode ser lida como venda sem nota. Veja como o laudo protege o estoque, o ICMS e o custo no Lucro Real.
 data: 2026-11-20
 categoria: Laudos Técnicos

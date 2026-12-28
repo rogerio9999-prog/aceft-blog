@@ -1,5 +1,6 @@
 ---
 titulo: "Checklist: como classificar produtos e insumos para o IBS e a CBS"
+titulo_seo: "Checklist: classifique produtos para IBS e CBS"
 resumo: Um roteiro em 10 passos para revisar o cadastro de produtos vendidos e de insumos comprados antes de operar com IBS e CBS, da NCM ao cClassTrib, passando por anexos de redução, Imposto Seletivo e uso pessoal.
 data: 2026-11-20
 categoria: CBS / IBS

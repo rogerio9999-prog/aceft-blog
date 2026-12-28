@@ -1,5 +1,6 @@
 ---
 titulo: "Teses tributárias já julgadas: quais decisões do STF e do STJ ainda geram recuperação e o que conferir em cada uma"
+titulo_seo: "Teses tributárias já julgadas que geram crédito"
 resumo: Tema 69, Tema 962, insumos, seletividade do ICMS na energia, ICMS-ST e transferências entre filiais. Veja o que cada tese decidiu, as modulações de efeitos e como saber se a empresa ainda tem algo a recuperar.
 data: 2026-11-20
 categoria: Recuperação de Créditos

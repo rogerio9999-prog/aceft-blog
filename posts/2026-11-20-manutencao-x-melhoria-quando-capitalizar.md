@@ -1,5 +1,6 @@
 ---
 titulo: "Manutenção ou melhoria? Quando o gasto com a máquina vai para despesa e quando deve ser capitalizado"
+titulo_seo: "Manutenção ou melhoria: quando capitalizar"
 resumo: Troca de rolamento é despesa; retrofit que dá mais quatro anos de vida à máquina é ativo. Veja o critério contábil do CPC 27, a regra fiscal do aumento de vida útil acima de um ano, os reflexos nos créditos e um exemplo.
 data: 2026-11-20
 categoria: Ativo Imobilizado

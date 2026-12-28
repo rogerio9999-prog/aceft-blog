@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS da energia em laticínios: resfriamento, pasteurização e secagem no laudo técnico"
+titulo_seo: "Laudo de energia em laticínios: crédito de ICMS"
 resumo: A conta de luz de um laticínio é alta porque o frio e o calor são o processo. Boa parte dessa energia dá crédito de ICMS, se um laudo técnico medir quanto vai para a produção. Veja como.
 data: 2026-11-26
 categoria: Laudos Técnicos

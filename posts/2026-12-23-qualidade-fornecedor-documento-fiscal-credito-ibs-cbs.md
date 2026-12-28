@@ -1,5 +1,6 @@
 ---
 titulo: "Reforma Tributária: o crédito de IBS e CBS depende da qualidade da nota e do fornecedor"
+titulo_seo: "Crédito de IBS e CBS depende da nota do fornecedor"
 resumo: No novo sistema, o crédito do comprador está ligado ao documento fiscal e à cadeia anterior. Veja como montar uma rotina de conferência de notas e fornecedores antes que ela vire perda de crédito.
 data: 2026-12-23
 categoria: CBS / IBS

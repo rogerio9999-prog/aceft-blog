@@ -1,5 +1,6 @@
 ---
 titulo: "Conciliação do PIS e da COFINS: EFD-Contribuições, contabilidade e DCTF precisam contar a mesma história"
+titulo_seo: "Como conciliar EFD-Contribuições, razão e DCTF"
 resumo: Crédito escriturado na EFD-Contribuições que não aparece na contabilidade ou na DCTF vira pendência na malha e trava compensação. Veja o roteiro de conciliação mensal e o que revisar antes de pedir restituição.
 data: 2026-11-30
 categoria: PIS e COFINS

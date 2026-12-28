@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS sobre manutenção, peças de reposição e serviços de reparo"
+titulo_seo: "Crédito de PIS e COFINS sobre manutenção e peças"
 resumo: Peças e serviços de manutenção das máquinas de produção costumam gerar crédito de PIS e COFINS como insumo. Veja quando o gasto entra como insumo, quando vira imobilizado e como documentar.
 data: 2026-11-20
 categoria: PIS e COFINS

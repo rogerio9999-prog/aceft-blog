@@ -43,6 +43,11 @@ CIDADE = "Uberaba"
 UF = "MG"
 AUTOR_RESPONSAVEL = "Rogério Lima Teixeira"
 REGISTRO_PROFISSIONAL = "MG-092937/O"
+RAZAO_SOCIAL = "AC&FT – Assessoria e Cons. Fisc. e Tributário Ltda"
+CNPJ = "12.889.843/0001-70"
+ENDERECO = "Rua Floriza Fontoura Rosa, 444, Beija Flor 2, Uberaba/MG, CEP 38051-401"
+LINKEDIN = "https://www.linkedin.com/company/aceftassessoria/"
+TITULO_MAX = 60  # tamanho máximo da tag title, já com " | AC&FT"
 # Verificação do Bing Webmaster Tools (Google é por propriedade de domínio, não precisa de tag).
 BING_SITE_VERIFICATION = "D41AB44FBD3B96958E593913C785F8E3"
 # Tags com ao menos este número de posts ganham página própria (/tag/slug/).
@@ -65,12 +70,14 @@ ORG_LD = {
     "email": EMAIL,
     "telephone": TELEFONE,
     "areaServed": {"@type": "Country", "name": "Brasil"},
-    "address": {"@type": "PostalAddress", "addressLocality": CIDADE,
-                "addressRegion": UF, "addressCountry": "BR"},
+    "taxID": CNPJ,
+    "address": {"@type": "PostalAddress", "streetAddress": "Rua Floriza Fontoura Rosa, 444, Beija Flor 2",
+                "addressLocality": CIDADE, "addressRegion": UF, "postalCode": "38051-401",
+                "addressCountry": "BR"},
     "founder": {"@type": "Person", "name": AUTOR_RESPONSAVEL},
     "knowsAbout": ["Crédito de ICMS", "PIS e COFINS", "Laudos técnicos tributários",
                    "Ativo imobilizado", "Classificação fiscal (NCM)", "Reforma Tributária"],
-    "sameAs": [MAIN_SITE],
+    "sameAs": [MAIN_SITE, LINKEDIN],
 }
 WEBSITE_LD = {
     "@context": "https://schema.org",
@@ -108,6 +115,34 @@ CATEGORIES = {
     "Classificação Fiscal": "classificacao-fiscal",
     "CBS / IBS": "cbs-ibs",
 }
+# Página de serviço (site principal) ligada a cada artigo: endereço -> texto do link.
+SERVICOS = {
+    "energia-eletrica": "laudo técnico de energia elétrica para crédito de ICMS",
+    "combustiveis": "laudo técnico de combustíveis para crédito de ICMS",
+    "gas-combustivel": "laudo técnico de gás para crédito de ICMS",
+    "telecomunicacao": "laudo técnico de telecomunicações para crédito de ICMS",
+    "pis-cofins": "recuperação de PIS e COFINS",
+    "ativo-imobilizado": "inventário de ativo imobilizado com TAG e CIAP",
+    "classificacao-fiscal": "classificação fiscal e NCM",
+    "revisao-fiscal": "revisão fiscal dos últimos 5 anos",
+    "simples-nacional": "crédito monofásico no Simples Nacional",
+    "reforma-tributaria": "classificação para IBS e CBS",
+}
+SERVICO_DA_CATEGORIA = {
+    "PIS e COFINS": "pis-cofins",
+    "Recuperação de Créditos": "revisao-fiscal",
+    "Ativo Imobilizado": "ativo-imobilizado",
+    "Classificação Fiscal": "classificacao-fiscal",
+    "CBS / IBS": "reforma-tributaria",
+}
+# Laudos Técnicos e Créditos de ICMS: o serviço sai do assunto, pelo slug do artigo (vale o primeiro que casar).
+SERVICO_DO_ASSUNTO = [
+    ("ciap|bens-alheios|ativo-imobilizado|difal", "ativo-imobilizado"),
+    ("gas-combustivel", "gas-combustivel"),
+    ("combustive|combustivel|horimetro", "combustiveis"),
+    ("telecom", "telecomunicacao"),
+    ("energia|eletric|laudo-tecnico|quem-assina|tust", "energia-eletrica"),
+]
 REQUIRED = ["titulo", "resumo", "data", "categoria", "fontes"]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
          "agosto", "setembro", "outubro", "novembro", "dezembro"]
@@ -132,10 +167,26 @@ class Post:
     rascunho: bool = False
     faq: list[str] = field(default_factory=list)
     headings: list[tuple[str, str]] = field(default_factory=list)
+    titulo_seo: str = ""
+    servico_meta: str = ""
 
     @property
     def url(self) -> str:
         return f"/{self.slug}/"
+
+    @property
+    def titulo_pagina(self) -> str:
+        """Tag title: usa 'titulo_seo' (o H1 continua sendo 'titulo')."""
+        return f"{self.titulo_seo or self.titulo} | AC&FT"
+
+    @property
+    def servico(self) -> str:
+        """Endereço da página de serviço ligada ao artigo."""
+        if self.servico_meta:
+            return self.servico_meta
+        if self.categoria in SERVICO_DA_CATEGORIA:
+            return SERVICO_DA_CATEGORIA[self.categoria]
+        return next((s for rx, s in SERVICO_DO_ASSUNTO if re.search(rx, self.slug)), "revisao-fiscal")
 
     @property
     def cat_slug(self) -> str:
@@ -227,6 +278,8 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                                  f"Use uma de: {', '.join(CATEGORIES)}")
             if not isinstance(meta["fontes"], list):
                 meta["fontes"] = [meta["fontes"]]
+            if meta.get("servico") and meta["servico"] not in SERVICOS:
+                raise ValueError(f"{path.name}: servico '{meta['servico']}' não existe. Use um de: {', '.join(SERVICOS)}")
             slug = meta.get("slug") or re.sub(r"^\d{4}-\d{2}-\d{2}-", "", path.stem)
             slug = slugify(slug)
             if slug in slugs:
@@ -250,6 +303,8 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                 palavras=len(re.findall(r"\w+", body)),
                 faq=faq,
                 headings=headings,
+                titulo_seo=meta.get("titulo_seo", ""),
+                servico_meta=meta.get("servico", ""),
             )
         except ValueError as e:
             erros.append(str(e))
@@ -257,6 +312,16 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
         if not incluir_rascunhos and (post.rascunho or post.data > hoje):
             continue
         posts.append(post)
+    vistos: dict[str, str] = {}
+    for p in posts:
+        t = p.titulo_pagina
+        if p.titulo_seo and len(t) > TITULO_MAX:
+            erros.append(f"{p.slug}: titulo_seo com {len(t)} caracteres (máximo {TITULO_MAX}, já com ' | AC&FT')")
+        elif len(t) > TITULO_MAX:
+            print(f"AVISO: {p.slug} sem titulo_seo e título com {len(t)} caracteres")
+        if t.lower() in vistos:
+            erros.append(f"{p.slug}: tag title igual à de {vistos[t.lower()]}")
+        vistos[t.lower()] = p.slug
     if erros:
         sys.exit("Erros nos posts:\n  - " + "\n  - ".join(erros))
     posts.sort(key=lambda p: (p.data, p.slug), reverse=True)
@@ -321,13 +386,14 @@ def footer() -> str:
           <li><a href="/sobre/">Sobre o autor</a></li>
           <li><a href="{WHATSAPP}" target="_blank" rel="noopener">WhatsApp (34) 99151-6719</a></li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-          <li>Uberaba/MG, atendimento em todo o Brasil</li>
+          <li><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="{MAIN_SITE}/">aceft.com.br</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© {datetime.now(BRT).year} AC&amp;FT Assessoria e Consultoria Fiscal e Tributária. Registro MG-092937/O, Rogério Lima Teixeira, Técnico em Contabilidade.</span>
+      <p>{e(RAZAO_SOCIAL)}. CNPJ {CNPJ}. {ENDERECO}.<br>Responsável: {AUTOR_RESPONSAVEL}, Técnico em Contabilidade, CRC {REGISTRO_PROFISSIONAL}.</p>
+      <p>© {datetime.now(BRT).year} AC&amp;FT · <a href="{MAIN_SITE}/politica-de-privacidade/">Política de privacidade</a> · <a href="#" data-cookies>Preferências de cookies</a></p>
     </div>
   </div>
 </footer>
@@ -340,7 +406,8 @@ def footer() -> str:
     var open = n.classList.toggle('is-open');
     t.setAttribute('aria-expanded', open);
   }});
-</script>"""
+</script>
+<script src="/assets/aceft.js" defer></script>"""
 
 
 def page(*, title: str, description: str, path: str, body: str, og_type: str = "website",
@@ -518,6 +585,18 @@ def tags_html(tags: list[str]) -> str:
     return '<ul class="post-tags">' + "".join(itens) + "</ul>"
 
 
+def com_link_servico(p: Post) -> str:
+    """Põe o link do serviço na primeira metade do texto: antes do 2º subtítulo ou, se ele vier tarde, do 1º parágrafo que fecha."""
+    aviso = (f'<p class="servico-link">Serviço da AC&amp;FT sobre este assunto: '
+             f'<a href="{MAIN_SITE}/{p.servico}/">{e(SERVICOS[p.servico])}</a>.</p>\n')
+    meio = len(p.html) // 2
+    subt = [m.start() for m in re.finditer(r"<h2", p.html)]
+    pos = subt[1] if len(subt) > 1 and subt[1] < meio else (subt[0] if subt and subt[0] < meio else None)
+    if pos is None:
+        pos = p.html.find("</p>") + len("</p>")
+    return p.html[:pos] + aviso + p.html[pos:]
+
+
 def post_page(p: Post, relacionados: list[Post]) -> str:
     fontes = "\n".join(f"<li>{fonte_html(f)}</li>" for f in p.fontes)
     rel = ""
@@ -572,7 +651,7 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
   <div class="wrap wrap--post">
     {toc_html(p.headings)}
     <div class="prose">
-{p.html}
+{com_link_servico(p)}
     </div>
     {faq_html(p.faq)}
     {tags}
@@ -590,12 +669,13 @@ def post_page(p: Post, relacionados: list[Post]) -> str:
       <h2>Sua empresa pode ter créditos a recuperar?</h2>
       <p>Fale com a AC&amp;FT para uma avaliação do potencial tributário da sua empresa.</p>
       <a class="btn btn--accent" href="{e(wa)}" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="btn btn--linha" href="{MAIN_SITE}/{p.servico}/">Conhecer o serviço</a>
     </div>
   </div>
 </article>
 
 {rel}"""
-    return page(title=f"{p.titulo} | {BLOG_NAME}", description=p.resumo, path=p.url,
+    return page(title=p.titulo_pagina, description=p.resumo, path=p.url,
                 body=body, og_type="article", extra_head=extra)
 
 
@@ -817,7 +897,7 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
             posts, "/", "Créditos tributários <em>na prática</em>",
             "Laudos técnicos, ICMS, PIS e COFINS, ativo imobilizado e recuperação de créditos, "
             "explicados para quem cuida do fiscal e do financeiro da empresa.",
-            None, contagem, f"{BLOG_NAME}: laudos técnicos, ICMS e recuperação de créditos").items():
+            None, contagem, f"{BLOG_NAME}: laudos técnicos, ICMS e créditos").items():
         write(path, content)
 
     for cat, s in CATEGORIES.items():
@@ -849,7 +929,7 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
         bc = ('<script type="application/ld+json">'
               + json.dumps(breadcrumb_ld([("Blog", "/"), (nome, base)]), ensure_ascii=False) + "</script>")
         for path, content in listing_pages(lst, base, e(nome), f"Artigos com a tag {e(nome)}.",
-                                           None, contagem, f"{nome} | {BLOG_NAME}", extra_head=bc,
+                                           None, contagem, f"Tag {nome} | {BLOG_NAME}", extra_head=bc,
                                            noindex=True).items():
             write(path, content)
 

@@ -1,5 +1,6 @@
 ---
 titulo: "Bens em poder de terceiros e bens de terceiros na sua fábrica: como tratar no inventário do imobilizado"
+titulo_seo: "Bens com terceiros no inventário do imobilizado"
 resumo: Máquina em conserto, equipamento em comodato e bem de cliente dentro da planta confundem o inventário. Veja o que fica no imobilizado, o que vai para controle à parte e que documentos sustentam cada caso.
 data: 2026-12-06
 categoria: Ativo Imobilizado

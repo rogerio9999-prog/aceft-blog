@@ -1,5 +1,6 @@
 ---
 titulo: "Fechamento mensal de PIS e COFINS: checklist para conferir os créditos antes de transmitir a EFD-Contribuições"
+titulo_seo: "Checklist do fechamento mensal de PIS e COFINS"
 resumo: Boa parte do crédito perdido nasce no fechamento do mês, não em tese jurídica. Um checklist de conferência antes de transmitir a EFD-Contribuições evita crédito esquecido e crédito indevido.
 data: 2026-12-27
 categoria: PIS e COFINS

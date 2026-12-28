@@ -1,5 +1,6 @@
 ---
 titulo: "Dossiê de insumos no PIS e na COFINS: como documentar cada gasto antes de pedir o crédito"
+titulo_seo: "Dossiê de insumos: como provar PIS e COFINS"
 resumo: Dizer que um gasto é insumo não basta. Veja como montar a ficha de cada despesa, ligando-a ao processo produtivo, para sustentar o crédito de PIS e COFINS em uma fiscalização.
 data: 2026-12-05
 categoria: PIS e COFINS

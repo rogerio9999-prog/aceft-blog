@@ -1,5 +1,6 @@
 ---
 titulo: "Contratos de longo prazo e a Reforma Tributária: como revisar cláusulas de preço e de repasse de tributos"
+titulo_seo: "Contratos longos e a Reforma: revise as cláusulas"
 resumo: Contrato que atravessa 2027 a 2033 pode ter preço montado sobre ICMS, PIS e COFINS. Veja como mapear cláusulas, simular o efeito do IBS e da CBS e negociar antes que a conta apareça.
 data: 2026-12-04
 categoria: CBS / IBS

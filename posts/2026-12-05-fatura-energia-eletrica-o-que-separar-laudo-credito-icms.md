@@ -1,5 +1,6 @@
 ---
 titulo: "Fatura de energia elétrica: o que ler, o que separar e o que levar ao laudo de crédito de ICMS"
+titulo_seo: "Fatura de energia: o que separar para o laudo"
 resumo: A fatura da distribuidora mistura consumo, demanda, tarifas, encargos e tributos. Veja como ler cada linha e quais dados o laudo precisa para sustentar o crédito de ICMS da energia.
 data: 2026-12-05
 categoria: Laudos Técnicos

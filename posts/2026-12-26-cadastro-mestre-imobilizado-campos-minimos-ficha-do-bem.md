@@ -1,5 +1,6 @@
 ---
 titulo: "Cadastro mestre do imobilizado: os campos mínimos da ficha de cada bem"
+titulo_seo: "Cadastro do imobilizado: campos da ficha do bem"
 resumo: Uma ficha de bem incompleta trava o CIAP, distorce a depreciação e enfraquece o inventário. Veja quais campos mínimos o cadastro do imobilizado deve ter e como mantê-los conciliados.
 data: 2026-12-26
 categoria: Ativo Imobilizado

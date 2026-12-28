@@ -1,5 +1,6 @@
 ---
 titulo: "ICMS-Difal fora da base do PIS e da COFINS: o que o STJ fixou no Tema 1.372 e como conferir o seu caso"
+titulo_seo: "Tema 1.372: DIFAL fora da base de PIS e COFINS"
 resumo: O STJ firmou, em recurso repetitivo, que o Difal do ICMS não compõe a base do PIS e da COFINS. Veja como localizar o valor na escrituração e os cuidados antes de compensar.
 data: 2026-12-04
 categoria: PIS e COFINS

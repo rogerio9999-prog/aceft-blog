@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS na exportação: o que a empresa mantém e por que o saldo credor cresce"
+titulo_seo: "Crédito de ICMS na exportação: o que se mantém"
 resumo: A exportação não paga ICMS, mas a empresa mantém o crédito das compras. O resultado costuma ser saldo credor acumulado. Veja o que a lei garante, o que o STF limitou e como medir o problema.
 data: 2026-11-20
 categoria: Créditos de ICMS

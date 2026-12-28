@@ -1,5 +1,6 @@
 ---
 titulo: "Auditoria preventiva dos arquivos SPED: o que cruzar antes que o fisco cruze"
+titulo_seo: "Auditoria preventiva do SPED: o que cruzar antes"
 resumo: O fisco recebe EFD ICMS/IPI, EFD-Contribuições, ECD e ECF e cruza tudo automaticamente. Veja quais confrontos fazer antes, como priorizar as divergências e um exemplo de quanto uma diferença de receita pode custar.
 data: 2026-11-20
 categoria: Recuperação de Créditos

@@ -1,5 +1,6 @@
 ---
 titulo: "Bens alheios à atividade: quais ativos não geram crédito de ICMS no CIAP"
+titulo_seo: "Bens alheios à atividade: o que não gera crédito"
 resumo: Nem todo bem do imobilizado dá direito ao crédito de ICMS em 48 parcelas. Veja o que a Lei Kandir e o RICMS/MG consideram alheio à atividade, os casos discutidos e o efeito de um erro no CIAP, com exemplo.
 data: 2026-11-20
 categoria: Créditos de ICMS

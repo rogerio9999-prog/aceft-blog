@@ -1,5 +1,6 @@
 ---
 titulo: "Registro fotográfico e plaquetas de potência: como transformar o laudo técnico em prova"
+titulo_seo: "Registro fotográfico: a prova do laudo técnico"
 resumo: Foto de plaqueta, foto de ambiente e diagrama elétrico são o que liga o número do laudo à fábrica real. Veja o que fotografar, como organizar e um exemplo de erro de potência que muda o índice.
 data: 2026-11-20
 categoria: Laudos Técnicos

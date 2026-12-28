@@ -1,5 +1,6 @@
 ---
 titulo: "Laudo técnico tem validade? Quando o índice de crédito de ICMS precisa ser refeito"
+titulo_seo: "Laudo técnico de ICMS tem validade?"
 resumo: Nenhuma lei geral fixa prazo de validade para o laudo, mas ele retrata a fábrica numa data. Veja os eventos que exigem atualização, o efeito no crédito com exemplo e como registrar as revisões.
 data: 2026-11-20
 categoria: Laudos Técnicos

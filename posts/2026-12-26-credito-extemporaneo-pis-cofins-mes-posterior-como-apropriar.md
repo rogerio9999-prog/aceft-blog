@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de PIS e COFINS esquecido: apropriar no mês atual ou retificar a EFD-Contribuições?"
+titulo_seo: "Crédito de PIS e COFINS esquecido: como apropriar"
 resumo: A empresa descobre notas de compra que não geraram crédito de PIS e COFINS no mês certo. Veja as opções (aproveitar depois ou retificar), os limites de prazo e os controles para não errar o valor.
 data: 2026-12-26
 categoria: PIS e COFINS

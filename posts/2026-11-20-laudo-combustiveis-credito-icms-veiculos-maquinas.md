@@ -1,5 +1,6 @@
 ---
 titulo: "Crédito de ICMS sobre combustíveis: o que vale para máquinas, geradores e veículos da empresa"
+titulo_seo: "Crédito de ICMS sobre combustíveis: o que vale"
 resumo: Diesel da pá carregadeira, do gerador e do caminhão de entrega têm tratamentos diferentes no crédito de ICMS. Veja como separar o consumo, o que o STJ vai decidir sobre frota própria e o papel do laudo.
 data: 2026-11-20
 categoria: Laudos Técnicos

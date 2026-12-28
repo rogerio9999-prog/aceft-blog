@@ -1,5 +1,6 @@
 ---
 titulo: "Padaria, açougue e rotisseria no supermercado: dá para creditar o ICMS da energia?"
+titulo_seo: "ICMS da energia em padaria e supermercado"
 resumo: Fornos, câmaras e cozinhas do supermercado consomem muita energia, mas o STJ já decidiu que essas atividades não são industrialização para o crédito de ICMS. Veja o alcance do Tema 242, as situações diferentes e o que ainda pode ser feito.
 data: 2026-11-20
 categoria: Laudos Técnicos

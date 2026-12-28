@@ -1,5 +1,6 @@
 ---
 titulo: "cClassTrib e CST do IBS e da CBS na NF-e: o que são e como escolher o código certo"
+titulo_seo: "cClassTrib e CST de IBS e CBS: como escolher"
 resumo: Cada item da NF-e passa a ter um CST e um código de classificação tributária (cClassTrib) para o IBS e a CBS. Veja como as tabelas oficiais são organizadas, onde consultá-las e os cuidados no cadastro.
 data: 2026-11-20
 categoria: CBS / IBS

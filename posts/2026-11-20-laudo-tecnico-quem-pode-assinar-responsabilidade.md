@@ -1,5 +1,6 @@
 ---
 titulo: "Quem pode assinar um laudo técnico de crédito de ICMS e o que um bom laudo precisa conter"
+titulo_seo: "Quem pode assinar o laudo técnico de ICMS"
 resumo: Laudo de engenharia sem profissional habilitado e sem ART tem pouco valor como prova. Veja quem assina, que responsabilidade cada um assume, como dividir o trabalho com a área fiscal e um checklist do conteúdo.
 data: 2026-11-20
 categoria: Laudos Técnicos

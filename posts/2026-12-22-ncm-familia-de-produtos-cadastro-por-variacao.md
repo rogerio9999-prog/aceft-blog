@@ -1,5 +1,6 @@
 ---
 titulo: "NCM por família de produtos ou por item? O risco de classificar variações com o mesmo código"
+titulo_seo: "NCM por família de produtos ou por item?"
 resumo: Produtos de uma mesma linha podem ter NCMs diferentes conforme material, forma ou uso. Veja como estruturar o cadastro, testar uma amostra e evitar erro em série na nota fiscal.
 data: 2026-12-22
 categoria: Classificação Fiscal

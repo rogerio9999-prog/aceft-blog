@@ -1,5 +1,6 @@
 ---
 titulo: "NCM: o que é e como classificar corretamente os produtos da sua empresa"
+titulo_seo: "NCM: o que é e como classificar os produtos"
 resumo: O código NCM define IPI, regras de ICMS, PIS/COFINS e, a partir da Reforma, IBS e CBS. Veja como a NCM é estruturada e qual o caminho técnico para classificar um produto sem chute.
 data: 2026-11-20
 categoria: Classificação Fiscal

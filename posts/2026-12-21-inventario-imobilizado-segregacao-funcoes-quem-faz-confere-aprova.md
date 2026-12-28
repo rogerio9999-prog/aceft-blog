@@ -1,5 +1,6 @@
 ---
 titulo: "Inventário do imobilizado: quem conta, quem confere e quem aprova o ajuste"
+titulo_seo: "Inventário do imobilizado: quem conta e quem aprova"
 resumo: Quando a mesma pessoa conta os bens, concilia o razão e aprova a baixa, o inventário perde valor de prova. Veja como separar papéis, o que registrar em ata e como tratar as diferenças.
 data: 2026-12-21
 categoria: Ativo Imobilizado

@@ -1,5 +1,6 @@
 ---
 titulo: "NCM, CEST e substituição tributária: como saber se o produto está na ST do ICMS"
+titulo_seo: "NCM e CEST: como saber se o produto está na ST"
 resumo: A NCM sozinha não decide se o produto está na substituição tributária do ICMS. A descrição do item, o segmento e o CEST também contam, e a regra varia por estado. Veja como conferir, com exemplo.
 data: 2026-11-20
 categoria: Classificação Fiscal

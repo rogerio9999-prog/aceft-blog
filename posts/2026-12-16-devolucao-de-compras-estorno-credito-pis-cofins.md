@@ -1,5 +1,6 @@
 ---
 titulo: "Devolução de compras: quando a empresa deve estornar o crédito de PIS e COFINS"
+titulo_seo: "Devolução de compra: estorno de PIS e COFINS"
 resumo: Mercadoria devolvida ao fornecedor desfaz a compra. Se o crédito de PIS e COFINS foi tomado e não for estornado, a empresa se expõe a glosa. Veja a regra, o exemplo e a escrituração.
 data: 2026-12-16
 categoria: PIS e COFINS

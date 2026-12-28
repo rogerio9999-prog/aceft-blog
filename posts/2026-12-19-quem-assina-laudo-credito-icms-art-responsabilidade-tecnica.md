@@ -1,5 +1,6 @@
 ---
 titulo: "Quem assina o laudo de crédito de ICMS: responsabilidade técnica, ART e o que o fisco espera do profissional"
+titulo_seo: "Laudo de ICMS: ART e responsabilidade técnica"
 resumo: Um laudo sem profissional habilitado, sem ART e sem metodologia clara é fácil de derrubar na fiscalização. Veja o que conferir antes de usar o laudo para sustentar o crédito de ICMS.
 data: 2026-12-19
 categoria: Laudos Técnicos

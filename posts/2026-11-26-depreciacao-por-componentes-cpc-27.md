@@ -1,5 +1,6 @@
 ---
 titulo: "Depreciação por componentes: por que o CPC 27 manda separar partes de custo significativo"
+titulo_seo: "Depreciação por componentes: o que diz o CPC 27"
 resumo: Um forno não se desgasta por igual: o revestimento vence antes da estrutura. O CPC 27 manda depreciar separadamente cada componente de custo significativo. Veja o que isso muda no resultado e no imposto.
 data: 2026-11-26
 categoria: Ativo Imobilizado

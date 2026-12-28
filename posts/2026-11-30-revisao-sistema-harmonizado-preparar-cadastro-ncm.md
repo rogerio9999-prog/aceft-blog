@@ -1,5 +1,6 @@
 ---
 titulo: "Revisão do Sistema Harmonizado: como preparar o cadastro de NCM antes da próxima atualização"
+titulo_seo: "Revisão do Sistema Harmonizado: prepare a NCM"
 resumo: O Sistema Harmonizado é revisado periodicamente e a NCM acompanha. Quem não prepara o cadastro de produtos descobre tarde o código antigo na nota fiscal. Veja um roteiro simples de mapeamento e teste.
 data: 2026-11-30
 categoria: Classificação Fiscal

@@ -1,5 +1,6 @@
 ---
 titulo: "Compensar crédito antes do trânsito em julgado: o que o art. 170-A do CTN proíbe e o que as Súmulas do STJ dizem"
+titulo_seo: "Compensar antes do trânsito em julgado: art. 170-A"
 resumo: Ganhar a liminar não autoriza compensar. O art. 170-A do CTN exige o trânsito em julgado, e compensar antes pode transformar um crédito discutido em débito cobrado. Veja o que fazer na espera.
 data: 2026-12-11
 categoria: Recuperação de Créditos

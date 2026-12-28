@@ -1,5 +1,6 @@
 ---
 titulo: "Exaustão na mineração: como a jazida entra no ativo, como se calcula a quota e o que muda entre contabilidade e fisco"
+titulo_seo: "Exaustão na mineração: como calcular a quota"
 resumo: Mina e jazida não se depreciam como uma máquina. Entenda a exaustão de recursos minerais, os critérios de cálculo e os controles que a mineradora precisa manter para não perder a dedução nem divergir do balanço.
 data: 2026-11-29
 categoria: Ativo Imobilizado

@@ -1,5 +1,6 @@
 ---
 titulo: "Máquina parada ou ociosa: a depreciação continua?"
+titulo_seo: "Máquina parada continua depreciando?"
 resumo: Equipamento sem uso por meses continua no imobilizado e, em regra, continua depreciando. Veja o que o CPC 27 indica, como tratar a ociosidade e quais documentos a empresa deve guardar.
 data: 2026-12-17
 categoria: Ativo Imobilizado

@@ -1,5 +1,6 @@
 ---
 titulo: "Simples Nacional e a Reforma Tributária: o crédito que o seu cliente deixa de tomar e o que avaliar antes de escolher o regime"
+titulo_seo: "Simples na Reforma: o crédito do seu cliente"
 resumo: Na Reforma, o cliente de uma empresa do Simples pode tomar menos crédito de IBS e CBS do que tomaria no regime regular. Veja a lógica, um exemplo numérico e o que levantar antes de decidir.
 data: 2026-12-01
 categoria: CBS / IBS

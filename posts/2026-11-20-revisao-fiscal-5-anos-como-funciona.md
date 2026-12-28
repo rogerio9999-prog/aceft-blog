@@ -1,5 +1,6 @@
 ---
 titulo: "Como funciona uma revisão fiscal dos últimos 5 anos: etapas, documentos e o que esperar do resultado"
+titulo_seo: "Revisão fiscal de 5 anos: como funciona"
 resumo: A revisão fiscal confere cinco anos de apurações para achar crédito não aproveitado e também erros que geram passivo. Veja as etapas, os arquivos usados, os prazos que limitam cada tributo e um exemplo de relatório.
 data: 2026-11-20
 categoria: Recuperação de Créditos
