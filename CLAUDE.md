@@ -56,15 +56,17 @@ Texto em Markdown, começando direto pelo problema do leitor (sem repetir o tít
   ```
 - **Tags:** reaproveite tags já usadas (veja outros posts) em vez de criar sinônimos. Uma tag só vira página própria (`/tag/slug/`) quando aparece em 2 ou mais posts, então tags consistentes constroem páginas de cauda longa.
 
-## Rotina diária: 3 posts
+## Rotina diária: 1 post
 
-Todo dia, produzir **3 posts**, um de cada linha editorial abaixo, em **um único Pull Request** (branch `posts/AAAA-MM-DD`). **Nunca fazer push direto na `main`.**
+Todo dia, produzir **1 post**, em **um Pull Request** (branch `posts/AAAA-MM-DD`). As linhas editoriais abaixo se revezam, uma por dia, na ordem 1, 2, 3, 1...: veja a do post mais recente em `posts/` e use a seguinte. Com um só por dia, o que conta é a profundidade: responda à dúvida logo no começo, traga exemplo com números e fonte oficial. **Nunca fazer push direto na `main`.**
 
 1. **ICMS e laudos técnicos.** Crédito de ICMS sobre energia elétrica, combustíveis, gás, telecomunicações, insumos, material intermediário, uso e consumo, CIAP; como um laudo técnico sustenta o crédito (medição, rateio, registro fotográfico); laudos de perda (desossa, evaporação); decisões do STJ e do STF; regras estaduais (diga sempre de qual estado é a regra; use Minas Gerais como exemplo quando fizer sentido).
 2. **PIS, COFINS e recuperação de créditos.** Conceito de insumo, exclusões da base, crédito monofásico no Simples Nacional, revisão fiscal dos últimos 5 anos, prescrição, PER/DCOMP, retificação de SPED e de declarações, cuidados com a compensação, jurisprudência.
 3. **Ativo imobilizado, classificação fiscal e Reforma Tributária** (alternar entre os três). Inventário e conciliação do imobilizado, vida útil, depreciação fiscal e contábil, teste de recuperabilidade, CIAP, baixa de bens; NCM e seus reflexos em IPI, ICMS e PIS/COFINS; Reforma: crédito de IBS e CBS sobre bens de capital e insumos, classificação de produtos (cClassTrib), transição dos créditos de ICMS e PIS/COFINS.
 
-Antes de escrever, **liste os arquivos em `posts/`** e não repita temas já cobertos nos últimos 90 dias. Se um tema antigo mudou, prefira atualizar o post existente (campo `atualizado`).
+Antes de escrever, **liste os arquivos em `posts/`** e não repita assunto que o blog já tem, mesmo antigo. Se um tema antigo mudou, prefira atualizar o post existente (campo `atualizado`).
+
+**Temas que o blog ainda não tem e devem vir primeiro**, quando chegar a vez da linha: laudo de energia para usinas de açúcar e etanol; crédito de ICMS de energia para empresas exportadoras; inventário de ativo imobilizado, com etapas, prazo e o que a empresa prepara.
 
 ### Regras de conteúdo (obrigatórias)
 
@@ -94,11 +96,11 @@ Os posts são **publicados automaticamente às 11:47** se ninguém intervier. De
 1. Para **cada** número, alíquota, prazo, número de norma, de tema ou de processo citado, confirme na fonte oficial (WebFetch). Se não confirmar, corrija ou reescreva sem depender do número.
 2. Refaça as contas dos exemplos com Python.
 3. Confira que cada link em `fontes` abre e trata do assunto.
-4. O que sobrar de dúvida vai para `checagem`. **Não use `rascunho: true`:** todos os posts do dia vão ao ar no horário. Se restar dúvida relevante, reescreva o trecho de forma geral (sem a informação não confirmada), retire o trecho ou troque o tema por outro da mesma linha editorial.
+4. O que sobrar de dúvida vai para `checagem`. **Não use `rascunho: true`:** o post do dia vai ao ar no horário. Se restar dúvida relevante, reescreva o trecho de forma geral (sem a informação não confirmada), retire o trecho ou troque o tema por outro da mesma linha editorial.
 
 ### Pull Request
 
-Título: `Posts de DD/MM/AAAA`. No corpo, para cada post: título, linha editorial, resumo em uma frase, trechos reescritos de forma geral por falta de confirmação (se houver) e a lista `checagem` copiada do arquivo.
+Título: `Post de DD/MM/AAAA`. No corpo: título, linha editorial, resumo em uma frase, trechos reescritos de forma geral por falta de confirmação (se houver) e a lista `checagem` copiada do arquivo.
 
 ### Publicação automática
 
