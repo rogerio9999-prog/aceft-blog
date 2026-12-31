@@ -68,6 +68,31 @@ Antes de escrever, **liste os arquivos em `posts/`** e não repita assunto que o
 
 **Temas que o blog ainda não tem e devem vir primeiro**, quando chegar a vez da linha: laudo de energia para usinas de açúcar e etanol; crédito de ICMS de energia para empresas exportadoras; inventário de ativo imobilizado, com etapas, prazo e o que a empresa prepara.
 
+### Padrão de qualidade (post único do dia)
+
+O post precisa ser mais útil do que o que já aparece na primeira página do Google sobre o assunto. Para isso, todo texto tem:
+
+1. **Resposta direta no começo.** As primeiras 2 a 4 frases respondem à pergunta do título, com a condição principal ("sim, quando..."). Os detalhes vêm depois.
+2. **Um recorte específico.** Um problema de um tipo de empresa ou de operação. Nada de panorama genérico.
+3. **A regra com a fonte.** Pelo menos duas fontes primárias lidas para este post, com o artigo citado no ponto do texto em que ele importa. Se há entendimentos diferentes (fisco, CARF, tribunais), mostre os dois lados e diga qual é o ponto em disputa.
+4. **Um exemplo completo.** Dados de partida, conta passo a passo em tabela e o que o resultado significa. Sempre identificado como ilustrativo.
+5. **O que prova o direito.** Quais documentos, registros do SPED ou medições sustentam a posição.
+6. **Onde a empresa erra.** Dois ou três erros concretos, com a consequência de cada um.
+7. **O que muda com a Reforma Tributária**, em um parágrafo, quando o assunto for afetado.
+8. **"O que fazer agora"** com passos que alguém consegue executar nesta semana.
+
+**Lista de conferência antes do PR** (todos os itens precisam passar):
+
+- [ ] Quem ler só o primeiro parágrafo já sai com a resposta?
+- [ ] Há algo aqui que os outros posts do blog não dizem?
+- [ ] Cada parágrafo traz informação? Se puder sair sem falta, saiu?
+- [ ] Um fiscal experiente contestaria alguma afirmação? Ela foi confirmada ou reescrita?
+- [ ] As contas foram refeitas em Python e batem com o texto?
+- [ ] O exemplo usa valores plausíveis para o porte da empresa citada?
+- [ ] Os termos técnicos foram explicados na primeira vez?
+- [ ] Os subtítulos, lidos sozinhos, contam a história do texto?
+- [ ] Não há experiência, caso, número ou opinião atribuída à AC&FT que não esteja no site?
+
 ### Regras de conteúdo (obrigatórias)
 
 - **Precisão acima de tudo.** Não inventar números, alíquotas, prazos, números de lei, de decreto, de convênio, de tema repetitivo ou de processo. Se não tiver certeza, pesquise na fonte oficial; se ainda assim não tiver, escreva de forma que não dependa do número e registre o ponto em `checagem`.
@@ -82,11 +107,11 @@ Antes de escrever, **liste os arquivos em `posts/`** e não repita assunto que o
 - Português do Brasil, tom de consultor tributário experiente falando com quem cuida do fiscal e do financeiro: técnico, claro, direto, sem juridiquês.
 - **Nunca use travessão (— ou –)**, em nenhuma parte do post. Use vírgula, dois-pontos, parênteses ou ponto final. O `build.py` recusa posts com travessão. O hífen comum (-) continua permitido.
 - Evite vícios de texto gerado por IA: frases de efeito vazias ("Não é só X, é Y"), listas de três adjetivos, "Em resumo", "Vale ressaltar", "É importante destacar". Frases curtas e concretas.
-- 800 a 1.500 palavras.
+- 1.200 a 2.000 palavras. O tamanho vem do conteúdo: não encha linguiça para chegar lá, e corte o que o leitor já sabe.
 - Abrir com o problema do leitor (um crédito que a empresa deixa de aproveitar, um risco na fiscalização), não com definição.
 - Subtítulos `##`, listas curtas, **um exemplo numérico ilustrativo** sempre que houver cálculo (refaça as contas com Python) e tabelas quando houver comparação.
-- Linkar 1 ou 2 posts relacionados do próprio blog (`/slug/`) quando existirem.
-- Preencher o campo `faq` com 2 a 4 perguntas que o leitor realmente faria (bom para SEO e para o dado estruturado `FAQPage`).
+- Linkar 2 a 4 posts relacionados do próprio blog (`/slug/`) quando existirem.
+- Preencher o campo `faq` com 3 ou 4 perguntas que o leitor realmente faria e que o texto ainda não respondeu (bom para SEO e para o dado estruturado `FAQPage`).
 - Terminar com um "o que fazer agora" prático (documentos a separar, o que conferir no SPED etc.). O convite para falar com a AC&FT já é inserido automaticamente: não repita.
 
 ### Revisão final (obrigatória, antes de abrir o PR)
