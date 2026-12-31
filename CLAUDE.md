@@ -68,6 +68,15 @@ Antes de escrever, **liste os arquivos em `posts/`** e não repita assunto que o
 
 **Temas que o blog ainda não tem e devem vir primeiro**, quando chegar a vez da linha: laudo de energia para usinas de açúcar e etanol; crédito de ICMS de energia para empresas exportadoras; inventário de ativo imobilizado, com etapas, prazo e o que a empresa prepara.
 
+### Fontes oficiais guardadas no repositório
+
+A pasta `fontes-oficiais/` tem o texto das principais leis e do RICMS/MG, copiado dos sites oficiais (veja o índice em `fontes-oficiais/LEIA-ME.md`). **Se a rede não abrir os sites oficiais, use essa pasta: ela vale como fonte primária lida.** Assim:
+
+- Escolha um tema cuja base legal esteja na pasta e cite o artigo depois de ler o trecho com Grep. Confira a redação ali, e não de memória.
+- Em `fontes`, ponha o endereço original, que está na primeira linha do arquivo.
+- As cópias são de 31/12/2026. Em `checagem`, registre que a norma foi lida na cópia dessa data.
+- Decisões de tribunais, soluções de consulta, alíquotas de tabela e normas que não estão na pasta continuam valendo a regra geral: sem confirmação, não cite número.
+
 ### Padrão de qualidade (post único do dia)
 
 O post precisa ser mais útil do que o que já aparece na primeira página do Google sobre o assunto. Para isso, todo texto tem:
