@@ -3,6 +3,7 @@ titulo: "Fase de teste do IBS e da CBS em 2026: a alíquota de 1% que a empresa 
 titulo_seo: "Fase de teste do IBS e da CBS em 2026"
 resumo: Em 2026 a Reforma entra em fase de teste, com IBS de 0,1% e CBS de 0,9% nas notas. Veja o que apurar, como funciona a compensação com PIS e COFINS e por que o foco do ano é o sistema, não a arrecadação.
 data: 2026-11-24
+atualizado: 2027-01-01
 categoria: CBS / IBS
 tags: [Reforma Tributária, IBS, CBS, transição, PIS, COFINS]
 fontes:
@@ -21,6 +22,8 @@ faq:
   - O que acontece em 2027? | O PIS e a COFINS começam a ser substituídos pela CBS, que passa a ser cobrada de forma efetiva. A fase de teste de 2026 serve para a empresa e o sistema chegarem prontos.
   - Qual o objetivo real dessa fase? | Validar a classificação dos produtos e serviços, os campos da nota fiscal e a apuração, antes de os tributos passarem a ter peso financeiro. É um ensaio geral do novo modelo.
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Em 2026 a Reforma Tributária sai do papel e entra na rotina da empresa, mas com peso financeiro propositalmente pequeno. É a fase de teste: o IBS e a CBS aparecem nas notas fiscais com alíquotas simbólicas, para que empresas, sistemas e fisco validem o novo modelo antes de ele pesar no caixa. O erro aqui não é pagar demais, é não aprender a calcular e a escriturar enquanto a conta ainda é baixa.
 

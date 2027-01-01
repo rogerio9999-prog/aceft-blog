@@ -3,6 +3,7 @@ titulo: "Como identificar produtos monofásicos de PIS e COFINS pela NCM, sem de
 titulo_seo: "Como identificar produtos monofásicos pela NCM"
 resumo: Listas de produtos monofásicos circulam pela internet, mas envelhecem e erram exceções. Veja o método para conferir cada NCM direto na lei, com exemplos de posições e das exceções que mais confundem.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [monofásico, NCM, PIS, COFINS, TIPI, cadastro de produtos]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - Detalhe menor, confirmar se o endereço do arquivo da TIPI no site da Receita continua o mesmo
   - Os percentuais do exemplo são ilustrativos
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 "Esse produto é monofásico?" A pergunta aparece toda semana no fiscal de distribuidoras, farmácias e lojas de autopeças. A resposta mais comum é buscar uma lista na internet. O problema é que essas listas não dizem de qual data são, ignoram exceções dentro de uma mesma posição e, às vezes, misturam o monofásico de PIS e COFINS com a substituição tributária do ICMS. A única fonte segura é a lei, lida a partir da NCM correta.
 

@@ -3,6 +3,7 @@ titulo: "Crédito de IBS e CBS na compra de máquinas e equipamentos: o que muda
 titulo_seo: "Crédito de IBS e CBS na compra de máquinas"
 resumo: A LC 214/2025 assegura crédito integral e imediato de IBS e CBS na aquisição de bens de capital, com prazo menor de ressarcimento. Compare com o CIAP de 1/48 do ICMS e veja um exemplo ilustrativo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: CBS / IBS
 tags: [IBS, CBS, bens de capital, ativo imobilizado, CIAP]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - Confirmar a regulamentação das hipóteses de suspensão do art. 109 da LC 214/2025 (ato conjunto ainda pode não ter sido editado)
   - Confirmar a regulamentação do art. 40 sobre ressarcimento de créditos do ativo imobilizado
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Quem comprou uma máquina relevante nos últimos anos conhece a conta: o ICMS destacado na nota vira crédito em 48 parcelas mensais no CIAP, reduzidas pela proporção de saídas isentas ou não tributadas, e a parcela que sobra quando o bem é vendido antes de quatro anos se perde. No PIS e na COFINS, o crédito costuma vir pela depreciação ao longo dos anos, com algumas exceções. Investimento em ativo, no sistema atual, é financiado em parte pela própria empresa enquanto espera o crédito.
 

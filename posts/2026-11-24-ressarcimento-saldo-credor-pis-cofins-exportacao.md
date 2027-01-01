@@ -3,6 +3,7 @@ titulo: "Saldo credor de PIS e COFINS do exportador: como transformar crédito a
 titulo_seo: "Exportador: ressarcimento de PIS e COFINS"
 resumo: Quem exporta acumula crédito de PIS e COFINS que não tem débito para absorver. A lei permite compensar com outros tributos federais ou pedir ressarcimento em dinheiro. Veja como e com quais cuidados.
 data: 2026-11-24
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, exportação, ressarcimento, saldo credor, compensação, não cumulatividade]
 fontes:
@@ -21,6 +22,8 @@ faq:
   - Qualquer crédito pode ser ressarcido? | O que se mantém e se ressarce é o crédito legítimo vinculado às vendas sem incidência. A manutenção do crédito não cria crédito onde a lei não dá (por exemplo, em produtos no regime monofásico adquiridos para revenda).
   - A Reforma Tributária muda isso? | Sim, a partir de 2027 o PIS e a COFINS começam a ser substituídos pela CBS, e as regras de saldo credor mudam na transição. Por isso vale organizar e pleitear o que já está acumulado.
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 A empresa exporta boa parte da produção, compra insumos, energia e serviços com PIS e COFINS na entrada, mas a receita de exportação não gera débito das contribuições. O resultado é um crédito que só cresce e fica parado na escrituração. Esse saldo credor não precisa virar estátua: a lei permite transformá-lo em compensação de outros tributos federais ou em dinheiro.
 

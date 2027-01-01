@@ -3,6 +3,7 @@ titulo: "Crédito de PIS e COFINS sobre manutenção, peças de reposição e se
 titulo_seo: "Crédito de PIS e COFINS sobre manutenção e peças"
 resumo: Peças e serviços de manutenção das máquinas de produção costumam gerar crédito de PIS e COFINS como insumo. Veja quando o gasto entra como insumo, quando vira imobilizado e como documentar.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, manutenção, peças de reposição, insumos, Lucro Real]
 fontes:
@@ -16,6 +17,8 @@ checagem:
   - Detalhe menor, confirmar que o link do Parecer Normativo Cosit nº 5/2018 no portal da PGFN continua ativo
   - O texto não cita percentuais de crédito para o regime de depreciação acelerada ou crédito imediato de máquinas, que dependem de regras específicas
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Na conta de manutenção de uma fábrica aparecem rolamentos, correias, facas, filtros, componentes hidráulicos e notas de oficinas que consertam motores e redutores. Em muitas empresas do Lucro Real, esse gasto vai inteiro para o custo sem gerar um centavo de crédito de PIS e COFINS, porque alguém decidiu, anos atrás, que "manutenção não é insumo". A legislação e a própria Receita Federal dizem outra coisa.
 

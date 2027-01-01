@@ -3,6 +3,7 @@ titulo: "Créditos de PIS e COFINS no varejo e em supermercados: o que gera cré
 titulo_seo: "Crédito de PIS e COFINS no varejo e supermercado"
 resumo: O supermercado do Lucro Real tem crédito sobre mercadorias, energia, aluguel e frete de venda, mas convive com monofásicos e itens de alíquota zero. Veja o mapa dos créditos, o caso da padaria e um exemplo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [supermercado, varejo, PIS, COFINS, monofásico, alíquota zero]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - Os valores e o mix de compras do exemplo são ilustrativos
   - O crédito sobre depreciação de equipamentos (art. 3º, VI) depende do uso em produção; o texto trata a padaria como atividade de produção conforme o PN 5/2018, sem afirmar que todo equipamento da loja gera crédito
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Um supermercado do Lucro Real compra milhares de itens por mês, de centenas de fornecedores, com tratamentos de PIS e COFINS diferentes: produtos tributados normalmente, itens da cesta básica com alíquota zero, bebidas, cosméticos e medicamentos no regime monofásico. Somam-se energia das câmaras frias, aluguel de lojas e fretes. Errar a classificação para um lado gera crédito perdido. Errar para o outro gera glosa.
 

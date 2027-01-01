@@ -3,6 +3,7 @@ titulo: "Como funciona o crédito de PIS e COFINS no regime não cumulativo"
 titulo_seo: "PIS e COFINS não cumulativo: como é o crédito"
 resumo: No Lucro Real, PIS e COFINS somam 9,25% sobre a receita, mas a empresa desconta créditos sobre uma lista de custos e despesas. Veja o que a lei permite, o que veda, como apurar e um exemplo mensal.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, não cumulatividade, Lucro Real, crédito, EFD-Contribuições]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - O texto não cita os dispositivos legais que autorizam a compensação e o ressarcimento do saldo credor nas vendas com suspensão, isenção ou alíquota zero; conferir a base legal específica no caso concreto
   - A lista de atividades e receitas que permanecem no regime cumulativo mesmo no Lucro Real não foi detalhada; conferir caso a caso
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Muitas empresas no Lucro Real tratam o PIS e a COFINS como uma alíquota de 9,25% sobre a receita, com algum desconto no fim do mês. Esse desconto, os créditos, é onde está a diferença entre pagar o que a lei exige e pagar a mais. Para quem cuida do fiscal, entender a lógica do crédito é o primeiro passo para encontrar o que está ficando para trás.
 

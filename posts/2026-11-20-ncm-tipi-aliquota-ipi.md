@@ -3,6 +3,7 @@ titulo: "NCM, TIPI e alíquota do IPI: como ler a tabela e o que muda a partir d
 titulo_seo: "TIPI: como achar a alíquota do IPI pela NCM"
 resumo: A alíquota do IPI sai da TIPI, que é a NCM acrescida de alíquotas, Ex tarifários e notas. Veja a diferença entre NT e alíquota zero, como funciona o crédito e o que a Reforma prevê para o IPI.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Classificação Fiscal
 tags: [TIPI, IPI, NCM, Ex tarifário, Reforma Tributária]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - Alíquotas e valores do exemplo são ilustrativos
   - Confirmar a regulamentação sobre os produtos que manterão IPI a partir de 2027 por terem industrialização incentivada na Zona Franca de Manaus
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 O gerente comercial quer saber por que o mesmo produto sai com IPI numa nota e sem IPI na nota do concorrente. Às vezes a resposta é um benefício específico. Muitas vezes é só classificação: cada um usa uma NCM diferente, e a TIPI dá alíquotas diferentes para cada código. Entender como a tabela funciona ajuda a encontrar o erro antes que ele vire autuação, ou antes que a empresa passe anos pagando IPI que não devia.
 

@@ -3,6 +3,7 @@ titulo: "Exclusão do ICMS da base do PIS e da COFINS (Tema 69): o que ficou val
 titulo_seo: "Tema 69: ICMS fora da base do PIS e da COFINS"
 resumo: O STF decidiu que o ICMS destacado não compõe a base do PIS e da COFINS e modulou os efeitos a partir de 15/03/2017. Veja o que mudou na lei em 2023, o efeito nos créditos de entrada e o que ainda pode ser revisado.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, ICMS, Tema 69, RE 574.706, Lei 14.592/2023]
 fontes:
@@ -16,6 +17,8 @@ checagem:
   - Confirmar a data de produção de efeitos das alterações da Lei nº 14.592/2023 (e da MP nº 1.159/2023, que a antecedeu) sobre o crédito nas aquisições; o texto fala apenas em "a partir de 2023"
   - A tese do Tema 1125 do STJ (ICMS-ST na base do substituído) foi citada a partir da página de jurisprudência vinculante da Receita Federal; conferir a redação oficial
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Poucas decisões tributárias tiveram tanto impacto no caixa das empresas quanto o Tema 69 do STF. Ainda assim, quase dez anos depois do julgamento, há empresas que excluem o ICMS da base do jeito errado, que nunca revisaram os períodos permitidos ou que não ajustaram os créditos depois da mudança na lei. Este post organiza o que ficou valendo.
 

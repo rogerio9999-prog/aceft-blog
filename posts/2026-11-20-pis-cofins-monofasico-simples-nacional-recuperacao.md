@@ -3,6 +3,7 @@ titulo: "Monofásico no Simples Nacional: como segregar no PGDAS-D e recuperar o
 titulo_seo: "Monofásico no Simples: como recuperar PIS e COFINS"
 resumo: Empresa do Simples que revende produto monofásico não deve pagar PIS e COFINS sobre essa receita no DAS. Veja como funciona a segregação no PGDAS-D, um exemplo de cálculo e o caminho para recuperar o passado.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [Simples Nacional, monofásico, PGDAS-D, PIS, COFINS, restituição]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - O exemplo usa a 3ª faixa do Anexo I da LC 123/2006 (alíquota nominal 9,50%, parcela a deduzir R$ 13.860,00, repartição de 12,74% para COFINS e 2,76% para PIS), conferidos no texto do Planalto
   - A Resolução CGSN nº 140/2018 está em revisão por causa da Reforma Tributária; conferir a redação vigente antes de aplicar a regras de 2027 em diante
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Pequenas farmácias, lojas de autopeças, perfumarias e mercadinhos que vendem cosméticos e bebidas no Simples Nacional têm um problema silencioso: o DAS pode estar cobrando PIS e COFINS sobre produtos que já foram tributados na indústria. O valor por mês parece pequeno. Somado ao longo de cinco anos, costuma justificar uma revisão.
 
@@ -67,7 +70,7 @@ O prazo é de **cinco anos contados da data do pagamento** (pergunta 10.8 das Pe
 - **ICMS é outro assunto.** Muitos produtos monofásicos de PIS e COFINS também estão na substituição tributária do ICMS, mas são regimes diferentes. A segregação de ICMS-ST segue a legislação de cada estado. Se o ICMS também foi pago a mais, a restituição é pedida ao estado, não à Receita Federal.
 - **Nem todo item da loja é monofásico.** Numa autopeças, acessórios e ferramentas podem estar fora das listas. Numa farmácia, produtos de conveniência também.
 - **Documentação.** Guarde as planilhas de cálculo e as notas fiscais de cada mês retificado. Em caso de questionamento, é com elas que a empresa demonstra o direito.
-- **Reforma Tributária.** A partir de 2027, PIS e COFINS deixam de existir e o Simples passa a ter regras próprias para a CBS. A revisão dos meses até dezembro de 2026 segue as regras atuais.
+- **Reforma Tributária.** A partir de 2027, PIS e COFINS deixam de existir e o Simples passa a ter regras próprias para a CBS. A revisão dos meses até fevereiro de 2027 segue as regras atuais.
 
 ## O que fazer agora
 

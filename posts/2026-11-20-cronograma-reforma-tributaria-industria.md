@@ -3,6 +3,7 @@ titulo: "Cronograma da Reforma Tributária de 2026 a 2033: o que muda a cada ano
 titulo_seo: "Cronograma da Reforma Tributária: 2026 a 2033"
 resumo: A Reforma não acontece num dia só. De 2026 a 2033, PIS, COFINS, IPI, ICMS e ISS dão lugar a CBS, IBS e Imposto Seletivo em etapas. Veja o calendário ano a ano e o que a indústria precisa preparar em cada fase.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: CBS / IBS
 tags: [cronograma, Reforma Tributária, CBS, IBS, transição]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - Confirmar se já foram editadas as leis ordinárias que fixam as alíquotas do Imposto Seletivo
   - Confirmar o calendário de obrigatoriedade das regras de validação dos campos de IBS e CBS nos documentos fiscais
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Quem cuida do fiscal de uma indústria vai conviver, por sete anos, com dois sistemas ao mesmo tempo. Em alguns anos o tributo novo é quase simbólico, em outros ele já é o principal. Planejar compras de ativo, contratos, preços e sistemas exige saber o que vale em cada ano. O calendário abaixo foi montado a partir do ADCT da Constituição (incluído pela Emenda Constitucional nº 132/2023) e das Leis Complementares nº 214/2025 e nº 227/2026.
 

@@ -3,6 +3,7 @@ titulo: "EPI e uniforme geram crédito de PIS e COFINS? Onde a Receita traça a 
 titulo_seo: "EPI e uniforme geram crédito de PIS e COFINS?"
 resumo: O EPI dos trabalhadores da produção é insumo para fins de PIS e COFINS, pelo critério da relevância por imposição legal. O uniforme comum, segundo a Receita, não é. Veja a regra, as exceções e como documentar.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, EPI, uniformes, insumos, Parecer Normativo Cosit 5/2018]
 fontes:
@@ -16,6 +17,8 @@ checagem:
   - O enquadramento de vestimentas exigidas por norma sanitária (indústria de alimentos, por exemplo) como item exigido por imposição legal não é pacífico; o texto trata como ponto de análise, sem afirmar o direito ao crédito
   - A numeração dos itens do Parecer Normativo Cosit nº 5/2018 foi conferida no PDF publicado pela PGFN
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Luvas, botinas, protetores auriculares, óculos de segurança, máscaras. Numa indústria ou numa mineradora, o gasto com equipamento de proteção individual é contínuo e obrigatório. Ao lado dele, há o uniforme: camisa, calça, jaleco com a marca da empresa. No PIS e na COFINS, esses dois gastos têm destinos diferentes, e confundir um com o outro é motivo de glosa ou de crédito perdido.
 

@@ -139,3 +139,10 @@ Título: `Post de DD/MM/AAAA`. No corpo: título, linha editorial, resumo em uma
 ### Publicação automática
 
 `.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` às 11:47 de Brasília (novas tentativas às 12:53, 13:47, 14:47 e 16:17, porque o agendamento do GitHub atrasa ou falha), exceto os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação.
+
+## Datas da Reforma (atualizado em 1º/01/2027)
+
+- A cobrança de CBS, IBS e Imposto Seletivo começa em **1º de março de 2027**. Nunca escreva que começa em janeiro de 2027.
+- PIS, COFINS e IPI continuam pelas regras atuais até **28 de fevereiro de 2027**.
+- Base: acordo homologado no STF em 21/12/2026 (ADIs 8.053 e 8.071), Comunicado Conjunto RFB/CGIBS de 24/12/2026 e nota do Ministério da Fazenda de 29/12/2026. O julgamento do Plenário está pendente: antes de citar a data, confira se houve decisão nova.
+- O texto da LC 214/2025 ainda traz 1º de janeiro de 2027 em vários artigos. Ao citá-los, explique o adiamento.

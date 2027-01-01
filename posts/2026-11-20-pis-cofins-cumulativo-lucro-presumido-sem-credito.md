@@ -3,6 +3,7 @@ titulo: "Lucro Presumido e PIS/COFINS cumulativo: por que não há crédito e qu
 titulo_seo: "Lucro Presumido não tem crédito de PIS e COFINS"
 resumo: No Lucro Presumido, PIS e COFINS somam 3,65% sobre a receita, sem nenhum crédito sobre compras. Entenda a regra, as exclusões que ainda reduzem a base e um exemplo comparando com o regime não cumulativo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [Lucro Presumido, PIS, COFINS, regime cumulativo, não cumulatividade, planejamento]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - Os valores do exemplo são ilustrativos e não consideram IRPJ e CSLL, que também mudam com o regime
   - Há atividades que, mesmo no Lucro Real, permanecem no regime cumulativo por regra específica; o texto menciona a hipótese sem listar as atividades
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 O dono de uma indústria no Lucro Presumido pergunta ao contador por que não aproveita crédito de PIS e COFINS sobre matéria-prima, energia e frete, se o concorrente aproveita. A resposta curta é que, no Presumido, essas contribuições seguem o regime **cumulativo**, que não tem crédito. A resposta longa explica quando essa diferença começa a custar caro.
 
@@ -76,5 +79,5 @@ A Emenda Constitucional nº 132/2023 extingue PIS e COFINS a partir de 2027, com
 1. Confira na apuração de PIS e COFINS se as exclusões da Lei nº 9.718/1998 estão sendo feitas.
 2. Verifique se há receita de produtos monofásicos tributada como se fosse comum.
 3. Se houver pagamento indevido nos últimos cinco anos, organize a recuperação com base nas notas e nas apurações de cada mês.
-4. Para a opção de regime de 2027, lembre que PIS e COFINS já não existirão: a simulação entre Real e Presumido passa a envolver IRPJ, CSLL e a CBS, com suas próprias regras de crédito.
+4. Para a opção de regime de 2027, lembre que PIS e COFINS só serão cobrados até fevereiro: a simulação entre Real e Presumido passa a envolver IRPJ, CSLL e a CBS, com suas próprias regras de crédito.
 5. Mapeie desde já quais fornecedores e gastos vão gerar crédito de CBS, porque essa informação substitui a conta feita neste post.

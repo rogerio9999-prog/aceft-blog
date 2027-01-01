@@ -3,6 +3,7 @@ titulo: "Imposto Seletivo na mineração: quais minerais entram, alíquota máxi
 titulo_seo: "Imposto Seletivo na mineração: o que muda"
 resumo: A partir de 2027, o Imposto Seletivo incide sobre a extração de alguns bens minerais, mesmo quando exportados, com alíquota máxima de 0,25%. Veja quais códigos da NCM estão na lista, a base de cálculo e um exemplo ilustrativo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: CBS / IBS
 tags: [Imposto Seletivo, mineração, minério de ferro, petróleo e gás, LC 214/2025]
 fontes:
@@ -16,6 +17,8 @@ checagem:
   - Confirmar se o Anexo XVII teve alteração de códigos de bens minerais depois da LC 227/2026
   - O valor do exemplo é ilustrativo e usa a alíquota máxima da lei complementar
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Para uma mineradora, a Reforma Tributária traz uma novidade que não existe no sistema atual: um imposto federal cobrado na **extração**, independentemente de o minério ser vendido no Brasil ou exportado. É o Imposto Seletivo (IS), criado pela Emenda Constitucional nº 132/2023 e regulado pela Lei Complementar nº 214/2025. A alíquota máxima é baixa, mas a base pode ser grande, o imposto não gera crédito e ele chega em 2027.
 

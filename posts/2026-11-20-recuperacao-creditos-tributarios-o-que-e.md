@@ -3,6 +3,7 @@ titulo: "Recuperação de créditos tributários: o que é, de onde vem o crédi
 titulo_seo: "Recuperação de créditos tributários: o que é"
 resumo: Recuperar crédito tributário é identificar imposto pago a mais ou crédito não aproveitado e transformá-lo em compensação ou devolução. Entenda os tipos de crédito, as vias administrativa e judicial e os riscos.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Recuperação de Créditos
 tags: [recuperação de créditos, créditos tributários, compensação, restituição, ICMS, PIS, COFINS]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - Os valores do exemplo são ilustrativos
   - As regras de aproveitamento de crédito extemporâneo de ICMS variam por estado; o texto não detalha nenhum procedimento estadual
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Toda empresa de médio e grande porte paga dezenas de tributos, com regras que mudam todo ano e decisões judiciais que alteram bases de cálculo. Nesse volume, é comum pagar a mais em alguns pontos e deixar de aproveitar créditos em outros. A recuperação de créditos tributários é o trabalho de encontrar esses valores e trazê-los de volta, dentro da lei e com prova.
 

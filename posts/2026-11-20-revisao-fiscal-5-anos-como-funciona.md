@@ -3,6 +3,7 @@ titulo: "Como funciona uma revisão fiscal dos últimos 5 anos: etapas, document
 titulo_seo: "Revisão fiscal de 5 anos: como funciona"
 resumo: A revisão fiscal confere cinco anos de apurações para achar crédito não aproveitado e também erros que geram passivo. Veja as etapas, os arquivos usados, os prazos que limitam cada tributo e um exemplo de relatório.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Recuperação de Créditos
 tags: [revisão fiscal, recuperação de créditos, SPED, prescrição, PIS, COFINS, ICMS]
 fontes:
@@ -16,6 +17,8 @@ checagem:
   - O prazo para aproveitar crédito escritural extemporâneo de PIS e COFINS foi descrito como, em regra, cinco anos, sem citar norma específica; conferir o fundamento usado pela Receita para cada caso
   - As regras de crédito extemporâneo de ICMS variam por estado; o texto não detalha o procedimento de nenhum estado
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 "Vocês conseguem olhar os últimos cinco anos e ver se pagamos imposto a mais?" Essa pergunta chega ao consultor tributário quase sempre depois de uma conversa com um concorrente que "recuperou crédito". Antes de responder, vale explicar o que uma revisão fiscal realmente faz, quanto tempo leva e por que o resultado pode incluir más notícias.
 

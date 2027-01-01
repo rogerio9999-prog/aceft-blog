@@ -3,6 +3,7 @@ titulo: "EFD-Contribuições: os erros de escrituração que fazem a empresa per
 titulo_seo: "EFD-Contribuições: erros que fazem perder crédito"
 resumo: Muito crédito de PIS e COFINS se perde na escrituração, e não na interpretação da lei. Veja os erros mais comuns na EFD-Contribuições, em quais registros eles aparecem e como conferir.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [EFD-Contribuições, SPED, PIS, COFINS, CST, créditos]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - Os valores do exemplo são ilustrativos
   - O Guia Prático citado é a versão 1.35 (junho de 2021); conferir no portal do SPED se há versão posterior com mudança nas regras de retificação ou nos registros citados
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Quando se fala em crédito de PIS e COFINS, a discussão costuma girar em torno do conceito de insumo. Mas uma parte grande do crédito perdido nas empresas do Lucro Real não tem nada de polêmico: é energia elétrica, aluguel, depreciação e frete que a lei garante e que simplesmente não chegaram à EFD-Contribuições, ou chegaram com o código errado.
 
@@ -61,7 +64,7 @@ O ICMS que incidiu na aquisição não gera crédito de PIS e COFINS (art. 3º, 
 
 ## Erro 6: saldo de crédito que some de um mês para o outro
 
-O crédito não usado num mês pode ser aproveitado nos seguintes (art. 3º, § 4º, da Lei nº 10.833/2003). Esse saldo é controlado nos registros 1100 e 1500. Quando a empresa troca de sistema ou de escritório e o saldo inicial não é informado, o crédito acumulado simplesmente desaparece da escrituração. A Receita informou, em junho de 2026, que identificou divergências nesses saldos em milhares de empresas e que o PER/DCOMP Web vai buscar os saldos informados na EFD-Contribuições de dezembro de 2026 para a transição para a CBS. Saldo errado em dezembro de 2026 é crédito com problema em 2027.
+O crédito não usado num mês pode ser aproveitado nos seguintes (art. 3º, § 4º, da Lei nº 10.833/2003). Esse saldo é controlado nos registros 1100 e 1500. Quando a empresa troca de sistema ou de escritório e o saldo inicial não é informado, o crédito acumulado simplesmente desaparece da escrituração. A Receita informou, em junho de 2026, que identificou divergências nesses saldos em milhares de empresas e que o PER/DCOMP Web vai buscar os saldos informados na EFD-Contribuições de dezembro de 2026 para a transição para a CBS. Saldo errado em fevereiro de 2027, último mês das contribuições, é crédito com problema na CBS.
 
 ## Erro 7: retificar sem olhar o resto
 
