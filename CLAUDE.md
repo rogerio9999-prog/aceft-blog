@@ -9,12 +9,13 @@ Site institucional: https://aceft.com.br (hospedado na Locaweb, fora deste repos
 
 ## Estrutura
 
-- `posts/*.md`: um arquivo por artigo. **É aqui que o conteúdo diário entra.**
+- `posts/*.md`: um arquivo por artigo. **É aqui que o conteúdo novo entra.**
 - `build.py`: gera o site em `_site/` (página inicial, temas, **tags** `/tag/slug/`, artigos, página **/sobre/**, página de **busca** `/buscar/` com `search-index.json`, RSS, sitemap, robots.txt). Inclui dados estruturados (Organization/AccountingService, WebSite, BlogPosting, BreadcrumbList e FAQPage) e a verificação do Bing Webmaster Tools (`msvalidate.01`). O Google é verificado pela propriedade de domínio `aceft.com.br` (não precisa de tag).
 - `style.css`, `assets/`: visual e imagens (mesma identidade do aceft.com.br).
 - `CNAME`: domínio do GitHub Pages (blog.aceft.com.br).
 - `.github/workflows/deploy.yml`: publica no GitHub Pages a cada push na `main` e todo dia às 06:00.
-- `.github/workflows/validar-posts.yml`: confere o build em todo Pull Request.
+- `.github/workflows/validar-posts.yml`: confere o build em todo Pull Request e, nos da rotina, se o post novo não repete um que o blog já tem.
+- `parecidos.py`: lista os posts mais próximos de um tema ou de um texto e barra o que repete um post do blog (veja "Antes de escrever").
 - `.github/workflows/auto-publicar.yml`: publica sozinho os PRs `posts/...` às 11:45 de Brasília (detalhes em "Publicação automática").
 
 Comandos: `python build.py` (gera), `python build.py --serve` (gera e serve em localhost:8000), `python build.py --rascunhos` (inclui rascunhos e datas futuras).
@@ -56,17 +57,23 @@ Texto em Markdown, começando direto pelo problema do leitor (sem repetir o tít
   ```
 - **Tags:** reaproveite tags já usadas (veja outros posts) em vez de criar sinônimos. Uma tag só vira página própria (`/tag/slug/`) quando aparece em 2 ou mais posts, então tags consistentes constroem páginas de cauda longa.
 
-## Rotina diária: 1 post
+## Rotina: 3 posts por semana
 
-Todo dia, produzir **1 post**, em **um Pull Request** (branch `posts/AAAA-MM-DD`). As linhas editoriais abaixo se revezam, uma por dia, na ordem 1, 2, 3, 1...: veja a do post mais recente em `posts/` e use a seguinte. Com um só por dia, o que conta é a profundidade: responda à dúvida logo no começo, traga exemplo com números e fonte oficial. **Nunca fazer push direto na `main`.**
+Às segundas, quartas e sextas, produzir **1 post**, em **um Pull Request** (branch `posts/AAAA-MM-DD`). Nos outros dias não há post novo. As linhas editoriais abaixo se revezam, uma por post, na ordem 1, 2, 3, 1...: veja a do post mais recente em `posts/` e use a seguinte. Com três por semana, o que conta é a profundidade: responda à dúvida logo no começo, traga exemplo com números e fonte oficial. **Nunca fazer push direto na `main`.**
 
 1. **ICMS e laudos técnicos.** Crédito de ICMS sobre energia elétrica, combustíveis, gás, telecomunicações, insumos, material intermediário, uso e consumo, CIAP; como um laudo técnico sustenta o crédito (medição, rateio, registro fotográfico); laudos de perda (desossa, evaporação); decisões do STJ e do STF; regras estaduais (diga sempre de qual estado é a regra; use Minas Gerais como exemplo quando fizer sentido).
 2. **PIS, COFINS e recuperação de créditos.** Conceito de insumo, exclusões da base, crédito monofásico no Simples Nacional, revisão fiscal dos últimos 5 anos, prescrição, PER/DCOMP, retificação de SPED e de declarações, cuidados com a compensação, jurisprudência.
 3. **Ativo imobilizado, classificação fiscal e Reforma Tributária** (alternar entre os três). Inventário e conciliação do imobilizado, vida útil, depreciação fiscal e contábil, teste de recuperabilidade, CIAP, baixa de bens; NCM e seus reflexos em IPI, ICMS e PIS/COFINS; Reforma: crédito de IBS e CBS sobre bens de capital e insumos, classificação de produtos (cClassTrib), transição dos créditos de ICMS e PIS/COFINS.
 
-Antes de escrever, **liste os arquivos em `posts/`** e não repita assunto que o blog já tem, mesmo antigo. Se um tema antigo mudou, prefira atualizar o post existente (campo `atualizado`).
+### Antes de escrever: veja se já existe post parecido
 
-**Temas que o blog ainda não tem e devem vir primeiro**, quando chegar a vez da linha: laudo de energia para usinas de açúcar e etanol; crédito de ICMS de energia para empresas exportadoras; inventário de ativo imobilizado, com etapas, prazo e o que a empresa prepara.
+1. Leia os títulos de todos os arquivos em `posts/` e levante pelo menos 4 candidatos da linha da vez.
+2. Para o melhor deles, rode `python parecidos.py "título provável" "a pergunta que o post responde"`, que lista os 5 posts mais próximos do blog, e leia os 5 por inteiro.
+3. Se algum já responde à mesma pergunta, mesmo com outro título, outro exemplo ou outro recorte, **descarte o tema e procure outro, novo**. Não vale variação, continuação nem versão atualizada. Repita até achar um assunto que o blog não tem.
+4. Se um post antigo estiver desatualizado, não escreva outro por cima: registre no PR qual é e o que mudou.
+5. Com o post pronto, rode `python parecidos.py posts/AAAA-MM-DD-slug.md`. Se aparecer REPETIDO, troque o tema. A validação do PR faz a mesma conta e não deixa publicar.
+
+**Temas que o blog ainda não tem e devem vir primeiro**, quando chegar a vez da linha (faça a checagem assim mesmo): crédito de ICMS de energia para empresas exportadoras; inventário de ativo imobilizado, com etapas, prazo e o que a empresa prepara.
 
 ### Fontes oficiais guardadas no repositório
 
@@ -77,7 +84,7 @@ A pasta `fontes-oficiais/` tem o texto das principais leis e do RICMS/MG, copiad
 - As cópias são de 31/12/2026. Em `checagem`, registre que a norma foi lida na cópia dessa data.
 - Decisões de tribunais, soluções de consulta, alíquotas de tabela e normas que não estão na pasta continuam valendo a regra geral: sem confirmação, não cite número.
 
-### Padrão de qualidade (post único do dia)
+### Padrão de qualidade
 
 O post precisa ser mais útil do que o que já aparece na primeira página do Google sobre o assunto. Para isso, todo texto tem:
 
@@ -104,7 +111,7 @@ O post precisa ser mais útil do que o que já aparece na primeira página do Go
 
 ### Regras de conteúdo (obrigatórias)
 
-- **Um artigo por dúvida.** Antes de escrever, procure em `posts/` se já existe artigo que responde à mesma pergunta, mesmo com outro título. Se existir, atualize o antigo (campo `atualizado`) em vez de criar outro.
+- **Um artigo por dúvida.** Antes de escrever, procure em `posts/` se já existe artigo que responde à mesma pergunta, mesmo com outro título. Se existir, procure outro tema, novo, e registre no PR se o antigo precisa de atualização.
 - **Artigos mesclados.** O campo opcional `redireciona_de: [slug-antigo]` faz o endereço antigo levar ao artigo atual. Nunca remova esse campo nem reutilize o endereço antigo.
 - **Nada de bastidor no texto.** O leitor não pode ver como o post foi conferido. Nunca escreva no corpo frases como "as contas foram refeitas em Python" ou "o ponto está em `checagem`". O `build.py` recusa posts com esses termos.
 - **Precisão acima de tudo.** Não inventar números, alíquotas, prazos, números de lei, de decreto, de convênio, de tema repetitivo ou de processo. Se não tiver certeza, pesquise na fonte oficial; se ainda assim não tiver, escreva de forma que não dependa do número e registre o ponto em `checagem`.
@@ -137,7 +144,7 @@ Os posts são **publicados automaticamente às 11:45** se ninguém intervier. De
 
 ### Pull Request
 
-Título: `Post de DD/MM/AAAA`. No corpo: título, linha editorial, resumo em uma frase, trechos reescritos de forma geral por falta de confirmação (se houver) e a lista `checagem` copiada do arquivo.
+Título: `Post de DD/MM/AAAA`. No corpo: título, linha editorial, resumo em uma frase, os 5 posts mais próximos e por que o novo é diferente deles, os temas descartados por já terem post, trechos reescritos de forma geral por falta de confirmação (se houver) e a lista `checagem` copiada do arquivo.
 
 ### Publicação automática
 
