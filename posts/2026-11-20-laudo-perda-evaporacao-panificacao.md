@@ -3,12 +3,14 @@ titulo: "Laudo de perda por evaporação na panificação: como fechar a conta e
 titulo_seo: "Laudo de perda por evaporação na panificação"
 resumo: A massa perde água no forno e o pão sai mais leve do que entrou. Veja como o laudo de rendimento da panificação documenta essa quebra, protege o controle de estoque e sustenta o custo, com exemplo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Laudos Técnicos
 tags: [panificação, evaporação, laudo de perda, ficha técnica, estoque, padaria]
 fontes:
   - Lei Complementar nº 87/1996 (Lei Kandir), art. 21 | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
   - RICMS/MG 2023 (Decreto nº 48.589/2023), Parte Geral, art. 40, § 9º | https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/regulamento2023_1.html
   - Decreto nº 9.580/2018 (Regulamento do Imposto de Renda), art. 303 | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm
+  - Secretaria da Fazenda de São Paulo, Decisão Normativa CAT 1/2007 | https://legislacao.fazenda.sp.gov.br/Paginas/denorm012007.aspx
 checagem:
   - Receita, percentuais de evaporação, pesos e volumes do exemplo são ilustrativos e não representam padrão do setor
   - A forma como cada estado conduz o levantamento quantitativo em estabelecimentos que transformam mercadorias varia; o texto trata do tema de forma geral
@@ -81,7 +83,7 @@ Quem calcula o custo do pão pela farinha comprada, sem considerar o rendimento 
 
 ## Padaria em supermercado: um alerta sobre energia
 
-Muitas padarias funcionam dentro de supermercados. Nesses casos, o laudo de rendimento é útil para estoque e custo, mas não abre caminho para o crédito de ICMS da energia dos fornos. O STJ, no Tema Repetitivo 242, firmou que a panificação feita por supermercado não configura industrialização para esse fim. O assunto é tratado em [energia na padaria e no supermercado](/laudo-energia-padaria-supermercado-producao/).
+Muitas padarias funcionam dentro de supermercados. Nesses casos, o laudo de rendimento é útil para estoque e custo, mas não abre, por si só, caminho para o crédito de ICMS da energia dos fornos. O STJ, no Tema Repetitivo 242, firmou que a panificação feita por supermercado não configura industrialização para esse fim. Em São Paulo, o fisco admite o crédito da energia da padaria, com rateio comprovado (Decisão Normativa CAT 1/2007). O assunto é tratado em [energia na padaria e no supermercado](/laudo-energia-padaria-supermercado-producao/).
 
 ## Quando refazer o laudo
 

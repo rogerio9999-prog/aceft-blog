@@ -3,6 +3,7 @@ titulo: "Comércio pode se creditar do ICMS da energia elétrica? A regra geral 
 titulo_seo: "Comércio tem crédito de ICMS sobre energia?"
 resumo: Pela Lei Kandir, o comércio comum não credita o ICMS da energia até 2033. Veja por que, quais são as exceções previstas em lei, o que o STJ decidiu sobre supermercados e quanto custa errar.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Créditos de ICMS
 tags: [ICMS, energia elétrica, comércio, supermercado, STJ Tema 242]
 fontes:
@@ -10,6 +11,7 @@ fontes:
   - Lei Complementar nº 171/2019 (adiamento para 2033) | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp171.htm
   - Superior Tribunal de Justiça, Tema Repetitivo 242 (REsp 1.117.139/RJ) | https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=242&cod_tema_final=242
   - Supremo Tribunal Federal, Tema 218 da repercussão geral (RE 588.954) | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2623839&numeroProcesso=588954&classeProcesso=RE&numeroTema=218
+  - Secretaria da Fazenda de São Paulo, Decisão Normativa CAT 1/2007 | https://legislacao.fazenda.sp.gov.br/Paginas/denorm012007.aspx
 checagem:
   - Valores, alíquota e percentual do exemplo são ilustrativos; multa e juros não foram calculados porque dependem da legislação de cada estado
   - O STJ fundamentou o Tema 242 no Regulamento do IPI então vigente (Decreto 4.544/2002); o regulamento atual é outro, e a aplicação do precedente a casos novos depende de análise
@@ -46,6 +48,8 @@ O STJ julgou o tema em recurso repetitivo, o REsp 1.117.139/RJ (Tema 242), em 20
 
 No STF, o assunto chegou a ter repercussão geral reconhecida (Tema 218, RE 588.954). Em 2022, o Plenário revisou esse entendimento e concluiu que a questão **não tem repercussão geral**, por ser infraconstitucional e depender de prova. Os embargos foram rejeitados em 2024. Com isso, prevalece, na prática, o precedente do STJ.
 
+Há, porém, posições estaduais diferentes. Em São Paulo, a [Decisão Normativa CAT 1/2007](https://legislacao.fazenda.sp.gov.br/Paginas/denorm012007.aspx) admite o crédito da energia da padaria e da confeitaria do supermercado e, com condições, do açougue, desde que o consumo seja rateado e comprovado. Antes de descartar ou de lançar o crédito, confira a posição do seu estado.
+
 O debate sobre comércio com produção própria é aprofundado no post sobre [crédito de energia em padaria e supermercado com produção](/laudo-energia-padaria-supermercado-producao/).
 
 ## Por que uma indústria dentro do grupo muda a análise
@@ -60,7 +64,7 @@ Creditar energia sem enquadramento é uma das glosas mais simples para o fisco: 
 
 ### Exemplo ilustrativo
 
-Um supermercado paga R$ 50.000 por mês de energia, com R$ 9.000 de ICMS destacado (alíquota ilustrativa de 18%). Ele passou a creditar 30% desse ICMS, sob o argumento de que a padaria e o açougue seriam industrialização.
+Um supermercado, em estado que segue o entendimento do STJ, paga R$ 50.000 por mês de energia, com R$ 9.000 de ICMS destacado (alíquota ilustrativa de 18%). Ele passou a creditar 30% desse ICMS, sob o argumento de que a padaria e o açougue seriam industrialização.
 
 | Item | Valor |
 |---|---|
