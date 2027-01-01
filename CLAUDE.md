@@ -104,6 +104,8 @@ O post precisa ser mais útil do que o que já aparece na primeira página do Go
 
 ### Regras de conteúdo (obrigatórias)
 
+- **Um artigo por dúvida.** Antes de escrever, procure em `posts/` se já existe artigo que responde à mesma pergunta, mesmo com outro título. Se existir, atualize o antigo (campo `atualizado`) em vez de criar outro.
+- **Artigos mesclados.** O campo opcional `redireciona_de: [slug-antigo]` faz o endereço antigo levar ao artigo atual. Nunca remova esse campo nem reutilize o endereço antigo.
 - **Nada de bastidor no texto.** O leitor não pode ver como o post foi conferido. Nunca escreva no corpo frases como "as contas foram refeitas em Python" ou "o ponto está em `checagem`". O `build.py` recusa posts com esses termos.
 - **Precisão acima de tudo.** Não inventar números, alíquotas, prazos, números de lei, de decreto, de convênio, de tema repetitivo ou de processo. Se não tiver certeza, pesquise na fonte oficial; se ainda assim não tiver, escreva de forma que não dependa do número e registre o ponto em `checagem`.
 - **Fontes oficiais** em `fontes`, com link: Planalto, Receita Federal, CONFAZ, Secretarias de Fazenda estaduais (SEF-MG etc.), STJ, STF, CARF, CPC, CFC, DOU. Nada de blogs de terceiros como fonte.

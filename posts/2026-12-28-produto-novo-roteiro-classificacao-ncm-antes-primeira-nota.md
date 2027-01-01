@@ -56,7 +56,7 @@ Separar quem propõe de quem aprova reduz o erro de cópia e deixa rastro para u
 ## Sinais de que a NCM precisa de segunda opinião
 
 - O produto tem mais de uma função ou é vendido em conjunto com outro. Veja o caso de [kit e conjunto](/kit-conjunto-venda-classificacao-ncm-ipi-icms-pis-cofins/).
-- É uma peça ou parte de máquina. Veja a [classificação de peça ou parte](/peca-ou-parte-de-maquina-classificacao-ncm-secao-xvi/).
+- É uma peça ou parte de máquina. Veja a [classificação de peça ou parte](/classificacao-fiscal-materiais-industriais-pecas/).
 - A NCM do fornecedor difere da que você chegou. Veja [NCM divergente na nota do fornecedor](/ncm-divergente-nota-fornecedor-cadastro-produtos/).
 - O produto é novo no mercado e não há similar para comparar.
 

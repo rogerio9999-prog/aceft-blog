@@ -76,7 +76,7 @@ Se a empresa pagou R$ 100.000,00 de ICMS na energia no período (valor ilustrati
 2. Avalie a variação mensal do consumo e da produção nos últimos doze meses.
 3. Compare o custo dos medidores com o crédito em jogo e o risco de glosa.
 4. Defina a metodologia por escrito e justifique no laudo.
-5. Quando o processo mudar, [refaça o laudo](/quando-refazer-laudo-energia-mudanca-processo-icms/).
+5. Quando o processo mudar, [refaça o laudo](/laudo-tecnico-validade-quando-atualizar/).
 
 ## O que fazer agora
 

@@ -41,7 +41,7 @@ Um laudo útil na defesa responde às perguntas que o fiscal fez, não descreve 
 - **Descrição do processo produtivo** e do ponto em que o item atua.
 - **Metodologia de medição ou de rateio**, com os dados de origem (medidores, controles de consumo, horímetros).
 - **Registro fotográfico e documentos** que permitam ao fiscal verificar, como em [registro fotográfico do laudo](/registro-fotografico-laudo-tecnico-prova/).
-- **Responsável técnico identificado**, conforme [quem assina o laudo](/quem-assina-laudo-credito-icms-art-responsabilidade-tecnica/).
+- **Responsável técnico identificado**, conforme [quem assina o laudo](/laudo-tecnico-quem-pode-assinar-responsabilidade/).
 - **Conciliação com a escrituração:** o valor do laudo precisa bater com o crédito lançado na EFD ICMS/IPI.
 
 Laudo feito só depois da notificação tende a ser lido com mais desconfiança do que o que já existia como controle da empresa. Por isso vale ter o controle pronto antes (veja [consulta à Secretaria de Fazenda antes de aproveitar o crédito](/consulta-secretaria-fazenda-antes-aproveitar-credito-icms/)).

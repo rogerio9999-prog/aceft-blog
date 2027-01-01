@@ -3,6 +3,8 @@ titulo: "Crédito de PIS e COFINS que sobra no mês: como acompanhar o saldo no 
 titulo_seo: "Saldo de PIS e COFINS no Bloco M: como controlar"
 resumo: Quando os créditos superam os débitos de PIS e COFINS, o saldo é transportado para o mês seguinte. Veja como acompanhar esse saldo na EFD-Contribuições, conferir a conta e decidir entre manter, compensar ou pedir ressarcimento.
 data: 2026-12-12
+atualizado: 2027-01-01
+redireciona_de: [saldo-credor-pis-cofins-controle-conta-grafica-efd]
 categoria: PIS e COFINS
 tags: [PIS, COFINS, EFD-Contribuições, não cumulatividade, Lucro Real, compensação, PER/DCOMP]
 fontes:
@@ -20,6 +22,7 @@ faq:
   - O crédito de PIS e COFINS que não foi usado em um mês se perde? | Em regra, no regime não cumulativo o saldo pode ser aproveitado nos meses seguintes, conforme as leis de regência. O que costuma gerar perda é a falta de controle: crédito não escriturado, escriturado com erro ou sem prova.
   - Saldo de crédito pode ser compensado com outros tributos? | Em determinadas situações, a lei admite ressarcimento ou compensação, em geral ligados a receitas de exportação, vendas não tributadas e outras hipóteses previstas. Cada hipótese tem requisitos próprios e exige análise do caso.
   - Onde acompanho o saldo? | Na EFD-Contribuições, o Bloco M traz a apuração do mês e o controle dos créditos. A conciliação com a contabilidade mostra se o saldo declarado faz sentido.
+  - Preciso de um controle fora da EFD-Contribuições? | Na prática, sim. A escrituração mostra o saldo, mas um controle próprio, mês a mês, ajuda a achar divergências e a sustentar o crédito em uma intimação.
 ---
 
 Em alguns meses, a empresa do Lucro Real apura mais crédito de PIS e COFINS do que débito. Compra muito insumo, faz um investimento, tem receita sazonal. O saldo não aparece no caixa: fica no sistema como "crédito a utilizar". Se ninguém o acompanha, ele envelhece sem ser conferido, e conferir só no momento em que se quer usar costuma revelar erros que já estavam lá.
@@ -54,6 +57,28 @@ Os valores abaixo são inventados e não representam nenhuma empresa. A tabela s
 
 Conta do mês 2: 7.500 + 36.000 - 38.000 = 5.500. No mês 1, a empresa não paga nada e carrega R$ 7.500,00. No mês 2, usa o saldo antigo e carrega o que sobra. O controle do saldo depende de os créditos novos estarem corretos: se o mês 1 incluiu crédito indevido, o saldo carregado perpetua o erro.
 
+## Como montar um controle próprio
+
+A escrituração mostra o saldo, mas não conta a história dele. Uma planilha ou um relatório do ERP, com uma linha por mês e por contribuição, resolve:
+
+| Coluna | O que registra |
+|---|---|
+| Saldo inicial | Saldo final do mês anterior |
+| Créditos do mês | Total por tipo: insumos, energia, aluguel, ativo |
+| Débito do mês | Contribuição devida sobre as receitas |
+| Crédito utilizado | O que foi descontado do débito |
+| Outras utilizações | Compensações, com o número do PER/DCOMP |
+| Saldo final | Saldo inicial + créditos - utilizações |
+
+Separar por tipo de crédito ajuda quando é preciso refazer só uma parte da base. E uma correção antiga muda tudo o que vem depois. Exemplo ilustrativo, só com a COFINS: saldo inicial de R$ 40.000, créditos de R$ 30.000 e uso de R$ 25.000 deixam saldo de R$ 45.000. Se uma revisão reduz os créditos do mês para R$ 24.000, o saldo cai para R$ 39.000, e os meses seguintes precisam ser recalculados em cascata.
+
+## A conciliação de todo mês
+
+1. **Saldo** da EFD-Contribuições com o saldo do controle.
+2. **Créditos por tipo** com os relatórios do ERP e o razão contábil. Veja a [conciliação com a contabilidade e a DCTF](/conciliar-efd-contribuicoes-contabilidade-dctf/).
+3. **Utilizações** com os PER/DCOMP transmitidos, pelo número de cada pedido. A [memória de cálculo do crédito](/memoria-calculo-credito-pis-cofins-conciliar-sped-dcomp/) mostra como amarrar os dois.
+4. **Retificações:** quando um mês é retificado, refaça os seguintes.
+
 ## Por que o saldo "dorme"
 
 - **Crédito escriturado sem prova.** O saldo existe no arquivo, mas a nota, o contrato ou a ficha do insumo não sustentam a parcela.
@@ -74,7 +99,8 @@ O direito ao crédito depende da análise do caso concreto. O texto mostra a ló
 ## O que fazer agora
 
 - Extraia da EFD-Contribuições o saldo de crédito de cada mês dos últimos doze meses e confira se o saldo final de um mês é o inicial do seguinte.
-- Concilie o saldo final com a contabilidade e com o controle de créditos do ERP.
+- Monte o controle próprio, por contribuição e por tipo de crédito, e concilie o saldo final com a contabilidade.
+- Relacione os PER/DCOMP transmitidos e confira se cada um usou crédito com saldo comprovado.
 - Selecione as maiores parcelas de crédito e verifique a prova: nota, contrato, laudo ou ficha de insumo.
 - Confira se houve retificação de algum mês e se os meses seguintes foram reescriturados.
 - Identifique a origem do saldo (insumos, ativo, aluguel, frete) e avalie se algum tipo precisa de rateio.

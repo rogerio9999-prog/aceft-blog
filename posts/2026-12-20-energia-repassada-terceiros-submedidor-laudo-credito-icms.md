@@ -70,7 +70,7 @@ Se o laudo ignorasse o terceiro e tratasse os 15% como processo, o crédito sair
 - Quem usa cada área do prédio e com base em qual contrato?
 - Existe submedidor? Onde estão as leituras?
 - O repasse ao terceiro foi cobrado e documentado?
-- O laudo foi atualizado quando um locatário entrou ou saiu? (veja [quando refazer o laudo](/quando-refazer-laudo-energia-mudanca-processo-icms/))
+- O laudo foi atualizado quando um locatário entrou ou saiu? (veja [quando refazer o laudo](/laudo-tecnico-validade-quando-atualizar/))
 
 Um terceiro que entra no meio do ano muda o rateio dali em diante. Se o laudo é anual e fixo, ele deixa de refletir a realidade.
 
