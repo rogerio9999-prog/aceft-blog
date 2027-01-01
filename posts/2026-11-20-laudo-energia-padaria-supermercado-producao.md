@@ -1,21 +1,26 @@
 ---
 titulo: "Padaria, açougue e rotisseria no supermercado: dá para creditar o ICMS da energia?"
 titulo_seo: "ICMS da energia em padaria e supermercado"
-resumo: Fornos, câmaras e cozinhas do supermercado consomem muita energia, mas o STJ já decidiu que essas atividades não são industrialização para o crédito de ICMS. Veja o alcance do Tema 242, as situações diferentes e o que ainda pode ser feito.
+resumo: O STJ decidiu que padaria e açougue de supermercado não são industrialização para o crédito de ICMS da energia. Em São Paulo, o fisco admite parte desse crédito. Veja a diferença.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Laudos Técnicos
-tags: [supermercado, padaria, açougue, energia elétrica, Tema 242, STJ, crédito de ICMS]
+tags: [supermercado, padaria, açougue, energia elétrica, Tema 242, STJ, crédito de ICMS, São Paulo]
 fontes:
   - STJ, Tema Repetitivo 242 (REsp 1.117.139/RJ) | https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=242&cod_tema_final=242
   - Lei Complementar nº 87/1996 (Lei Kandir), art. 33, II | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
   - RICMS/MG 2023 (Decreto nº 48.589/2023), Parte Geral, arts. 31, § 11, e 40, § 9º | https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/regulamento2023_1.html
   - Emenda Constitucional nº 132/2023 (art. 129 do ADCT) | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+  - Secretaria da Fazenda de São Paulo, Decisão Normativa CAT 1/2007 | https://legislacao.fazenda.sp.gov.br/Paginas/denorm012007.aspx
+  - Secretaria da Fazenda de São Paulo, Resposta à Consulta 31902/2025 | https://www.legisweb.com.br/legislacao/?id=491196
+  - Conselho Administrativo Tributário de Goiás, Súmula 5/2020 | https://appasp.economia.go.gov.br/legislacao/arquivos/Cat/Sumula/SU_005_2020.htm
 checagem:
+  - Confirmar se a Decisão Normativa CAT 1/2007 continua em vigor (foi aplicada em resposta a consulta de agosto de 2025)
   - Os valores do exemplo são ilustrativos
   - A análise de estabelecimentos industriais separados (central de produção com inscrição própria) não foi confirmada em norma ou decisão específica; o texto apenas indica que a situação é diferente e exige análise do caso
 ---
 
-Num supermercado com padaria, açougue, rotisseria e setor de frios, a conta de energia inclui fornos elétricos, câmaras frias, ilhas de congelados, fritadeiras e fatiadoras. Muitas dessas atividades parecem produção: a farinha vira pão, a peça vira bife, o frango cru vira frango assado. É natural que o empresário pergunte se essa energia não poderia gerar crédito de ICMS, como acontece na indústria. A resposta do STJ, para o supermercado, é não.
+Num supermercado com padaria, açougue, rotisseria e setor de frios, a conta de energia inclui fornos elétricos, câmaras frias, ilhas de congelados, fritadeiras e fatiadoras. Muitas dessas atividades parecem produção: a farinha vira pão, a peça vira bife, o frango cru vira frango assado. É natural que o empresário pergunte se essa energia não poderia gerar crédito de ICMS, como acontece na indústria. A resposta do STJ, para o supermercado, é não. Mas a posição do fisco muda de um estado para outro, e São Paulo é um exemplo: lá, a Secretaria da Fazenda admite parte do crédito.
 
 ## O que o STJ decidiu no Tema 242
 
@@ -23,13 +28,30 @@ A Lei Complementar nº 87/1996, art. 33, II, b, só admite o crédito do ICMS da
 
 No REsp 1.117.139/RJ, julgado pela Primeira Seção em 25/11/2009 sob o rito dos recursos repetitivos (Tema 242), o STJ firmou que as atividades de panificação e congelamento de perecíveis, rotisseria e restaurante, açougue e peixaria, e frios e laticínios **desenvolvidas por supermercado não configuram processo de industrialização de alimentos**. Por isso, não há direito ao crédito do ICMS da energia consumida no estabelecimento comercial. O processo transitou em julgado em 2010.
 
-Por ser tese de recurso repetitivo, ela orienta os demais tribunais e costuma ser aplicada pelos fiscos estaduais.
+Por ser tese de recurso repetitivo, ela orienta os demais tribunais e costuma ser aplicada pelos fiscos estaduais. Goiás, por exemplo, tem a [Súmula 5/2020](https://appasp.economia.go.gov.br/legislacao/arquivos/Cat/Sumula/SU_005_2020.htm) do Conselho Administrativo Tributário, que nega o crédito a supermercados.
 
-## Por que o laudo de energia não muda isso
+## São Paulo: o fisco admite parte do crédito
 
-No caso da indústria, o laudo resolve uma questão de **quantidade**: quanto da energia vai para a produção. No supermercado, a questão é de **qualificação**: a lei e o STJ não reconhecem aquelas atividades como industrialização. Medir com precisão quanto a padaria consome não transforma esse consumo em crédito.
+Em São Paulo, a [Decisão Normativa CAT 1/2007](https://legislacao.fazenda.sp.gov.br/Paginas/denorm012007.aspx) respondeu a um supermercado setor por setor, com base no conceito de industrialização do regulamento paulista:
 
-Por isso, desconfie de propostas que prometem crédito de energia para supermercado com base em "laudo da padaria". O risco de glosa, com multa e juros, é alto.
+| Setor | Crédito em São Paulo |
+|---|---|
+| Padaria e confeitaria | Admitido, no local onde se fabricam pães e doces |
+| Açougue e corte de frios | Só com embalagem de apresentação; bandeja com filme de PVC e etiqueta não basta |
+| Rotisseria | O fisco não se manifestou, por falta de detalhes do processo |
+| Iluminação | Só a da área de industrialização |
+| Refrigeração de insumos | Admitida, antes ou durante a industrialização |
+| Refrigeração de produto pronto | Não admitida |
+
+A decisão é anterior ao julgamento do STJ, mas a linha foi mantida: em agosto de 2025, a [Resposta à Consulta 31902/2025](https://www.legisweb.com.br/legislacao/?id=491196) admitiu o crédito da energia usada no preparo de refeições, lanches e salgados.
+
+O supermercado paulista precisa fazer o rateio do consumo e é responsável por comprová-lo. Também precisa saber que o crédito se apoia na posição da Fazenda estadual, e não na do STJ. Se essa posição mudar, o cenário muda. Os detalhes estão na página sobre o [crédito de energia em São Paulo](https://aceft.com.br/laudo-icms-energia-sao-paulo/).
+
+## Nos estados que seguem o STJ, o laudo não muda a resposta
+
+No caso da indústria, o laudo resolve uma questão de **quantidade**: quanto da energia vai para a produção. No supermercado, a questão é de **qualificação**: o STJ não reconhece aquelas atividades como industrialização. Medir com precisão quanto a padaria consome não transforma esse consumo em crédito.
+
+Por isso, desconfie de propostas que prometem crédito de energia para supermercado com base em "laudo da padaria" sem dizer qual norma do seu estado permite. Sem essa norma, o risco de glosa, com multa e juros, é alto.
 
 ## Exemplo ilustrativo: quanto está em discussão
 
@@ -56,7 +78,7 @@ Em todas essas situações, o ponto de partida é a regra do estado. Em Minas Ge
 
 ## O que o supermercado pode fazer com laudos
 
-O laudo de energia não abre o crédito, mas outros estudos técnicos continuam úteis no varejo com produção própria:
+Onde o estado não admite o crédito, o laudo de energia não resolve, mas outros estudos técnicos continuam úteis no varejo com produção própria:
 
 1. **Laudos de rendimento e perda.** A desossa no açougue e a evaporação na padaria geram diferenças de peso que, sem documentação, podem ser lidas como venda sem nota num levantamento quantitativo de estoque. Veja [laudo de perda na desossa](/laudo-perda-desossa-supermercado-acougue/).
 2. **Estorno de crédito em perdas.** Em Minas Gerais, o art. 40, § 9º, do RICMS/2023 dispensa o estorno de crédito nas perdas normais, inerentes ao processo. O laudo de rendimento é a prova dessa normalidade.
@@ -68,8 +90,8 @@ O art. 33, II, d, da LC 87/1996 prevê o crédito de energia nas demais hipótes
 
 ## O que fazer agora
 
-1. Verifique no SPED Fiscal se a loja credita ICMS de energia e com qual fundamento.
-2. Se credita com base na padaria, no açougue ou na rotisseria, avalie com assessoria o risco diante do Tema 242 e a necessidade de regularização.
+1. Confira a posição do estado de cada loja. Em São Paulo, compare os setores com a Decisão Normativa CAT 1/2007.
+2. Verifique no SPED Fiscal se a loja credita ICMS de energia e com qual fundamento. Se credita em um estado que não admite, avalie com assessoria o risco diante do Tema 242 e a necessidade de regularização.
 3. Se o grupo tem central de produção ou indústria própria, levante a atividade efetiva, a inscrição estadual e a regra do seu estado antes de qualquer conclusão.
-4. Em vez de laudo de energia, priorize laudos de rendimento no açougue e na padaria.
+4. Onde o crédito de energia não é admitido, priorize laudos de rendimento no açougue e na padaria.
 5. Acompanhe a transição para IBS e CBS, quando a lógica do crédito muda.
