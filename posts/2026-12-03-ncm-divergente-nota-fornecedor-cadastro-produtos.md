@@ -73,7 +73,7 @@ Se o enquadramento correto for o monofásico, em regra a revenda desse produto n
 7. **Corrija os períodos afetados.** Se houve efeito em crédito, retifique a escrituração conforme o prazo e o procedimento de cada obrigação.
 8. **Se a dúvida persistir**, avalie a [consulta de classificação à Receita Federal](/consulta-classificacao-fiscal-receita-federal/).
 
-Para organizar o cadastro como um todo, veja o post sobre [revisão do cadastro de produtos e NCM](/classificacao-fiscal-ncm-revisao-cadastro-produtos/).
+Para organizar o cadastro como um todo, veja o post sobre [revisão do cadastro de produtos e NCM](/saneamento-cadastro-produtos-erp-ncm/).
 
 ## Como evitar que volte
 
