@@ -57,7 +57,7 @@ Uma empresa hipotética tem um gerador que consome 80 litros por hora com a carg
 | Emergência e testes | 300 | 24.000 | 20% |
 | Total | 1.500 | 120.000 | 100% |
 
-Refizemos as contas em Python: 1.200 x 80 = 96.000; 300 x 80 = 24.000; 96.000 / 120.000 = 80%. O índice só vale se a medição sustentar as 1.200 horas e se a legislação do estado admitir o crédito dessa finalidade. Os números não representam nenhuma empresa real.
+A conta: 1.200 x 80 = 96.000; 300 x 80 = 24.000; 96.000 / 120.000 = 80%. O índice só vale se a medição sustentar as 1.200 horas e se a legislação do estado admitir o crédito dessa finalidade. Os números não representam nenhuma empresa real.
 
 Veja também o roteiro de [consumo de combustível por equipamento e horímetro](/consumo-combustivel-por-equipamento-horimetro-laudo-icms/), que serve de base para o mesmo tipo de controle.
 

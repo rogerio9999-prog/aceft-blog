@@ -57,7 +57,7 @@ Uma mineradora hipotética comprou 50.000 litros de diesel em um mês, com ICMS 
 | Apoio, administrativo e veículos leves | 9.000 | 18% |
 | Total | 50.000 | 100% |
 
-Crédito máximo no exemplo: 82% x R$ 18.000 = R$ 14.760. Os R$ 3.240 restantes não geram crédito. As contas foram refeitas em Python. Se a empresa lançasse os R$ 18.000, os R$ 3.240 a mais poderiam ser glosados, com multa e juros.
+Crédito máximo no exemplo: 82% x R$ 18.000 = R$ 14.760. Os R$ 3.240 restantes não geram crédito. Se a empresa lançasse os R$ 18.000, os R$ 3.240 a mais poderiam ser glosados, com multa e juros.
 
 ## Pontos de atenção na conferência
 

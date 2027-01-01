@@ -55,7 +55,7 @@ Uma empresa hipotética declarou receita tributada de R$ 1.000.000 em um mês, m
 | COFINS (7,6%) | R$ 76.000 | R$ 68.400 | R$ 7.600 |
 | Total | R$ 92.500 | R$ 83.250 | R$ 9.250 |
 
-Refizemos as contas em Python: 100.000 x 1,65% = 1.650; 100.000 x 7,6% = 7.600; soma de R$ 9.250. Antes do PER/DCOMP, EFD e DCTF precisam mostrar o débito de R$ 83.250, e não mais o de R$ 92.500. O exemplo é ilustrativo e ignora créditos, outras exclusões e a atualização pela Selic.
+A conta: 100.000 x 1,65% = 1.650; 100.000 x 7,6% = 7.600; soma de R$ 9.250. Antes do PER/DCOMP, EFD e DCTF precisam mostrar o débito de R$ 83.250, e não mais o de R$ 92.500. O exemplo é ilustrativo e ignora créditos, outras exclusões e a atualização pela Selic.
 
 ## O que costuma travar o pedido
 

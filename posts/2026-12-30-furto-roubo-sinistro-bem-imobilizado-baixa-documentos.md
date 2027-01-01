@@ -47,7 +47,7 @@ Uma empresa hipotética perde uma máquina em sinistro. O custo era R$ 200.000 e
 | Indenização reconhecida | R$ 50.000 |
 | Perda na baixa | R$ 30.000 |
 
-As contas foram refeitas em Python (200.000 - 120.000 = 80.000; 80.000 - 50.000 = 30.000). O exemplo é meramente ilustrativo e não trata de efeitos tributários, que dependem do caso e da legislação vigente.
+A conta: 200.000 - 120.000 = 80.000; 80.000 - 50.000 = 30.000. O exemplo é meramente ilustrativo e não trata de efeitos tributários, que dependem do caso e da legislação vigente.
 
 ## Dossiê de prova da baixa
 

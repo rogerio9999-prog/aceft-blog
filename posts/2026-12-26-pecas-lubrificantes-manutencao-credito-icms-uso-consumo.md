@@ -52,7 +52,7 @@ Uma empresa hipotética comprou R$ 100.000 em itens de manutenção e consumíve
 | Conservação e manutenção da máquina (uso e consumo) | 60.000 | 10.800 |
 | **Total** | **100.000** | **18.000** |
 
-As contas foram refeitas em Python. No exemplo, apenas os R$ 7.200 do primeiro grupo poderiam ser objeto de crédito, e ainda sujeitos à proporção entre saídas tributadas e totais, às regras do estado e à prova. Os R$ 10.800 restantes não geram crédito. O ponto não é "converter" tudo em crédito, e sim parar de tratar o almoxarifado inteiro como bloco único.
+No exemplo, apenas os R$ 7.200 do primeiro grupo poderiam ser objeto de crédito, e ainda sujeitos à proporção entre saídas tributadas e totais, às regras do estado e à prova. Os R$ 10.800 restantes não geram crédito. O ponto não é "converter" tudo em crédito, e sim parar de tratar o almoxarifado inteiro como bloco único.
 
 ## Como documentar a classificação
 

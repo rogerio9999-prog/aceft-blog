@@ -48,7 +48,7 @@ Uma máquina hipotética custa R$ 240.000, tem valor residual estimado de R$ 24.
 | Depreciação anual | 21.600 |
 | Depreciação mensal | 1.800 |
 
-As contas foram refeitas em Python. Se a ficha estiver sem valor residual, a base seria de R$ 240.000 e a depreciação anual de R$ 24.000: uma diferença de R$ 2.400 por ano, apenas por um campo em branco. Em um parque com centenas de bens, esse tipo de falha se multiplica.
+Se a ficha estiver sem valor residual, a base seria de R$ 240.000 e a depreciação anual de R$ 24.000: uma diferença de R$ 2.400 por ano, apenas por um campo em branco. Em um parque com centenas de bens, esse tipo de falha se multiplica.
 
 ## Erros comuns no cadastro
 

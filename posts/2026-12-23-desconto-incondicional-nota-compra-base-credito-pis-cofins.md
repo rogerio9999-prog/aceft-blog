@@ -38,7 +38,7 @@ Por isso, o que reduz o valor da nota reduz também o crédito. O que não reduz
 | Abatimento por defeito ou avaria | Reduz o custo; ajustar o crédito |
 | Devolução de mercadoria | Estorno do crédito correspondente |
 
-A linha entre desconto comercial e financeiro é a que mais gera dúvida. Por isso o ponto está em `checagem`: o tratamento depende da forma como o desconto é contratado e contabilizado, e deve ser validado com o contador da empresa.
+A linha entre desconto comercial e financeiro é a que mais gera dúvida. O tratamento depende da forma como o desconto é contratado e contabilizado, e deve ser validado com o contador da empresa.
 
 ## Exemplo numérico ilustrativo
 

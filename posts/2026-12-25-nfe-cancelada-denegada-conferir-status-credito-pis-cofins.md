@@ -43,7 +43,7 @@ Uma indústria hipotética escritura em um mês três compras de insumos, todas 
 - crédito devido sobre R$ 30.800 (A + C): R$ 2.849;
 - crédito indevido: R$ 851.
 
-Os valores foram conferidos em Python e são ilustrativos. A diferença parece pequena, mas se repete por meses, entre muitos fornecedores, e ainda pode vir com multa e juros se a correção for feita só após a fiscalização.
+Os valores são ilustrativos. A diferença parece pequena, mas se repete por meses, entre muitos fornecedores, e ainda pode vir com multa e juros se a correção for feita só após a fiscalização.
 
 ## Rotina de conferência
 

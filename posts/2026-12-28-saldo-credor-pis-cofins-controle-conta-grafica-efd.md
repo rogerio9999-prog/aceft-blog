@@ -58,7 +58,7 @@ Uma empresa hipotética no Lucro Real, em um mês qualquer e olhando apenas a CO
 | Crédito utilizado contra o débito do mês | 25.000 |
 | Saldo final | 45.000 |
 
-As contas foram refeitas em Python: 40.000 + 30.000 - 25.000 = 45.000. Se uma revisão reduzir os créditos do mês de 30.000 para 24.000, o saldo final cai para 39.000, e os saldos dos meses seguintes precisam ser recalculados em cascata.
+A conta: 40.000 + 30.000 - 25.000 = 45.000. Se uma revisão reduzir os créditos do mês de 30.000 para 24.000, o saldo final cai para 39.000, e os saldos dos meses seguintes precisam ser recalculados em cascata.
 
 ## Conciliação com a EFD-Contribuições
 

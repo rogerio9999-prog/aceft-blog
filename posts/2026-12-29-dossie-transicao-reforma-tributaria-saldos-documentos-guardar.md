@@ -62,7 +62,7 @@ Uma empresa hipotética tem 40 bens com parcelas de CIAP a apropriar. Na concili
 | Com pendência de documento | 4 |
 | Total | 40 |
 
-As contas foram refeitas em Python (4 ÷ 40 = 10%). O exemplo é meramente ilustrativo. Mesmo um percentual pequeno de pendências pode afetar créditos relevantes se envolver bens de alto valor, por isso a priorização é por valor.
+O percentual é de 10% (4 ÷ 40). O exemplo é meramente ilustrativo. Mesmo um percentual pequeno de pendências pode afetar créditos relevantes se envolver bens de alto valor, por isso a priorização é por valor.
 
 ## O que fazer agora
 
