@@ -62,7 +62,7 @@ O inventário físico com plaquetas deve permitir identificar a **parcela de des
 - as datas e o resultado de cada revisão;
 - a conciliação entre o ativo, a depreciação e o passivo reconhecido.
 
-Quando o bem é baixado, vendido ou transferido, a parcela precisa acompanhá-lo no controle. Veja [como conciliar imobilizado, razão e inventário](/conciliar-imobilizado-razao-inventario-ciap/).
+Quando o bem é baixado, vendido ou transferido, a parcela precisa acompanhá-lo no controle. Veja [como conciliar imobilizado, razão e inventário](/inventario-ativo-imobilizado-conciliacao-ciap/).
 
 ## Cuidados fiscais
 

@@ -34,7 +34,7 @@ Na mineração, o inventário do imobilizado esbarra em um problema prático: o 
 2. **Divida por frente e por responsável:** cada equipe conta um conjunto, com folha ou aplicativo de coleta.
 3. **Registre o essencial de cada bem:** plaqueta ou série legível, foto datada, localização, horímetro, situação (operando, parado, em manutenção).
 4. **Trate o que não foi encontrado:** abra investigação antes de baixar. Veja [bens não localizados](/bens-nao-localizados-inventario-baixa-imobilizado/).
-5. **Concilie:** compare a contagem com o razão e com o CIAP. Veja a [conciliação do imobilizado](/conciliar-imobilizado-razao-inventario-ciap/).
+5. **Concilie:** compare a contagem com o razão e com o CIAP. Veja a [conciliação do imobilizado](/inventario-ativo-imobilizado-conciliacao-ciap/).
 
 ## O custo de não achar o bem
 

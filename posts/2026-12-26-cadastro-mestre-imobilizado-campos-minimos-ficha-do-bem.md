@@ -56,7 +56,7 @@ Se a ficha estiver sem valor residual, a base seria de R$ 240.000 e a depreciaç
 - **Sem vínculo com a nota fiscal:** custo sem origem comprovável.
 - **Bem em obra sem data de início de uso:** a depreciação começa no momento errado. Veja [imobilizado em andamento](/imobilizado-em-andamento-obras/).
 - **Localização desatualizada** após [transferência entre filiais](/ativo-imobilizado-transferencia-entre-filiais/).
-- **Campos fiscais e contábeis em sistemas diferentes**, sem conciliação periódica. Veja [conciliação com razão, inventário e CIAP](/conciliar-imobilizado-razao-inventario-ciap/).
+- **Campos fiscais e contábeis em sistemas diferentes**, sem conciliação periódica. Veja [conciliação com razão, inventário e CIAP](/inventario-ativo-imobilizado-conciliacao-ciap/).
 
 ## Governança do cadastro
 

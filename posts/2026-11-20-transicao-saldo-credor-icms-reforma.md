@@ -3,6 +3,8 @@ titulo: "Saldo credor de ICMS na Reforma Tributária: o que acontece com ele dep
 titulo_seo: "Saldo credor de ICMS na Reforma: depois de 2032"
 resumo: O ICMS acaba em 2033, mas o saldo credor acumulado não se perde. A LC 227/2026 detalhou homologação, prazos, compensação com IBS em 240 parcelas, transferência e ressarcimento. Veja as regras e um exemplo.
 data: 2026-11-20
+atualizado: 2027-01-01
+redireciona_de: [laudo-saldo-credor-icms-homologacao]
 categoria: CBS / IBS
 tags: [saldo credor de ICMS, transição, IBS, LC 227/2026, homologação]
 fontes:
@@ -13,6 +15,10 @@ checagem:
   - Valores do exemplo são ilustrativos e não consideram a atualização pelo IPCA
   - O rito de homologação será processado pela legislação de cada estado (LC 227/2026, art. 134, § 5º); acompanhar a regulamentação estadual, inclusive de Minas Gerais
   - Confirmar a regulamentação do CGIBS sobre o documento fiscal eletrônico de transferência de crédito (art. 138, § 2º)
+faq:
+  - O saldo credor de ICMS se perde com o fim do ICMS? | Não. O art. 134 do ADCT garante o aproveitamento dos saldos existentes ao final de 2032, desde que admitidos pela legislação vigente e homologados pelo estado.
+  - Por que o saldo precisa de dossiê? | Porque a homologação exige saldo regularmente apurado na escrituração. Parcelas sem documento ou sem laudo que sustente o percentual tendem a ser questionadas no pedido.
+  - Quanto tempo leva para usar o saldo homologado? | O saldo é compensado com o IBS em 240 parcelas mensais ou, no caso do CIAP, pelo prazo remanescente, com atualização pelo IPCA a partir de 2033.
 ---
 
 Muitas indústrias exportadoras, empresas com diferimento nas vendas ou com alíquota de saída menor que a de entrada carregam há anos um saldo credor de ICMS que não conseguem usar. Com o anúncio do fim do ICMS em 2033, a pergunta passou a ser direta: esse dinheiro vai sumir? A resposta da Constituição e da Lei Complementar nº 227/2026 é que não, mas o caminho para transformá-lo em algo utilizável é longo e cheio de condições. Quem chegar a 2033 com o saldo mal documentado corre o risco de não conseguir homologá-lo.
@@ -59,17 +65,29 @@ Sem resposta no prazo, o saldo é considerado **homologado tacitamente**. Mas a 
 
 Transferência e ressarcimento exigem **regularidade** do titular perante o IBS e o ICMS do estado (art. 140). A partir de 2034, se a arrecadação do IBS crescer acima dos anos anteriores, os estados podem antecipar parcelas.
 
+## O dossiê que sustenta o pedido
+
+"Regularmente apurado" é a chave do art. 132. Não basta o número aparecer no livro: cada parcela do saldo precisa de origem legítima e documentada. O dossiê organiza essa prova por período e por origem:
+
+- **Energia e utilidades:** o laudo de rateio que sustentou o percentual, com a metodologia e a medição.
+- **Insumos e material intermediário:** a classificação adotada e os documentos de entrada.
+- **Ativo imobilizado (CIAP):** o controle do Bloco G, as parcelas apropriadas e o inventário dos bens.
+- **Exportação e diferimento:** os documentos que explicam a origem do acúmulo.
+
+O post sobre o [laudo técnico de crédito de ICMS](/laudo-tecnico-credito-icms-o-que-e/) trata do documento que ampara os créditos técnicos.
+
 ## Exemplo ilustrativo
 
-Uma indústria exportadora chega a 31/12/2032 com R$ 2.400.000,00 de saldo credor de ICMS, sem relação com o CIAP, homologado pelo estado.
+Uma indústria exportadora chega a 31/12/2032 com R$ 2.400.000,00 de saldo credor de ICMS, sem relação com o CIAP.
 
-| Item | Valor |
-|---|---|
-| Saldo homologado | R$ 2.400.000,00 |
-| Número de parcelas | 240 (20 anos) |
-| Parcela mensal, antes da atualização pelo IPCA | R$ 10.000,00 |
+| Cenário | Saldo homologado | Parcela mensal (240), antes do IPCA |
+|---|---|---|
+| Saldo todo documentado | R$ 2.400.000,00 | R$ 10.000,00 |
+| R$ 360.000,00 glosados por falta de laudo | R$ 2.040.000,00 | R$ 8.500,00 |
 
-O saldo é preservado, mas o prazo de 20 anos muda o valor econômico desse ativo. Para quem tem saldo relevante, faz diferença tentar reduzi-lo antes de 2033, pelos meios que a legislação de cada estado já permite.
+A diferença de R$ 360.000,00 não é multa: é crédito que se perde por falta de prova.
+
+Mesmo no melhor cenário, o prazo de 20 anos muda o valor econômico desse ativo. Para quem tem saldo relevante, faz diferença tentar reduzi-lo antes de 2033, pelos meios que a legislação de cada estado já permite.
 
 ## Antes de 2033: o que já dá para fazer
 
@@ -87,4 +105,4 @@ Créditos extemporâneos legítimos (por exemplo, ICMS da energia elétrica cons
 2. Confira se cada parcela do saldo está apoiada em documento fiscal e, quando for o caso, em laudo técnico.
 3. Estude as formas de uso e transferência que o seu estado já permite e simule o efeito de usar o saldo antes de 2033.
 4. Separe os créditos de CIAP dos demais: eles terão prazos e regras próprias na transição.
-5. Organize desde já o dossiê que vai instruir o pedido de homologação, com memória de cálculo por período.
+5. Organize desde já o dossiê de homologação, por período e por origem, com a memória de cálculo.
