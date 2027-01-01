@@ -49,7 +49,7 @@ Uma mineradora hipotética mantém no cadastro um equipamento de R$ 1.200.000, v
 | Depreciação anual | 120.000 |
 | Depreciação em 3 anos sem baixa | 360.000 |
 
-Se o equipamento foi sucateado há três anos e a baixa não foi registrada, a depreciação indevida acumulada é de R$ 360.000, e o resultado contábil e fiscal do período precisa de correção. Contas refeitas em Python. O valor real depende do custo, da vida útil e da data da baixa.
+Se o equipamento foi sucateado há três anos e a baixa não foi registrada, a depreciação indevida acumulada é de R$ 360.000, e o resultado contábil e fiscal do período precisa de correção. O valor real depende do custo, da vida útil e da data da baixa.
 
 ## Evidências que sustentam o inventário
 

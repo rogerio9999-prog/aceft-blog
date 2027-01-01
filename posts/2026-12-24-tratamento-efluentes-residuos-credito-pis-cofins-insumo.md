@@ -50,7 +50,7 @@ Uma indústria hipotética paga R$ 40.000 em um mês por coleta e destinação d
 - COFINS: R$ 40.000 x 7,6% = R$ 3.040;
 - total: R$ 3.700 (9,25% da base).
 
-Os valores foram conferidos em Python e são ilustrativos. Em 12 meses, o crédito acumulado seria de R$ 44.400, mas apenas se o gasto atender aos requisitos. Se parte do contrato cobrir resíduos de escritório, essa parte não entra: o contrato precisa ser segregado ou rateado.
+Os valores são ilustrativos. Em 12 meses, o crédito acumulado seria de R$ 44.400, mas apenas se o gasto atender aos requisitos. Se parte do contrato cobrir resíduos de escritório, essa parte não entra: o contrato precisa ser segregado ou rateado.
 
 ## A prova que sustenta o crédito
 

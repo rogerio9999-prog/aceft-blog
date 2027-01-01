@@ -49,7 +49,7 @@ Uma empresa hipotética, no regime não cumulativo, deixou de lançar R$ 200.000
 | COFINS (7,6%) | 15.200 |
 | **Total** | **18.500** |
 
-As contas foram refeitas em Python. O valor de R$ 18.500 só se confirma depois de conferir se as notas atendem ao conceito de insumo, se a nota não foi cancelada ([status da NF-e](/nfe-cancelada-denegada-conferir-status-credito-pis-cofins/)) e se não há devolução ou estorno no período.
+O valor de R$ 18.500 só se confirma depois de conferir se as notas atendem ao conceito de insumo, se a nota não foi cancelada ([status da NF-e](/nfe-cancelada-denegada-conferir-status-credito-pis-cofins/)) e se não há devolução ou estorno no período.
 
 ## Cuidados antes de lançar
 

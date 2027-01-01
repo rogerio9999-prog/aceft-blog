@@ -56,7 +56,7 @@ Uma indústria hipotética, em Minas Gerais, recebeu 10.000 m³ de gás em um m�
 | Refeitório e área administrativa | 800 | 8% |
 | Total faturado | 10.000 | 100% |
 
-Crédito máximo no exemplo: 92% x R$ 15.000 = R$ 13.800. Os R$ 1.200 restantes não geram crédito. As contas foram refeitas em Python. Se a empresa tomasse os R$ 15.000 inteiros, o crédito excedente de R$ 1.200 apareceria como glosa, com multa e juros, em uma eventual autuação.
+Crédito máximo no exemplo: 92% x R$ 15.000 = R$ 13.800. Os R$ 1.200 restantes não geram crédito. Se a empresa tomasse os R$ 15.000 inteiros, o crédito excedente de R$ 1.200 apareceria como glosa, com multa e juros, em uma eventual autuação.
 
 ## Divergências que o laudo deve explicar
 

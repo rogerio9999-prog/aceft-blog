@@ -270,6 +270,10 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                 raise ValueError(f"{path.name}: travessão (— ou –) nas linhas {', '.join(linhas)}. "
                                  "Reescreva com vírgula, dois-pontos, parênteses ou ponto final.")
             meta, body = parse_front_matter(raw, path)
+            interno = re.search(r"\bPython\b|`checagem`|\bWebFetch\b|\bCLAUDE\.md\b", body)
+            if interno:
+                raise ValueError(f"{path.name}: o texto cita '{interno.group(0)}', que é anotação interna. "
+                                 "O leitor não pode ver como o texto foi conferido: retire a frase.")
             faltando = [k for k in REQUIRED if not meta.get(k)]
             if faltando:
                 raise ValueError(f"{path.name}: faltam os campos {', '.join(faltando)}")

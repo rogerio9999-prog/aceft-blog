@@ -51,7 +51,7 @@ Uma empresa hipotética apurou R$ 200.000 de crédito e compensou débitos de PI
 | Diferença sem sustentação | 60.000 |
 | Parcela da compensação em risco | 30% |
 
-As contas foram refeitas em Python (60.000 ÷ 200.000 = 30%). Os R$ 60.000 voltam a ser débitos em aberto, sujeitos aos acréscimos legais. Se o erro for identificado pela própria empresa, o procedimento correto é avaliar a retificação ou o cancelamento da declaração, conforme as regras vigentes, antes de uma decisão da Receita.
+A parcela não sustentada é de 30% (60.000 ÷ 200.000). Os R$ 60.000 voltam a ser débitos em aberto, sujeitos aos acréscimos legais. Se o erro for identificado pela própria empresa, o procedimento correto é avaliar a retificação ou o cancelamento da declaração, conforme as regras vigentes, antes de uma decisão da Receita.
 
 ## Se o erro aparecer depois
 

@@ -49,7 +49,7 @@ Uma empresa hipotética adquire uma planta por R$ 2.000.000. A estimativa de cus
 | Depreciação anual da parcela de desmontagem | 15.000 |
 | Depreciação anual total | 115.000 |
 
-As contas foram refeitas em Python. Sem a parcela de desmontagem, a depreciação ficaria em R$ 100.000 por ano, e o custo do fechamento seria reconhecido de uma vez, só no final, em vez de ser distribuído pela vida útil do ativo.
+Sem a parcela de desmontagem, a depreciação ficaria em R$ 100.000 por ano, e o custo do fechamento seria reconhecido de uma vez, só no final, em vez de ser distribuído pela vida útil do ativo.
 
 Além da depreciação, o passivo é atualizado a cada período, com reflexo no resultado financeiro. As revisões de estimativa também alteram o valor do ativo ao longo do tempo.
 

@@ -60,7 +60,7 @@ Uma empresa hipotética no Lucro Real, regime não cumulativo, vende R$ 1.000.00
 | COFINS (7,6%) | R$ 9.120 |
 | Total pago a maior no mês | R$ 11.100 |
 
-As contas foram refeitas em Python (120.000 x 9,25% = 11.100). O exemplo é meramente ilustrativo. Na prática, é preciso descontar eventuais créditos já apropriados e conferir o que foi de fato recolhido, não só o que aparece no CST.
+A conta: 120.000 x 9,25% = 11.100. O exemplo é meramente ilustrativo. Na prática, é preciso descontar eventuais créditos já apropriados e conferir o que foi de fato recolhido, não só o que aparece no CST.
 
 ## Como fazer a revisão
 

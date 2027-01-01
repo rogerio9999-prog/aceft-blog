@@ -66,7 +66,7 @@ Uma empresa hipotética foi notificada para estornar R$ 90.000 de crédito de IC
 | Itens sem sustentação no caso concreto | 150.000 | 27.000 |
 | **Total questionado** | **500.000** | **90.000** |
 
-As contas foram refeitas em Python. A defesa concentra esforço nos R$ 63.000 e a empresa avalia, com assessoria, como tratar os R$ 27.000 restantes. O ponto é não gastar a credibilidade da defesa tentando sustentar o que não tem prova.
+A defesa concentra esforço nos R$ 63.000 e a empresa avalia, com assessoria, como tratar os R$ 27.000 restantes. O ponto é não gastar a credibilidade da defesa tentando sustentar o que não tem prova.
 
 ## O que fazer agora
 

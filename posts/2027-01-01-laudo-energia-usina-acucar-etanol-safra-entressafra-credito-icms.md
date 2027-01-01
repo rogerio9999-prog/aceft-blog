@@ -55,7 +55,7 @@ O post sobre [produção sazonal e índice anual ou mensal](/indice-energia-sazo
 
 ## Exemplo ilustrativo: índice da safra aplicado ao ano
 
-Uma usina hipotética em Minas Gerais mói de abril a novembro (8 meses). Os números abaixo são inventados para mostrar o raciocínio e foram refeitos em Python.
+Uma usina hipotética em Minas Gerais mói de abril a novembro (8 meses). Os números abaixo são inventados para mostrar o raciocínio.
 
 | Dado de partida | Valor |
 |---|---|

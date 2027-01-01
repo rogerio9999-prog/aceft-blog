@@ -44,7 +44,7 @@ O índice dos meses normais é 80% (880.000 de 1.100.000). O índice do ano inte
 
 Se a empresa aplicasse os 80% sobre o ICMS do ano inteiro, o crédito seria de R$ 162.720. Com o índice que reflete o ano, o crédito é de R$ 158.760. A diferença é de R$ 3.960, e é crédito a maior que a empresa teria de explicar.
 
-Os números foram recalculados em Python e são só ilustrativos. O ponto não é o valor, e sim o método: o índice precisa corresponder ao período em que é aplicado.
+Os números são só ilustrativos. O ponto não é o valor, e sim o método: o índice precisa corresponder ao período em que é aplicado.
 
 ## Três formas de tratar a parada
 

@@ -47,7 +47,7 @@ Uma indústria hipotética, em Minas Gerais, tem consumo faturado de 100.000 kWh
 | Leitura como registrada | 80.000 | 80,0% |
 | Leitura corrigida em 2% | 81.600 | 81,6% |
 
-A diferença é de 1,6 ponto percentual. O sentido do erro importa: se o medidor lesse **acima** do real, o índice estaria inflado e o crédito, em risco de glosa. As contas foram refeitas em Python (80.000 x 1,02 = 81.600; 81.600 ÷ 100.000 = 81,6%). O exemplo é meramente ilustrativo.
+A diferença é de 1,6 ponto percentual. O sentido do erro importa: se o medidor lesse **acima** do real, o índice estaria inflado e o crédito, em risco de glosa. A conta: 80.000 x 1,02 = 81.600; 81.600 ÷ 100.000 = 81,6%. O exemplo é meramente ilustrativo.
 
 A lição prática: o laudo deve dizer qual valor adotou (o registrado ou o corrigido), por quê, e ser coerente em todos os meses. A postura mais segura costuma ser a conservadora.
 

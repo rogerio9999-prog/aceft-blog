@@ -50,7 +50,7 @@ Exemplo ilustrativo (empresa hipotética):
 | Abastecimentos registrados | 27.650 |
 | Diferença não explicada | 450 (cerca de 1,6%) |
 
-A diferença de 450 litros precisa de explicação (perda de medição, evaporação, abastecimento sem registro). Se ela for pequena e recorrente, o laudo pode tratá-la como parâmetro. Se for grande ou irregular, o fiscal vai tratar como indício de desvio. Os cálculos foram conferidos em Python e os números são ilustrativos.
+A diferença de 450 litros precisa de explicação (perda de medição, evaporação, abastecimento sem registro). Se ela for pequena e recorrente, o laudo pode tratá-la como parâmetro. Se for grande ou irregular, o fiscal vai tratar como indício de desvio. Os números são ilustrativos.
 
 ## O laudo e a separação por uso
 

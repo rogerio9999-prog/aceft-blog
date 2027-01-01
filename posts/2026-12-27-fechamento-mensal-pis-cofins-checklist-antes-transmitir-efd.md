@@ -59,7 +59,7 @@ Uma empresa hipotética no Lucro Real tem R$ 500.000 em compras que dão direito
 | COFINS (7,6% de 500.000) | 38.000 |
 | Total de crédito | 46.250 |
 
-Suponha que R$ 60.000 dessas compras saíram com CST sem direito a crédito por erro de parametrização. O crédito deixado de apurar é de R$ 990 de PIS mais R$ 4.560 de COFINS, ou R$ 5.550 no mês. Contas refeitas em Python. Repetido por doze meses, o mesmo erro passa de R$ 66.000 em créditos não aproveitados (R$ 5.550 x 12). O número é ilustrativo e depende de cada caso.
+Suponha que R$ 60.000 dessas compras saíram com CST sem direito a crédito por erro de parametrização. O crédito deixado de apurar é de R$ 990 de PIS mais R$ 4.560 de COFINS, ou R$ 5.550 no mês. Repetido por doze meses, o mesmo erro passa de R$ 66.000 em créditos não aproveitados (R$ 5.550 x 12). O número é ilustrativo e depende de cada caso.
 
 ## O que fazer agora
 
