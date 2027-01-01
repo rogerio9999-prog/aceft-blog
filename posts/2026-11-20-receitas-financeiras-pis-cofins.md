@@ -3,6 +3,7 @@ titulo: "PIS e COFINS sobre receitas financeiras no Lucro Real: alíquotas, exce
 titulo_seo: "PIS e COFINS sobre receitas financeiras"
 resumo: No Lucro Real, rendimentos de aplicações, juros e descontos obtidos pagam 4,65% de PIS e COFINS, com exceções como variação cambial de exportação. Veja as regras do Decreto 8.426/2015, a posição do STF e um exemplo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [receitas financeiras, PIS, COFINS, Lucro Real, Decreto 8.426, variação cambial]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - A tese do Tema 939 foi resumida conforme a página de andamento do STF; o Informativo 1002 registra redação diferente, e o acórdão publicado deve ser conferido antes de citações em defesas
   - O tratamento de receitas financeiras no regime cumulativo (Lucro Presumido) foi descrito de forma geral, sem detalhar a jurisprudência sobre o conceito de faturamento
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 O caixa de uma indústria passa alguns dias aplicado antes de pagar fornecedores. Uma mineradora recebe juros de clientes que pagam com atraso. Uma comercial exportadora tem variação cambial positiva. Em todas essas situações, a empresa do Lucro Real tem receita financeira, e o tratamento de PIS e COFINS sobre ela mudou mais de uma vez nos últimos anos. Há empresas pagando sobre o que tem alíquota zero e outras deixando de pagar sobre o que é tributado.
 

@@ -3,6 +3,7 @@ titulo: "PIS e COFINS na importação: como funciona a cobrança na entrada e qu
 titulo_seo: "PIS e COFINS na importação: quando há crédito"
 resumo: Importou insumo, máquina ou serviço? Além dos tributos aduaneiros, incidem PIS e COFINS-Importação. No regime não cumulativo, boa parte vira crédito. Veja o que entra na conta e o que a empresa deixa passar.
 data: 2026-11-26
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, não cumulatividade, crédito, insumos]
 fontes:
@@ -19,6 +20,8 @@ faq:
   - Quem está no Lucro Presumido também credita? | Não. No regime cumulativo não há crédito. A empresa paga o PIS e a COFINS-Importação na entrada, mas não aproveita como crédito.
   - A Reforma Tributária muda isso? | Sim. A partir de 2027, o PIS e a COFINS começam a ser substituídos pela CBS, que terá sua própria regra na importação. Até lá, vale a Lei nº 10.865/2004.
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 A empresa importa um insumo ou uma máquina, paga o Imposto de Importação e o IPI, e muitas vezes esquece que ali também incidem o PIS e a COFINS-Importação. Pior: quando paga, nem sempre aproveita o crédito a que tem direito. Para quem está no regime não cumulativo, esse crédito reduz a contribuição devida na saída, e deixá-lo passar é dinheiro parado na operação de importar.
 

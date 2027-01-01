@@ -3,6 +3,7 @@ titulo: "NCM e PIS/COFINS: como o código do produto define monofásico, alíquo
 titulo_seo: "NCM no PIS e na COFINS: alíquota zero e monofásico"
 resumo: Monofásico, alíquota zero e vedação de crédito no PIS e na COFINS são definidos, em muitos casos, pelo código NCM. Veja as leis que usam a NCM, os erros mais comuns e um exemplo ilustrativo de receita tributada sem necessidade.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Classificação Fiscal
 tags: [PIS/COFINS, NCM, monofásico, alíquota zero, crédito de PIS e COFINS]
 fontes:
@@ -16,6 +17,8 @@ checagem:
   - As listas de códigos das Leis nº 10.147/2000 e 10.485/2002 foram alteradas várias vezes; o texto não reproduz as listas e orienta a conferir a redação vigente
   - Regras de segregação no Simples Nacional não foram detalhadas neste post
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Um distribuidor no Lucro Real revisa a apuração e descobre que, há anos, tributa pela alíquota cheia de PIS e COFINS a revenda de produtos que têm alíquota zero na revenda. Outro, no sentido oposto, trata como monofásico um item que só parece com os da lista, mas tem outra NCM, e deixa de recolher o que devia. Nos dois casos a causa está no cadastro: a tributação do PIS e da COFINS foi parametrizada a partir de um código errado, ou de um código certo lido sem a lei ao lado.
 
@@ -62,7 +65,7 @@ O valor pago a maior pode ser recuperado dentro do prazo de cinco anos, por reti
 
 ## NCM e a transição para a CBS
 
-A Lei Complementar nº 214/2025 trata expressamente dos produtos monofásicos na transição. O art. 381 permite ao contribuinte do regime regular da CBS apropriar crédito presumido sobre o estoque existente em 1º de janeiro de 2027 de bens que foram adquiridos sob incidência monofásica (entre outros, os da Lei nº 10.147/2000 e da Lei nº 10.485/2002), observadas as condições da lei e o ato do Poder Executivo sobre o inventário. Para usar esse crédito, a empresa precisa identificar, pelo código, quais itens do estoque se enquadram. Cadastro de NCM errado em 2026 vira crédito perdido ou glosado em 2027.
+A Lei Complementar nº 214/2025 trata expressamente dos produtos monofásicos na transição. O art. 381 permite ao contribuinte do regime regular da CBS apropriar crédito presumido sobre o estoque existente em 1º de janeiro de 2027 (data escrita na lei; com o adiamento da CBS para março, confirme na regulamentação a data de corte) de bens que foram adquiridos sob incidência monofásica (entre outros, os da Lei nº 10.147/2000 e da Lei nº 10.485/2002), observadas as condições da lei e o ato do Poder Executivo sobre o inventário. Para usar esse crédito, a empresa precisa identificar, pelo código, quais itens do estoque se enquadram. Cadastro de NCM errado em 2026 vira crédito perdido ou glosado em 2027.
 
 Para o IBS e a CBS, a NCM continua decisiva: as reduções de alíquota da LC 214/2025 (cesta básica, insumos agropecuários, dispositivos médicos, medicamentos) são definidas por códigos NCM/SH nos anexos da lei.
 

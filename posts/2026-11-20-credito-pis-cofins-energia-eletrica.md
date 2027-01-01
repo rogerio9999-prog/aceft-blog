@@ -3,6 +3,7 @@ titulo: "Crédito de PIS e COFINS sobre energia elétrica: o que entra, o que sa
 titulo_seo: "Crédito de PIS e COFINS sobre energia elétrica"
 resumo: No Lucro Real, a energia consumida nos estabelecimentos gera crédito de PIS e COFINS, inclusive na área administrativa. Mas demanda contratada, iluminação pública e o ICMS da conta ficam de fora. Veja a regra e um exemplo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, energia elétrica, demanda contratada, crédito, Lucro Real]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - Confirmar a redação oficial da Súmula CARF nº 224 (energia efetivamente consumida, exclusão de demanda contratada e contribuição de iluminação pública), citada a partir da página da Receita Federal
   - Componentes da fatura de quem compra energia no mercado livre (uso da rede, encargos setoriais) têm discussão própria e não foram detalhados
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Na conta de energia de uma indústria há três tributos que interessam ao fiscal: o ICMS, o PIS e a COFINS. Muita gente aplica ao PIS e à COFINS a mesma lógica do ICMS, e credita só a energia da produção. Outros fazem o contrário e creditam a fatura inteira, com demanda, iluminação pública e tudo. As duas práticas estão erradas, por motivos diferentes.
 

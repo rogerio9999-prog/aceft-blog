@@ -3,6 +3,7 @@ titulo: "Saneamento do cadastro de produtos no ERP: como revisar NCM e dados fis
 titulo_seo: "Saneamento do cadastro de produtos no ERP"
 resumo: O cadastro de produtos alimenta todas as notas fiscais. Veja um método em etapas para revisar NCM, CEST, origem e campos de IBS e CBS no ERP, com amostragem, priorização e controle de mudanças.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Classificação Fiscal
 tags: [cadastro de produtos, ERP, NCM, saneamento fiscal, Reforma Tributária]
 fontes:
@@ -14,6 +15,8 @@ checagem:
   - Os números do exemplo de amostragem são ilustrativos
   - Confirmar se o endereço da página de download da NCM no site da Receita continua ativo
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 O cadastro de produtos é a peça mais subestimada do fiscal. Cada nota emitida copia dali a NCM, o CEST, a origem da mercadoria, a unidade e, a partir da Reforma, os códigos de situação e de classificação tributária do IBS e da CBS. Um erro no cadastro não fica parado: ele se repete automaticamente, todo dia, em todas as filiais. E quase sempre o cadastro foi montado aos poucos, por pessoas diferentes, copiando notas de fornecedores e itens parecidos.
 

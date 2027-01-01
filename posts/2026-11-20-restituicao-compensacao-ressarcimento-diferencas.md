@@ -3,6 +3,7 @@ titulo: "Restituição, compensação e ressarcimento: qual a diferença e quand
 titulo_seo: "Restituição, compensação ou ressarcimento?"
 resumo: Restituição devolve tributo pago a mais, ressarcimento devolve crédito escritural que a empresa não consegue usar e compensação quita débitos com créditos. Veja quando cabe cada um, como é a correção e um quadro comparativo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: Recuperação de Créditos
 tags: [restituição, compensação, ressarcimento, PER/DCOMP, Selic, créditos tributários]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - A taxa Selic acumulada do exemplo é ilustrativa
   - A referência ao RE 917.285 (limitação da compensação de ofício com débitos parcelados) foi feita de forma geral; conferir a tese exata no portal do STF
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 No dia a dia, as três palavras são usadas como sinônimos: "vamos pedir a restituição", "vamos compensar", "vamos ressarcir". Para a Receita Federal, são procedimentos diferentes, com requisitos, prazos e correção diferentes. Escolher o caminho errado atrasa o dinheiro e, em alguns casos, faz o pedido ser indeferido.
 

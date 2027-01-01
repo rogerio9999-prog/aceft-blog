@@ -3,6 +3,7 @@ titulo: "Crédito de PIS e COFINS sobre máquinas: depreciação, 48 meses ou cr
 titulo_seo: "Crédito de PIS e COFINS sobre máquinas: 3 formas"
 resumo: Máquinas e equipamentos usados na produção geram crédito de PIS e COFINS no Lucro Real. A lei admite três ritmos: pela depreciação, em 48 meses ou de uma vez, para bens novos. Veja as regras e a diferença no caixa.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, depreciação, máquinas e equipamentos, ativo imobilizado, crédito imediato]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - A taxa de depreciação a usar na base do crédito (fiscal ou contábil) e o tratamento de bens usados devem ser conferidos na regulamentação da Receita Federal; o texto não fixa regra
   - O STF declarou inconstitucional a vedação do caput do art. 31 da Lei nº 10.865/2004 para bens adquiridos até 30/04/2004 (RE 599.316; conferir o número do tema, citado como 244 em uma fonte e 224 em outra); efeito residual, não detalhado no texto
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Uma indústria compra uma máquina de R$ 1 milhão para a linha de produção. O financeiro olha o fluxo de caixa, o contábil registra no imobilizado e o fiscal precisa decidir como vai aproveitar o crédito de PIS e COFINS. A escolha certa pode antecipar dezenas de milhares de reais de crédito. A errada pode deixar o crédito parado por anos, ou simplesmente esquecido.
 

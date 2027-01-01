@@ -3,6 +3,7 @@ titulo: "Serviços contratados de pessoa jurídica geram crédito de PIS e COFIN
 titulo_seo: "Serviço de terceiros gera crédito de PIS e COFINS?"
 resumo: Serviço tomado de pessoa jurídica pode gerar crédito de PIS e COFINS quando é aplicado na produção ou na prestação do serviço. Veja os critérios, os casos de terceirização e um exemplo de cálculo.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, serviços, terceirização, insumos, pessoa jurídica]
 fontes:
@@ -13,6 +14,8 @@ checagem:
   - Os valores do exemplo são ilustrativos
   - O enquadramento de limpeza e de serviços de segurança da área produtiva como insumo depende do caso; o texto trata como ponto de análise, sem afirmar o direito
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Quando uma indústria terceiriza a manutenção elétrica, contrata um laboratório para análises de controle de qualidade ou traz uma empresa de mão de obra temporária para cobrir um pico de produção, a nota de serviço chega ao fiscal e, muitas vezes, é lançada como despesa sem crédito. O raciocínio é que "crédito é para mercadoria". A lei diz outra coisa.
 

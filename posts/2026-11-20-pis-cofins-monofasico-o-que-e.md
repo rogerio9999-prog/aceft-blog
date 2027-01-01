@@ -3,6 +3,7 @@ titulo: "O que é a tributação monofásica do PIS e da COFINS e por que ela mu
 titulo_seo: "PIS e COFINS monofásico: o que é e quem paga"
 resumo: No monofásico, o fabricante ou importador recolhe PIS e COFINS por toda a cadeia e a revenda sai com alíquota zero. Entenda a lógica, os setores alcançados e os erros que fazem a empresa pagar duas vezes.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, monofásico, tributação concentrada, revenda, alíquota zero]
 fontes:
@@ -17,6 +18,8 @@ checagem:
   - Confirmar em qual dispositivo vigente da Lei nº 10.485/2002 está a alíquota zero para atacadistas e varejistas (o texto não cita o artigo)
   - A lista de setores é exemplificativa; a enumeração completa está no art. 2º, § 1º, da Lei nº 10.637/2002 e nas leis específicas
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Uma distribuidora de autopeças, uma farmácia ou uma loja de cosméticos vende produtos cujo PIS e COFINS já foram pagos pelo fabricante. Se a empresa não sabe disso, ela recolhe de novo sobre a revenda. O imposto é pago duas vezes sobre a mesma mercadoria, todos os meses, sem que ninguém perceba, porque o valor se mistura ao total do faturamento.
 
@@ -74,7 +77,7 @@ Se o varejista do Lucro Presumido tratar essa receita como tributada no regime c
 
 ## E a partir de 2027?
 
-PIS e COFINS deixam de existir a partir de 2027, substituídos pela CBS (Emenda Constitucional nº 132/2023). A Lei Complementar nº 214/2025 revoga, a partir de 1º de janeiro de 2027, várias leis do monofásico, entre elas a Lei nº 10.147/2000. Os regimes da CBS e do IBS para combustíveis e outros setores seguem regras próprias. Para quem revendeu produtos monofásicos e pagou PIS e COFINS indevidamente, a janela de revisão dos últimos cinco anos continua aberta, contada de cada pagamento.
+PIS e COFINS deixam de existir a partir de 2027, substituídos pela CBS (Emenda Constitucional nº 132/2023). A Lei Complementar nº 214/2025 revoga, a partir de 1º de janeiro de 2027, várias leis do monofásico, entre elas a Lei nº 10.147/2000. Com o adiamento da CBS, o PIS e a COFINS continuam sendo cobrados até 28 de fevereiro de 2027. Os regimes da CBS e do IBS para combustíveis e outros setores seguem regras próprias. Para quem revendeu produtos monofásicos e pagou PIS e COFINS indevidamente, a janela de revisão dos últimos cinco anos continua aberta, contada de cada pagamento.
 
 ## O que fazer agora
 

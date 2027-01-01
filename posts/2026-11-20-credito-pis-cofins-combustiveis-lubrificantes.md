@@ -3,6 +3,7 @@ titulo: "Crédito de PIS e COFINS sobre combustíveis e lubrificantes: onde a le
 titulo_seo: "Crédito de PIS e COFINS sobre combustíveis"
 resumo: A lei cita combustíveis e lubrificantes como insumo. Mesmo assim, o crédito depende de onde o combustível é consumido. Veja o que a Receita aceita, o que ela recusa e um exemplo na mineração.
 data: 2026-11-20
+atualizado: 2027-01-01
 categoria: PIS e COFINS
 tags: [PIS, COFINS, combustíveis, lubrificantes, insumos, mineração]
 fontes:
@@ -15,6 +16,8 @@ checagem:
   - O tratamento do ICMS monofásico dos combustíveis na base de crédito de PIS e COFINS não foi detalhado; o texto orienta a excluir o ICMS que tenha incidido na aquisição, conforme o art. 3º, § 2º, III, e indica análise caso a caso
   - Combustível da frota própria usada na entrega de produtos acabados é tema com posições divergentes; o texto expõe a posição do Parecer Normativo nº 5/2018 sem afirmar que é a única leitura possível
 ---
+
+> **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
 
 Numa mineradora, numa usina ou numa indústria com pátio de cargas, o óleo diesel está entre as maiores despesas do mês. Escavadeiras, caminhões fora de estrada, pás carregadeiras, empilhadeiras e geradores consomem combustível todos os dias. Mesmo assim, há empresas do Lucro Real que tomam crédito de PIS e COFINS só sobre parte desse gasto, ou sobre nenhum, por dúvida sobre a regra. Em outras, acontece o contrário: o crédito é tomado sobre o diesel da frota inteira, inclusive dos carros da diretoria.
 
