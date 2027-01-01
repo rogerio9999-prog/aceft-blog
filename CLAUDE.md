@@ -15,7 +15,7 @@ Site institucional: https://aceft.com.br (hospedado na Locaweb, fora deste repos
 - `CNAME`: domínio do GitHub Pages (blog.aceft.com.br).
 - `.github/workflows/deploy.yml`: publica no GitHub Pages a cada push na `main` e todo dia às 06:00.
 - `.github/workflows/validar-posts.yml`: confere o build em todo Pull Request.
-- `.github/workflows/auto-publicar.yml`: publica sozinho os PRs `posts/...` às 11:47 (novas tentativas às 12:53, 13:47, 14:47 e 16:17, porque o agendamento do GitHub atrasa ou falha).
+- `.github/workflows/auto-publicar.yml`: publica sozinho os PRs `posts/...` às 11:45 de Brasília (detalhes em "Publicação automática").
 
 Comandos: `python build.py` (gera), `python build.py --serve` (gera e serve em localhost:8000), `python build.py --rascunhos` (inclui rascunhos e datas futuras).
 O build **falha** se um post tiver campo obrigatório faltando, categoria inválida, slug repetido ou travessão. Rode-o sempre antes de abrir o PR.
@@ -125,7 +125,7 @@ O post precisa ser mais útil do que o que já aparece na primeira página do Go
 
 ### Revisão final (obrigatória, antes de abrir o PR)
 
-Os posts são **publicados automaticamente às 11:47** se ninguém intervier. Depois de escrever, releia cada post como revisor:
+Os posts são **publicados automaticamente às 11:45** se ninguém intervier. Depois de escrever, releia cada post como revisor:
 
 1. Para **cada** número, alíquota, prazo, número de norma, de tema ou de processo citado, confirme na fonte oficial (WebFetch). Se não confirmar, corrija ou reescreva sem depender do número.
 2. Refaça as contas dos exemplos com Python.
@@ -138,7 +138,7 @@ Título: `Post de DD/MM/AAAA`. No corpo: título, linha editorial, resumo em uma
 
 ### Publicação automática
 
-`.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` às 11:47 de Brasília (novas tentativas às 12:53, 13:47, 14:47 e 16:17, porque o agendamento do GitHub atrasa ou falha), exceto os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação.
+`.github/workflows/auto-publicar.yml` faz o merge dos PRs `posts/...` às 11:45 de Brasília. A contagem começa quando a validação do PR passa: o job `espera` fica parado no ambiente `espera-publicacao` (cronômetro de 355 minutos em Settings > Environments) e o job `publicar` completa os minutos até as 11:45. O agendamento (cron) é só reserva, porque o GitHub o roda de 4 a 9 horas atrasado. Ficam de fora os marcados com a etiqueta `segurar`, os fechados e os que falharam na validação.
 
 ## Datas da Reforma (atualizado em 1º/01/2027)
 
