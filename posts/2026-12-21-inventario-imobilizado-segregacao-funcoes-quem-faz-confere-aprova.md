@@ -64,7 +64,7 @@ Para a rotina de contagem ao longo do ano, veja [inventário rotativo e contagem
 | Bem em local diferente do cadastro | Atualizar o cadastro e o centro de custo |
 | Bem em desuso ou danificado | Avaliar baixa ou teste de recuperabilidade |
 
-Cada baixa tem reflexo contábil e fiscal, inclusive no CIAP. Veja [bens não localizados e baixa do imobilizado](/bens-nao-localizados-inventario-baixa-imobilizado/) e [conciliar razão, inventário e CIAP](/conciliar-imobilizado-razao-inventario-ciap/).
+Cada baixa tem reflexo contábil e fiscal, inclusive no CIAP. Veja [bens não localizados e baixa do imobilizado](/bens-nao-localizados-inventario-baixa-imobilizado/) e [conciliar razão, inventário e CIAP](/inventario-ativo-imobilizado-conciliacao-ciap/).
 
 ## Exemplo ilustrativo de fluxo
 
