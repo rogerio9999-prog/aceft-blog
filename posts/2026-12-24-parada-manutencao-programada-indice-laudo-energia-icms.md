@@ -57,7 +57,7 @@ Qualquer que seja a escolha, ela deve estar descrita no laudo e aplicada igual e
 ## O que costuma dar problema
 
 - Laudo feito em período normal e aplicado sem ressalva em meses atípicos.
-- Parada que dura mais do que o previsto (reforma, falta de matéria-prima, greve) sem revisão do índice. Veja também [quando refazer o laudo após mudança no processo](/quando-refazer-laudo-energia-mudanca-processo-icms/).
+- Parada que dura mais do que o previsto (reforma, falta de matéria-prima, greve) sem revisão do índice. Veja também [quando refazer o laudo após mudança no processo](/laudo-tecnico-validade-quando-atualizar/).
 - Registros da parada que não existem: cronograma, ordens de serviço, relatórios da manutenção.
 - Consumo de equipamentos de teste e comissionamento pós-parada tratado como produção.
 

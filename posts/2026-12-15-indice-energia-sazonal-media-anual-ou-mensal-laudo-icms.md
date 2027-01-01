@@ -55,7 +55,7 @@ Não existe resposta única. O caminho prático é:
 
 ## Cuidados com a prova
 
-Seja qual for a escolha, o laudo precisa mostrar o raciocínio. Inclua o diagrama unifilar, a lista de cargas por setor, as medições e o registro fotográfico dos equipamentos. Veja como organizar isso em [registro fotográfico no laudo](/registro-fotografico-laudo-tecnico-prova/) e quando atualizar o documento em [quando refazer o laudo de energia](/quando-refazer-laudo-energia-mudanca-processo-icms/).
+Seja qual for a escolha, o laudo precisa mostrar o raciocínio. Inclua o diagrama unifilar, a lista de cargas por setor, as medições e o registro fotográfico dos equipamentos. Veja como organizar isso em [registro fotográfico no laudo](/registro-fotografico-laudo-tecnico-prova/) e quando atualizar o documento em [quando refazer o laudo de energia](/laudo-tecnico-validade-quando-atualizar/).
 
 Se a empresa tem mais de um estabelecimento, cada um tem o seu índice: veja [laudo de energia com várias filiais](/laudo-energia-varias-filiais-indice-por-estabelecimento/).
 

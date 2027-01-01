@@ -77,7 +77,7 @@ Sem o diagrama, a divisão acima seria uma afirmação. Com ele, é uma demonstr
 - Marque no desenho as cargas de produção e as de apoio, com cores ou legenda.
 - Indique os pontos de medição e os submedidores, com o número de série.
 - Registre a data da última revisão do diagrama e quem a fez.
-- Em caso de mudança de processo, refaça o laudo (veja [quando refazer o laudo de energia](/quando-refazer-laudo-energia-mudanca-processo-icms/)).
+- Em caso de mudança de processo, refaça o laudo (veja [quando refazer o laudo de energia](/laudo-tecnico-validade-quando-atualizar/)).
 
 ## O que fazer agora
 

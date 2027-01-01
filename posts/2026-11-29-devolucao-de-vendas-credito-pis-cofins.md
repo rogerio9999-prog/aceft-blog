@@ -65,7 +65,7 @@ Se a empresa tratasse a devolução apenas como entrada de estoque, os R$ 9.250,
 - **Dupla redução**: exclusão da receita e crédito sobre o mesmo fato.
 - **Devolução fora do prazo comercial** sem documento que comprove a causa.
 
-Em empresas com muitas devoluções (alimentos, bebidas, autopeças, atacado), o somatório de períodos esquecidos pode ser relevante e entra na [revisão de PIS e COFINS dos últimos cinco anos](/revisao-pis-cofins-retificar-efd-per-dcomp-prazo-cinco-anos/). O raciocínio geral de apuração está em [Como funciona o crédito de PIS e COFINS no regime não cumulativo](/pis-cofins-nao-cumulativo-como-funciona-credito/).
+Em empresas com muitas devoluções (alimentos, bebidas, autopeças, atacado), o somatório de períodos esquecidos pode ser relevante e entra na [revisão de PIS e COFINS dos últimos cinco anos](/retificacao-sped-recuperacao-creditos/). O raciocínio geral de apuração está em [Como funciona o crédito de PIS e COFINS no regime não cumulativo](/pis-cofins-nao-cumulativo-como-funciona-credito/).
 
 ## O que fazer agora
 

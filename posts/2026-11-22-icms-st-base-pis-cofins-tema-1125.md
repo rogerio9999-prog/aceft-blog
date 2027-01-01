@@ -61,7 +61,7 @@ No regime não cumulativo, excluir R$ 100.000,00 da base reduz a contribuição 
 
 ## O que confere com o cuidado da compensação
 
-Encontrar o crédito é metade do caminho. A recuperação de PIS e COFINS segue a sequência de retificar a escrituração antes de pedir ou compensar, como detalhamos no post sobre [revisão de PIS e COFINS dos últimos 5 anos](/revisao-pis-cofins-retificar-efd-per-dcomp-prazo-cinco-anos/). Para o Tema 1.125, alguns pontos pedem atenção:
+Encontrar o crédito é metade do caminho. A recuperação de PIS e COFINS segue a sequência de retificar a escrituração antes de pedir ou compensar, como detalhamos no post sobre [revisão de PIS e COFINS dos últimos 5 anos](/retificacao-sped-recuperacao-creditos/). Para o Tema 1.125, alguns pontos pedem atenção:
 
 - **Defina o valor de ICMS-ST a excluir.** É o ponto mais sensível. A memória precisa mostrar de onde sai cada número.
 - **Verifique seu enquadramento na modulação.** Ter (ou não) ação ou processo administrativo em curso no marco muda o período recuperável.

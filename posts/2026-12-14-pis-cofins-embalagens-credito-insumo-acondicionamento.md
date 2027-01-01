@@ -58,7 +58,7 @@ Os números são inventados e não representam nenhuma empresa. Suponha uma ind�
 | COFINS (7,6%) | R$ 50.000,00 × 7,6% | R$ 3.800,00 |
 | Crédito potencial total | R$ 825,00 + R$ 3.800,00 | R$ 4.625,00 |
 
-O valor de R$ 4.625,00 é crédito potencial. Só se confirma se o item for aceito como insumo e a prova estiver em ordem. Se a empresa deixou de tomar esse crédito no passado, a correção passa por retificar a EFD-Contribuições dentro do prazo, como mostra [revisão de PIS e COFINS dos últimos 5 anos](/revisao-pis-cofins-retificar-efd-per-dcomp-prazo-cinco-anos/).
+O valor de R$ 4.625,00 é crédito potencial. Só se confirma se o item for aceito como insumo e a prova estiver em ordem. Se a empresa deixou de tomar esse crédito no passado, a correção passa por retificar a EFD-Contribuições dentro do prazo, como mostra [revisão de PIS e COFINS dos últimos 5 anos](/retificacao-sped-recuperacao-creditos/).
 
 ## Cuidados que evitam perder o crédito
 

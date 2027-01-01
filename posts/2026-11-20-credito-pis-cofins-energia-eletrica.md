@@ -1,9 +1,10 @@
 ---
-titulo: "Crédito de PIS e COFINS sobre energia elétrica: o que entra, o que sai e a diferença para o ICMS"
+titulo: "Crédito de PIS e COFINS sobre energia elétrica e térmica: o que entra, o que sai e a diferença para o ICMS"
 titulo_seo: "Crédito de PIS e COFINS sobre energia elétrica"
 resumo: No Lucro Real, a energia consumida nos estabelecimentos gera crédito de PIS e COFINS, inclusive na área administrativa. Mas demanda contratada, iluminação pública e o ICMS da conta ficam de fora. Veja a regra e um exemplo.
 data: 2026-11-20
 atualizado: 2027-01-01
+redireciona_de: [credito-pis-cofins-energia-eletrica-termica-lucro-real]
 categoria: PIS e COFINS
 tags: [PIS, COFINS, energia elétrica, demanda contratada, crédito, Lucro Real]
 fontes:
@@ -15,6 +16,10 @@ checagem:
   - Valores e alíquota de ICMS do exemplo são ilustrativos; na conta real o ICMS é calculado "por dentro" pela distribuidora
   - Confirmar a redação oficial da Súmula CARF nº 224 (energia efetivamente consumida, exclusão de demanda contratada e contribuição de iluminação pública), citada a partir da página da Receita Federal
   - Componentes da fatura de quem compra energia no mercado livre (uso da rede, encargos setoriais) têm discussão própria e não foram detalhados
+faq:
+  - O crédito de PIS e COFINS sobre energia vale só para a área produtiva? | Não. A lei trata da energia elétrica e térmica consumida nos estabelecimentos da empresa, sem limitar o crédito à produção, como acontece no ICMS. Pode haver rateio se parte da receita não for tributada.
+  - Empresa no Lucro Presumido tem esse crédito? | Em regra, não. O crédito decorre do regime não cumulativo, aplicável em geral ao Lucro Real.
+  - O crédito de ICMS e o de PIS e COFINS usam o mesmo laudo? | Não necessariamente. O crédito de PIS e COFINS não depende do índice de produção do laudo, mas os dados de consumo devem ser coerentes entre os dois.
 ---
 
 > **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
@@ -40,6 +45,8 @@ O crédito é apurado com as alíquotas do regime não cumulativo (1,65% e 7,6%)
 | Indústria, energia administrativa | Sem crédito até 2033 | Crédito |
 | Comércio comum | Sem crédito até 2033 | Crédito |
 | Precisa separar produção e administração? | Sim | Não, para este crédito |
+| Rateio típico | Índice de aproveitamento do laudo | Receita tributada e não tributada, se houver as duas |
+| Prova | Laudo técnico, fatura, EFD ICMS/IPI | Fatura, EFD-Contribuições, contabilidade |
 
 Essa diferença explica por que muitas empresas comerciais no Lucro Real, que não têm crédito de ICMS na energia, têm crédito de PIS e COFINS sobre a mesma conta. O lado do ICMS está nos posts sobre [energia na indústria](/credito-icms-energia-eletrica-industria-laudo/) e sobre [energia no comércio](/credito-icms-energia-comercio-regra-geral/).
 
@@ -80,7 +87,15 @@ Se a empresa creditasse a fatura inteira (R$ 97.800), apuraria R$ 9.046,50 por m
 - **Documento correto.** A fatura de energia é informada na EFD-Contribuições em registro próprio para esse tipo de documento, com o código de crédito adequado.
 - **Estabelecimentos da empresa.** Energia de imóvel que não é estabelecimento da empresa (por exemplo, residência de sócio paga pela empresa) não entra.
 - **Energia de imóvel alugado.** Se o contrato coloca a energia em nome do locador e o valor é reembolsado, a análise muda. O crédito é sobre energia consumida pela empresa, comprovada por documento.
-- **Rateio.** Se a empresa tem receitas nos regimes cumulativo e não cumulativo, ou receitas não tributadas, o crédito da energia, que é custo comum, entra no rateio.
+- **Rateio.** Se a empresa tem receitas nos regimes cumulativo e não cumulativo, ou receitas não tributadas, o crédito da energia, que é custo comum, entra no rateio. Veja [como ratear créditos entre receitas](/rateio-creditos-pis-cofins-receita-tributada-nao-tributada/).
+
+## Onde o crédito se perde
+
+1. **Fatura fora da escrituração.** A energia foi paga, mas não foi lançada na EFD-Contribuições.
+2. **CST ou código de crédito errado.** A linha existe, mas não gera crédito no Bloco M.
+3. **Estabelecimento errado.** A fatura foi escriturada no CNPJ de outra unidade.
+4. **Energia térmica esquecida.** O vapor comprado de terceiro também está na lei, e costuma ficar de fora porque não chega numa conta de luz.
+5. **Mudança de contrato.** No [mercado livre](/energia-mercado-livre-credito-icms-laudo/), a cobrança se divide em mais documentos, e a análise precisa acompanhar.
 
 ## Revisão dos últimos cinco anos
 
@@ -92,4 +107,5 @@ Crédito de energia é dos mais fáceis de revisar: as faturas estão disponíve
 2. Confira qual valor de cada fatura foi usado como base do crédito na EFD-Contribuições.
 3. Exclua da base a demanda contratada, a iluminação pública, multas, juros e, desde 2023, o ICMS.
 4. Inclua os estabelecimentos administrativos e comerciais, se estiverem fora do cálculo.
-5. Se houver diferença relevante, avalie a revisão dos períodos dentro do prazo de cinco anos.
+5. Confira se a fatura está no estabelecimento certo e com o código de crédito de energia.
+6. Se houver diferença relevante, avalie a revisão dos períodos dentro do prazo de cinco anos.

@@ -3,6 +3,8 @@ titulo: "Classificação fiscal de peças de reposição e materiais industriais
 titulo_seo: "Classificação fiscal de peças e materiais"
 resumo: Peça de máquina nem sempre vai para a posição da máquina. Rolamentos, parafusos, correias e ferramentas têm regras próprias nas Notas da Seção XVI. Veja como classificar o almoxarifado industrial.
 data: 2026-11-20
+atualizado: 2027-01-01
+redireciona_de: [peca-ou-parte-de-maquina-classificacao-ncm-secao-xvi]
 categoria: Classificação Fiscal
 tags: [NCM, peças de reposição, Seção XVI, almoxarifado, classificação fiscal]
 fontes:
@@ -12,6 +14,10 @@ fontes:
 checagem:
   - Os exemplos de itens do almoxarifado são ilustrativos; a classificação de cada peça depende da análise técnica individual com as Notas e a Nesh
   - Conferir na Nesh vigente o alcance da expressão "exclusiva ou principalmente destinadas" para peças específicas
+faq:
+  - A peça de reposição tem sempre a mesma NCM da máquina? | Não. Ela pode ter posição própria, como um rolamento, ou ficar numa posição de partes, conforme as notas legais. Cada produto precisa de análise.
+  - Posso copiar a NCM da peça do fornecedor? | Pode servir de referência, mas quem emite a nota responde pela classificação. Compare com a ficha técnica e com as notas explicativas.
+  - A NCM da peça afeta o crédito? | Pode afetar IPI, ICMS (inclusive substituição tributária, que varia por estado) e PIS/COFINS. Por isso o cadastro precisa ser revisado com critério.
 ---
 
 O almoxarifado de uma indústria tem milhares de itens: rolamentos, retentores, correias, parafusos, filtros, resistências, placas eletrônicas, ferramentas de corte. Boa parte chega com a NCM do fornecedor, outra parte foi cadastrada com o código "da máquina onde a peça vai", e ninguém revisou. Para quem só compra, o reflexo aparece no crédito de IPI e no ICMS-ST. Para quem fabrica ou revende peças, o código errado vai em cada nota emitida.
@@ -48,6 +54,18 @@ Para as partes que ficam na Seção XVI, a Nota 2 define três passos:
 
 O passo a) é o que mais se erra. Um rolamento comprado para um britador não é "parte de britador": ele é rolamento, e tem posição própria. O mesmo vale para motores, bombas, válvulas, transformadores e muitos componentes que têm posição específica na nomenclatura.
 
+## Parte, acessório ou máquina desmontada?
+
+O nome usado no catálogo do fornecedor não resolve. As perguntas ajudam a organizar a análise, mas quem decide são as notas legais e a Nesh:
+
+| Item | Pergunta-chave |
+|---|---|
+| Parte | É componente sem o qual a máquina deixa de funcionar como projetada? |
+| Acessório | Amplia ou adapta a função, sem ser indispensável? |
+| Máquina desmontada | A remessa traz os componentes essenciais para formar a máquina? |
+
+Quando a peça é vendida junto com outras, a análise passa pelas regras de [kits e conjuntos](/kit-conjunto-venda-classificacao-ncm-ipi-icms-pis-cofins/).
+
 ## Máquinas combinadas e unidades funcionais
 
 A Nota 3 manda classificar combinações de máquinas que funcionam em conjunto num corpo único, e máquinas com várias funções, pela **função principal** que caracteriza o conjunto. A Nota 4 trata das unidades funcionais: quando elementos distintos, mesmo separados e ligados por cabos ou condutos, desempenham juntos uma função bem determinada, o conjunto vai para a posição dessa função. Isso é comum em linhas de beneficiamento, sistemas de transporte de material e instalações industriais vendidas por partes.
@@ -69,13 +87,16 @@ Para a indústria compradora, o código da peça define o IPI destacado pelo for
 
 Com a Reforma, a classificação dos materiais também vai alimentar os campos de IBS e CBS na NF-e. O momento de arrumar o cadastro do almoxarifado é antes de 2027, como mostra o post sobre [saneamento do cadastro de produtos](/saneamento-cadastro-produtos-erp-ncm/).
 
+Há ainda o controle patrimonial, que segue outra lógica: a NCM não diz se a peça é estoque, despesa ou imobilizado. O tema está no post sobre [peças sobressalentes](/pecas-sobressalentes-estoque-ou-imobilizado-cpc-27/).
+
 ## Um roteiro para o almoxarifado
 
 1. Separe os itens por família: rolamentos, elementos de fixação, vedação, transmissão, elétricos, eletrônicos, filtros, ferramentas, químicos.
 2. Para cada família, verifique primeiro as exclusões da Nota 1 da Seção XVI e a Nota 2 da Seção XV.
-3. Depois, aplique a Nota 2 da Seção XVI na ordem a), b), c).
-4. Documente o raciocínio por família, com exceções anotadas item a item.
+3. Depois, aplique a Nota 2 da Seção XVI na ordem a), b), c). As [Regras Gerais de Interpretação](/regras-gerais-interpretacao-sistema-harmonizado/) e a [Nesh](/nesh-notas-explicativas-sistema-harmonizado-classificacao/) ajudam nos casos de dúvida.
+4. Documente o raciocínio por família, com exceções anotadas item a item. Guarde catálogo, desenho e ficha técnica do fabricante.
 5. Confronte o resultado com a NCM das notas de compra. Divergência não significa que o fornecedor está certo.
+6. Em dúvida relevante, avalie a [consulta de classificação à Receita Federal](/consulta-classificacao-fiscal-receita-federal/).
 
 ## O que fazer agora
 

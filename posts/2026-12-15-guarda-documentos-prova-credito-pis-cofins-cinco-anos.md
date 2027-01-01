@@ -66,4 +66,4 @@ Suponha que a empresa consegue provar a função de apenas R$ 300.000,00 desses 
 - Marque os gastos sem prova e decida: reunir o que falta ou não tomar o crédito.
 - Cruze o que foi lançado na EFD-Contribuições com o que está arquivado.
 - Defina um responsável e um prazo de retenção no ERP e na rotina do fiscal.
-- Antes de compensar qualquer valor, revise a prova. O prazo e a ordem das etapas estão em [revisão de PIS e COFINS dos últimos 5 anos](/revisao-pis-cofins-retificar-efd-per-dcomp-prazo-cinco-anos/).
+- Antes de compensar qualquer valor, revise a prova. O prazo e a ordem das etapas estão em [revisão de PIS e COFINS dos últimos 5 anos](/retificacao-sped-recuperacao-creditos/).

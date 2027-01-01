@@ -169,6 +169,7 @@ class Post:
     headings: list[tuple[str, str]] = field(default_factory=list)
     titulo_seo: str = ""
     servico_meta: str = ""
+    redireciona_de: list[str] = field(default_factory=list)
 
     @property
     def url(self) -> str:
@@ -309,6 +310,8 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
                 headings=headings,
                 titulo_seo=meta.get("titulo_seo", ""),
                 servico_meta=meta.get("servico", ""),
+                redireciona_de=meta.get("redireciona_de", []) if isinstance(meta.get("redireciona_de", []), list)
+                else [meta["redireciona_de"]],
             )
         except ValueError as e:
             erros.append(str(e))
@@ -316,6 +319,17 @@ def load_posts(incluir_rascunhos: bool) -> list[Post]:
         if not incluir_rascunhos and (post.rascunho or post.data > hoje):
             continue
         posts.append(post)
+    # Endereços de artigos mesclados: não podem voltar a ser usados nem receber links internos
+    antigos: dict[str, str] = {}
+    for p in posts:
+        for a in p.redireciona_de:
+            if a in slugs or a in antigos:
+                erros.append(f"{p.slug}: redireciona_de '{a}' repete um endereço em uso")
+            antigos[a] = p.slug
+    for p in posts:
+        for a in re.findall(r'href="/([a-z0-9-]+)/"', p.html):
+            if a in antigos:
+                erros.append(f"{p.slug}: link para /{a}/, que foi mesclado em /{antigos[a]}/")
     vistos: dict[str, str] = {}
     for p in posts:
         t = p.titulo_pagina
@@ -853,6 +867,15 @@ def sitemap(posts: list[Post], paths: list[str]) -> str:
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
 
 
+def redirect_page(p: Post) -> str:
+    """Página curta no endereço antigo de um artigo mesclado: leva o leitor e o Google ao novo."""
+    url = f"{SITE_URL}{p.url}"
+    return (f'<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n'
+            f'<title>{e(p.titulo_pagina)}</title>\n<meta http-equiv="refresh" content="0; url={p.url}">\n'
+            f'<link rel="canonical" href="{url}">\n</head>\n<body>\n'
+            f'<p>Este artigo mudou de endereço: <a href="{p.url}">{e(p.titulo)}</a>.</p>\n</body>\n</html>\n')
+
+
 def write(path: str, content: str) -> None:
     target = OUT / path.lstrip("/")
     if path.endswith("/"):
@@ -920,6 +943,8 @@ def build(incluir_rascunhos: bool = False) -> list[Post]:
         mesma = [r for r in posts if r is not p and r.categoria == p.categoria]
         outras = [r for r in posts if r is not p and r.categoria != p.categoria]
         write(p.url, post_page(p, (mesma + outras)[:3]))
+        for a in p.redireciona_de:
+            write(f"/{a}/", redirect_page(p))
 
     # Páginas de tag, ordenadas pelo slug. Servem à navegação do visitante, mas ficam fora do
     # Google (noindex e fora do sitemap): são listagens curtas e repetidas que o Google trata

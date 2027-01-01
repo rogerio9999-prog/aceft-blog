@@ -3,14 +3,21 @@ titulo: "Laudo técnico tem validade? Quando o índice de crédito de ICMS preci
 titulo_seo: "Laudo técnico de ICMS tem validade?"
 resumo: Nenhuma lei geral fixa prazo de validade para o laudo, mas ele retrata a fábrica numa data. Veja os eventos que exigem atualização, o efeito no crédito com exemplo e como registrar as revisões.
 data: 2026-11-20
+atualizado: 2027-01-01
+redireciona_de: [quando-refazer-laudo-energia-mudanca-processo-icms]
 categoria: Laudos Técnicos
 tags: [laudo técnico, atualização, índice de aproveitamento, energia elétrica, crédito de ICMS]
 fontes:
   - Lei Complementar nº 87/1996 (Lei Kandir), arts. 23 e 33 | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
   - RICMS/MG 2023 (Decreto nº 48.589/2023), Parte Geral, arts. 31 e 40, § 2º | https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/regulamento2023_1.html
+  - Código Tributário Nacional (Lei nº 5.172/1966), art. 195 | https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
 checagem:
   - A afirmação de que não há prazo geral de validade em lei é uma leitura da LC 87/1996 e do RICMS/MG; confirmar se algum estado ou regime especial fixa prazo específico
   - Os consumos, índices e valores do exemplo são ilustrativos
+faq:
+  - A lei obriga a refazer o laudo de energia todo ano? | Não há, em regra geral, uma periodicidade na lei complementar. Mas o índice precisa refletir a realidade do estabelecimento em cada período, e a legislação do estado pode trazer exigências próprias.
+  - Se a fábrica reduziu a produção, o índice muda? | Pode mudar. O índice mede a proporção do consumo que vai para a produção. Se as máquinas consomem menos e a área administrativa continua igual, a proporção cai.
+  - O que fazer com os meses já escriturados se o índice estava errado? | Se o crédito foi apropriado a maior, avalie a correção e o recolhimento antes de uma ação fiscal. Se foi a menor, avalie o crédito extemporâneo dentro do prazo e das regras do estado.
 ---
 
 Uma pergunta comum de quem já tem laudo: "ele vence?". A resposta curta é que nenhuma norma geral do ICMS fixa um prazo de validade para o laudo técnico de crédito. A resposta completa é que o laudo vale enquanto a fábrica for a fábrica que ele descreve. Quando a operação muda, o índice muda junto, e o laudo antigo pode passar a sustentar um crédito errado, para mais ou para menos.
@@ -38,6 +45,9 @@ Mude qualquer uma dessas variáveis e o índice deixa de ser verdadeiro. O laudo
 | Troca de máquinas por modelos mais eficientes | Pode subir ou cair |
 | Mudança de processo (de forno a gás para forno elétrico, por exemplo) | Muda a distribuição entre energia e gás |
 | Terceirização de uma etapa produtiva | Cai |
+| Mudança de layout (área produtiva vira depósito, ou o contrário) | Pode subir ou cair |
+| Instalação de medidores por setor | Troca a estimativa por dado medido |
+| Novo estabelecimento, fusão ou cisão | [Cada filial precisa do próprio índice](/laudo-energia-varias-filiais-indice-por-estabelecimento/) |
 
 Além dos eventos, uma revisão periódica, mesmo sem mudança aparente, ajuda a captar alterações graduais que ninguém registrou.
 
@@ -75,6 +85,7 @@ A legislação estadual costuma exigir que o crédito acompanhe as condições r
 
 Nem toda mudança exige refazer o laudo inteiro.
 
+- **Nota de atualização:** basta para mudanças pequenas, como a troca de lâmpadas por LED.
 - **Revisão parcial (aditamento):** adequada quando a mudança é localizada, como a entrada de uma máquina ou a inclusão de um turno numa área. O profissional atualiza a parte afetada, recalcula o índice e data a revisão.
 - **Laudo novo:** recomendável quando a mudança é estrutural (ampliação grande, mudança de processo, nova planta) ou quando o laudo original já tem vários aditamentos e ficou difícil de seguir.
 
@@ -89,9 +100,31 @@ Em qualquer caso, o histórico deve ser preservado. O fiscal que examinar crédi
 
 Esse controle também é a base de uma revisão dos últimos cinco anos: o direito ao crédito se extingue cinco anos após a emissão do documento (art. 23, parágrafo único, da LC 87/1996), e cada período precisa do índice correto. O tema da retroatividade aparece em [crédito extemporâneo de ICMS](/credito-extemporaneo-icms-como-lancar/).
 
+## Como documentar a mudança
+
+A prova da alteração é tão importante quanto o cálculo novo. Guarde:
+
+- **fotos antes e depois**, com plaqueta legível (veja [registro fotográfico no laudo](/registro-fotografico-laudo-tecnico-prova/));
+- **planta ou croqui atualizado**, com as áreas marcadas;
+- **lista de equipamentos** com potência, horas de uso e setor;
+- **memória de cálculo** do novo índice, mostrando de onde saiu cada carga.
+
+O Código Tributário Nacional (art. 195) garante ao fisco o exame de livros e documentos, e quem sustenta o índice é a empresa. Se a mudança foi gradual, o ideal é um índice por período, e não uma média que não retrata nenhum mês real.
+
+## E os meses que já passaram?
+
+O sentido do erro define o caminho:
+
+- **Crédito a maior:** avalie a correção e o recolhimento antes de uma ação fiscal. Corrigir por iniciativa própria costuma ser mais seguro do que ser autuado.
+- **Crédito a menor:** avalie o aproveitamento extemporâneo, dentro do prazo e do procedimento do estado.
+
+Nos dois casos, a decisão depende do caso concreto e da legislação do estado.
+
 ## Um gatilho simples: acompanhe a conta
 
 Mesmo sem evento identificado, a conta de energia dá sinais. Se o consumo total sobe ou cai de forma persistente, sem mudança equivalente na produção, algo mudou na fábrica. Vale investigar antes que a diferença se acumule.
+
+Melhor ainda é um gatilho interno: toda obra, compra de máquina ou mudança de layout avisa o fiscal. Assim, a revisão do laudo não depende da lembrança de alguém.
 
 ## O que fazer agora
 

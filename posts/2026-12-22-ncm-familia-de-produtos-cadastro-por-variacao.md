@@ -41,7 +41,7 @@ Não existe resposta única. O que funciona é separar o que é igual do que é 
 |---|---|
 | Variação só de cor, embalagem ou tamanho, sem mudar material nem função | Um NCM para a família, com os itens herdando |
 | Variação de material ou composição | NCM definida por item, com conferência individual |
-| Peça que pode ser de uso geral ou específico de máquina | Classificar pela função real do item e documentar o critério (veja [peça ou parte de máquina](/peca-ou-parte-de-maquina-classificacao-ncm-secao-xvi/)) |
+| Peça que pode ser de uso geral ou específico de máquina | Classificar pela função real do item e documentar o critério (veja [peça ou parte de máquina](/classificacao-fiscal-materiais-industriais-pecas/)) |
 | Kit ou conjunto vendido junto | Analisar o conjunto como produto próprio (veja [kits e conjuntos](/kit-conjunto-venda-classificacao-ncm-ipi-icms-pis-cofins/)) |
 
 A regra prática: **herdar o NCM da família só quando a ficha técnica prova que o que mudou não afeta a classificação**. Em caso de dúvida, o item ganha análise própria.

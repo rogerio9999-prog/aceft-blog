@@ -63,7 +63,7 @@ O ponto de atenção é o denominador. Se a empresa usasse apenas o consumo fatu
 
 ## Quando revisar o laudo
 
-A instalação de geração própria é um bom gatilho para revisão. Os demais estão em [quando refazer o laudo de energia](/quando-refazer-laudo-energia-mudanca-processo-icms/). No caso de várias filiais, cada estabelecimento tem o próprio índice, como mostra o post sobre [índice por estabelecimento](/laudo-energia-varias-filiais-indice-por-estabelecimento/).
+A instalação de geração própria é um bom gatilho para revisão. Os demais estão em [quando refazer o laudo de energia](/laudo-tecnico-validade-quando-atualizar/). No caso de várias filiais, cada estabelecimento tem o próprio índice, como mostra o post sobre [índice por estabelecimento](/laudo-energia-varias-filiais-indice-por-estabelecimento/).
 
 ## O que fazer agora
 

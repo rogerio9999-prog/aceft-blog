@@ -77,7 +77,7 @@ Esse total estimado também deve ser confrontado com o consumo faturado: se a so
 - Peça ao engenheiro a **lista de pendências** por escrito e dê prazo interno para cada uma.
 - Confira se a **minuta do laudo** usa os mesmos nomes de setores e equipamentos do cadastro da empresa.
 - Guarde as **fotos originais** e a lista de presença da visita.
-- Registre no calendário a **data de revisão** do laudo: mudança de processo, de layout ou de equipamento pode exigir [refazer o laudo](/quando-refazer-laudo-energia-mudanca-processo-icms/).
+- Registre no calendário a **data de revisão** do laudo: mudança de processo, de layout ou de equipamento pode exigir [refazer o laudo](/laudo-tecnico-validade-quando-atualizar/).
 
 ## O que fazer agora
 

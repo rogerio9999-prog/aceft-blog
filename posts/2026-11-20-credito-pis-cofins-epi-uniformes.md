@@ -4,6 +4,7 @@ titulo_seo: "EPI e uniforme geram crédito de PIS e COFINS?"
 resumo: O EPI dos trabalhadores da produção é insumo para fins de PIS e COFINS, pelo critério da relevância por imposição legal. O uniforme comum, segundo a Receita, não é. Veja a regra, as exceções e como documentar.
 data: 2026-11-20
 atualizado: 2027-01-01
+redireciona_de: [epi-uniformes-credito-pis-cofins-insumo]
 categoria: PIS e COFINS
 tags: [PIS, COFINS, EPI, uniformes, insumos, Parecer Normativo Cosit 5/2018]
 fontes:
@@ -16,6 +17,10 @@ checagem:
   - Confirmar o link da NR-6 no portal do Ministério do Trabalho e Emprego (detalhe menor)
   - O enquadramento de vestimentas exigidas por norma sanitária (indústria de alimentos, por exemplo) como item exigido por imposição legal não é pacífico; o texto trata como ponto de análise, sem afirmar o direito ao crédito
   - A numeração dos itens do Parecer Normativo Cosit nº 5/2018 foi conferida no PDF publicado pela PGFN
+faq:
+  - EPI sempre gera crédito de PIS e COFINS? | Não. A Receita admite o crédito do EPI fornecido a trabalhadores da produção ou da prestação de serviços. A empresa também precisa estar no regime não cumulativo e ter prova da entrega por setor.
+  - Uniforme da produção gera crédito? | Para a Receita, o uniforme comum não é insumo, mesmo na produção. As exceções são a vestimenta exigida por norma específica, que pede análise, e o uniforme fornecido por empresa de limpeza, conservação e manutenção.
+  - Empresa do Lucro Presumido pode tomar esse crédito? | Em regra, não, porque o Lucro Presumido costuma estar no regime cumulativo, sem apuração de créditos.
 ---
 
 > **Atualização de 1º/01/2027:** a cobrança da CBS e do Imposto Seletivo começa em **1º de março de 2027**, e não mais em janeiro. Até 28 de fevereiro de 2027, PIS, COFINS e IPI continuam sendo cobrados pelas regras atuais. O novo prazo vem de acordo homologado no STF, [confirmado pelo Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo) e ainda sujeito a julgamento do Plenário. Onde o texto cita o início de 2027, considere essa data.
@@ -79,6 +84,19 @@ O crédito do EPI depende de provar que o equipamento foi para a produção. A d
 - **contas contábeis separadas** para EPI de produção, EPI administrativo e uniformes.
 
 Uma conta única chamada "uniformes e EPI" mistura o que gera crédito com o que não gera e dificulta a defesa. Na fiscalização, o que não estiver separado tende a ser glosado inteiro.
+
+## Como separar o gasto por setor
+
+O gasto precisa ser rastreável até o setor que o consome. Uma tabela simples ajuda a organizar a revisão:
+
+| Setor | Itens | Tratamento | Documento |
+|---|---|---|---|
+| Produção | Luvas, botinas, protetores | Insumo | Requisição e ficha de entrega |
+| Manutenção das máquinas da produção | Óculos, máscaras, luvas | Analisar: mostrar a ligação com a atividade produtiva | Requisição e ordem de serviço |
+| Administrativo | Botina para visita à fábrica, capacete | Sem crédito, pela posição da Receita | Requisição |
+| Todos os setores | Camisa com logomarca | Sem crédito, pela posição da Receita | Nota e conta contábil própria |
+
+Para cada grupo de itens, vale montar a ficha descrita no [dossiê de insumos por gasto](/dossie-insumos-pis-cofins-essencialidade-relevancia-por-gasto/).
 
 ## Mineração e indústria pesada
 

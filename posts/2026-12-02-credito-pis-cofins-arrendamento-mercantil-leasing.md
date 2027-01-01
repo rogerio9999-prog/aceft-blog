@@ -46,7 +46,7 @@ Uma empresa do Lucro Real contrata o arrendamento de um equipamento, com contrap
 | Total pago em 36 meses | R$ 720.000,00 |
 | **Crédito em 36 meses** | **R$ 66.600,00** |
 
-Se a empresa nunca lançou esse crédito, ele pode ser recuperado dentro do prazo de cinco anos, com retificação da EFD-Contribuições e PER/DCOMP (veja [Revisão de PIS e COFINS dos últimos 5 anos](/revisao-pis-cofins-retificar-efd-per-dcomp-prazo-cinco-anos/)).
+Se a empresa nunca lançou esse crédito, ele pode ser recuperado dentro do prazo de cinco anos, com retificação da EFD-Contribuições e PER/DCOMP (veja [Revisão de PIS e COFINS dos últimos 5 anos](/retificacao-sped-recuperacao-creditos/)).
 
 ## Pontos que geram discussão
 

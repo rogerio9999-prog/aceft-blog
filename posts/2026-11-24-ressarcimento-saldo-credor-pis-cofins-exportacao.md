@@ -69,7 +69,7 @@ Dois pontos pesam na decisão entre uma via e outra. A compensação produz efei
 
 ## Cuidados que evitam glosa
 
-- **Escrituração em dia.** O crédito tem de estar na EFD-Contribuições, não só em planilha. Veja a sequência no post sobre [revisão de PIS e COFINS dos últimos 5 anos](/revisao-pis-cofins-retificar-efd-per-dcomp-prazo-cinco-anos/).
+- **Escrituração em dia.** O crédito tem de estar na EFD-Contribuições, não só em planilha. Veja a sequência no post sobre [revisão de PIS e COFINS dos últimos 5 anos](/retificacao-sped-recuperacao-creditos/).
 - **Vínculo com a exportação.** Separe os créditos por tipo de receita (exportação, mercado interno tributado, não tributado), porque a regra de apropriação muda.
 - **Memória por competência.** O pedido de ressarcimento é analisado item a item; divergência com a escrituração é causa comum de glosa.
 - **Prazo.** Como em toda recuperação, respeite o limite de cinco anos e comece pelos períodos mais antigos.

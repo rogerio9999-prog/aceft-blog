@@ -65,9 +65,9 @@ Se a empresa tivesse aplicado o índice do regime estável (80%) aos três meses
 2. **Diagrama unifilar e lista de cargas** atualizados para a linha nova.
 3. **Medição por setor**, de preferência com medidores instalados na própria linha. Se a medição for estimada, o laudo deve explicar a metodologia.
 4. **Registros de produção** por mês, que sustentam o índice do período.
-5. **Responsabilidade técnica** do engenheiro que assina (veja [quem assina o laudo](/quem-assina-laudo-credito-icms-art-responsabilidade-tecnica/)).
+5. **Responsabilidade técnica** do engenheiro que assina (veja [quem assina o laudo](/laudo-tecnico-quem-pode-assinar-responsabilidade/)).
 
-Se o laudo já existe e a fábrica mudou, leia também [quando refazer o laudo de energia](/quando-refazer-laudo-energia-mudanca-processo-icms/).
+Se o laudo já existe e a fábrica mudou, leia também [quando refazer o laudo de energia](/laudo-tecnico-validade-quando-atualizar/).
 
 ## O que fazer agora
 
