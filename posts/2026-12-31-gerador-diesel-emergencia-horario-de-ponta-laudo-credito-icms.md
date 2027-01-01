@@ -44,7 +44,7 @@ Um laudo técnico que sustente o crédito do diesel de gerador deve mostrar, com
 - **Cargas atendidas:** quais equipamentos e setores ficam ligados ao gerador (use o diagrama unifilar, veja [como ler o diagrama unifilar](/diagrama-unifilar-laudo-energia-icms-como-ler/)).
 - **Horas de funcionamento:** horímetro do gerador, com leitura periódica registrada.
 - **Consumo:** litros por hora em cada regime de carga, de preferência por medição, não só pela ficha do fabricante.
-- **Abastecimentos:** notas fiscais, volumes e controle do tanque (veja [tanque de combustível próprio e controle de abastecimento](/tanque-combustivel-proprio-controle-abastecimento-laudo-icms/)).
+- **Abastecimentos:** notas fiscais, volumes e controle do tanque (entradas, estoque e saídas).
 - **Separação por finalidade:** o volume que foi para a produção e o que foi para emergência ou área administrativa.
 
 ## Exemplo numérico (ilustrativo)
@@ -59,7 +59,7 @@ Uma empresa hipotética tem um gerador que consome 80 litros por hora com a carg
 
 A conta: 1.200 x 80 = 96.000; 300 x 80 = 24.000; 96.000 / 120.000 = 80%. O índice só vale se a medição sustentar as 1.200 horas e se a legislação do estado admitir o crédito dessa finalidade. Os números não representam nenhuma empresa real.
 
-Veja também o roteiro de [consumo de combustível por equipamento e horímetro](/consumo-combustivel-por-equipamento-horimetro-laudo-icms/), que serve de base para o mesmo tipo de controle.
+Veja também o roteiro de [consumo de combustível por equipamento, com horímetro e tanque próprio](/consumo-combustivel-por-equipamento-horimetro-laudo-icms/), que serve de base para o mesmo tipo de controle.
 
 ## Erros que costumam aparecer na fiscalização
 

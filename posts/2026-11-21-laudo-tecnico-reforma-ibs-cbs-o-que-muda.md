@@ -48,7 +48,7 @@ Três pontos concentram valor:
 
 - **Bens de capital.** O art. 108 assegura crédito integral e imediato na compra de bens de capital, e o art. 40 prevê ressarcimento em prazos menores. Ter o bem inventariado e identificado é o que sustenta esse direito, tema do post sobre o [laudo de inventário do imobilizado](/laudo-inventario-ativo-imobilizado-ibs-cbs/).
 - **Saldo credor de ICMS.** O saldo acumulado até 2032 só será aproveitado se homologado, e homologação exige dossiê. Veja o post sobre o [dossiê para homologar o saldo credor](/laudo-saldo-credor-icms-homologacao/).
-- **Ressarcimento acelerado.** Os prazos dos arts. 39 e 40 pedem crédito bem documentado, tema do post sobre o [laudo para o ressarcimento acelerado](/laudo-ressarcimento-acelerado-bens-capital-ibs-cbs/).
+- **Ressarcimento acelerado.** Os prazos dos arts. 39 e 40 pedem crédito bem documentado, com nota, registro contábil e bem físico amarrados. O mesmo post sobre o inventário explica os prazos.
 
 ## Um quadro para situar
 
