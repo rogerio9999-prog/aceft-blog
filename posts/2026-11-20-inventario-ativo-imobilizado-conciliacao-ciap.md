@@ -97,7 +97,7 @@ Valores inventados. O razão mostra R$ 2.450.000,00 de custo, e o inventário so
 | Bens não localizados | R$ 45.000,00 |
 | Diferença não explicada | R$ 0,00 |
 
-Cada parcela pede um tratamento: a sucata exige a baixa e a conferência dos reflexos fiscais, e os não localizados, a apuração e a documentação da perda. Na Reforma Tributária, essa base também sustenta o [crédito de IBS e CBS sobre bens de capital](/laudo-inventario-ativo-imobilizado-ibs-cbs/).
+Cada parcela pede um tratamento: a sucata exige a baixa e a conferência dos reflexos fiscais, e os não localizados, a apuração e a documentação da perda. Na Reforma Tributária, essa base também sustenta o [crédito de IBS e CBS sobre bens de capital](/credito-ibs-cbs-bens-de-capital/).
 
 ## Quando fazer
 
